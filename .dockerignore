@@ -12,3 +12,4 @@ packages/docs
 assets
 deploy/.env
 scripts/vi
+deploy/audio

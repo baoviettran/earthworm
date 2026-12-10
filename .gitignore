@@ -142,3 +142,4 @@ course-db
 # deploy
 deploy/.env
 deploy/.volumes
+deploy/audio

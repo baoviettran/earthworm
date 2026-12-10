@@ -1,11 +1,17 @@
 import { ref } from "vue";
 
 /**
- * 有道 Web 发音 API 接口
- *
- * 美式发音：https://dict.youdao.com/dictvoice?type=2&audio=word
- * 英式发音：https://dict.youdao.com/dictvoice?type=1&audio=word
+ * Sentence audio is pre-generated with Piper (scripts/vi/gen_audio.py) and served from
+ * /audio/{us|gb}/<slug>.mp3. Youdao stopped voicing whole sentences, so the web server only
+ * falls back to it (with the audio= query below) for files that do not exist, e.g. single words.
  */
+export function audioSlug(english: string): string {
+  return english
+    .toLowerCase()
+    .replace(/['\u2019]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 export enum PronunciationType {
   American = "American",
@@ -50,7 +56,9 @@ export function usePronunciation() {
   }
 
   function getPronunciationUrl(english: string | undefined): string {
-    return `https://dict.youdao.com/dictvoice?type=${getPronunciationType()}&audio=${english}`;
+    const text = english ?? "";
+    const accent = getPronunciationType() === 2 ? "us" : "gb";
+    return `/audio/${accent}/${audioSlug(text)}.mp3?audio=${encodeURIComponent(text)}`;
   }
 
   // 切换发音
