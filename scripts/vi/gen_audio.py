@@ -1,8 +1,11 @@
 """Pre-generate sentence audio with Piper, one mp3 per unique English statement.
 
 Runs inside the container built by scripts/vi/tts.Dockerfile:
-    python gen_audio.py <courses_dir> <voices_dir> <out_dir> <accent>=<voice> [...] [--limit N] [--workers N]
+    python gen_audio.py <courses_dir> <voices_dir> <out_dir> <accent>=<voice> [...]
+        [--tts-text tts_text.json] [--limit N] [--workers N]
 e.g. us=en_US-lessac-high gb=en_GB-cori-high. Existing files are skipped, so reruns only add new sentences.
+--tts-text maps an English statement to the text spoken for it (punctuation added by punctuate.py,
+so questions get rising intonation); delete the affected mp3s first when that file changes.
 The file name must match audioSlug() in apps/client/composables/user/pronunciation.ts.
 """
 import argparse
@@ -60,11 +63,13 @@ def main():
     ap.add_argument("voices_dir")
     ap.add_argument("out_dir")
     ap.add_argument("voices", nargs="+", help="accent=voice, e.g. us=en_US-lessac-high")
+    ap.add_argument("--tts-text")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--workers", type=int, default=2)
     a = ap.parse_args()
 
-    items = list(sentences(a.courses_dir).items())
+    spoken = json.loads(pathlib.Path(a.tts_text).read_text()) if a.tts_text else {}
+    items = [(slug, spoken.get(text, text)) for slug, text in sentences(a.courses_dir).items()]
     if a.limit:
         items = items[: a.limit]
     for spec in a.voices:
