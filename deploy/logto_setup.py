@@ -23,6 +23,7 @@ ACCOUNTS_FILE = HERE / "accounts.txt"
 # Seeded by logto_db_init_data.zip; its secret is published in upstream's apps/api/.env.example.
 SEEDED_M2M_ID = "aq0f6indu0vn2mvomtfrb"
 MANAGEMENT_RESOURCE = "https://default.logto.app/api"
+M2M_NAME = "earthworm-api"
 
 
 def read_env():
@@ -71,7 +72,10 @@ class Logto:
                 raw = r.read()
         except urllib.error.HTTPError as e:
             raise SystemExit(f"{method} {path} -> {e.code}: {e.read()[:300]!r}")
-        return json.loads(raw) if raw else None
+        try:
+            return json.loads(raw) if raw else None
+        except ValueError:
+            return None
 
     def login(self, client_id, client_secret):
         basic = base64.b64encode(f"{client_id}:{client_secret}".encode()).decode()
@@ -108,12 +112,17 @@ def setup():
     lt = connect(env)
 
     if not env.get("LOGTO_M2M_ID"):
+        # Apps left by an interrupted earlier run: their secrets were never saved.
+        for a in lt.get("/api/applications?page_size=100"):
+            if a["name"] == M2M_NAME:
+                lt.delete(f"/api/applications/{a['id']}")
         roles = lt.get(f"/api/applications/{SEEDED_M2M_ID}/roles")
-        app = lt.post("/api/applications", {"name": "earthworm-api", "type": "MachineToMachine",
+        app = lt.post("/api/applications", {"name": M2M_NAME, "type": "MachineToMachine",
                                             "description": "Earthworm backend (replaces seeded app)"})
+        write_env({"LOGTO_M2M_ID": app["id"], "LOGTO_M2M_SECRET": app["secret"]})
         lt.post(f"/api/applications/{app['id']}/roles", {"roleIds": [r["id"] for r in roles]})
-        write_env({"LOGTO_M2M_ID": app["id"], "LOGTO_M2M_SECRET": app["secret"], "SEEDED_M2M_SECRET": ""})
         lt.login(app["id"], app["secret"])
+        write_env({"SEEDED_M2M_SECRET": ""})
         print(f"created M2M app {app['id']} with {len(roles)} role(s)")
 
     if any(a["id"] == SEEDED_M2M_ID for a in lt.get("/api/applications?page_size=100")):
