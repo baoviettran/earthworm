@@ -6,7 +6,7 @@ import { useCourseStore } from "~/store/course";
 import { useGameStore } from "~/store/game";
 
 const inactivityTimer = ref<NodeJS.Timeout>();
-const INACTIVITY_TIMEOUT = 5 * 60 * 1000; // 5分钟，单位毫秒
+const INACTIVITY_TIMEOUT = 5 * 60 * 1000; // 5 phút, đơn vị mili giây
 
 const showGamePauseModal = ref(false);
 /**
@@ -32,7 +32,7 @@ export function useGamePause() {
       disableAutoPauseCheck();
     } else {
       // 游戏还有其他的状态 比如关卡完成
-      console.log("游戏没开始 暂停不了");
+      console.log("Trò chơi chưa bắt đầu nên chưa tạm dừng được");
     }
   }
 

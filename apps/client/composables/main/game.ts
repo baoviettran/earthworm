@@ -45,12 +45,12 @@ export function useDeviceTip() {
     isMessageShow.value = (isIpad.value && !isLandscape.value) || isMobile.value;
 
     if (isMobile.value) {
-      messageContent.value = "目前暂时不支持移动设备哦，请关注后续更新";
+      messageContent.value = "Hiện tại chưa hỗ trợ thiết bị di động nha, bạn theo dõi các bản cập nhật sau nhé";
       return;
     }
 
     if (isIpad.value && !isLandscape.value) {
-      messageContent.value = "横屏使用效果更佳哦~";
+      messageContent.value = "Xoay ngang màn hình để dùng tốt hơn nha~";
       return;
     }
   });

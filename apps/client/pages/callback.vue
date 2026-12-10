@@ -57,8 +57,8 @@ onUnmounted(() => {
 // 如果登录失败，则跳转到首页
 watch(error, (newError) => {
   if (newError) {
-    toast.error(`登录失败`, {
-      description: `请清空缓存后重新尝试 报错信息: ${newError}`,
+    toast.error(`Đăng nhập thất bại`, {
+      description: `Bạn hãy xoá bộ nhớ đệm rồi thử lại nhé. Chi tiết lỗi: ${newError}`,
       duration: 4000,
       onAutoClose: () => {
         navigateTo("/");
@@ -89,9 +89,9 @@ function useUsername() {
   function checkUsername() {
     const minLength = 2;
     const errorMessage = {
-      empty: "用户名不能为空",
-      minLength: `用户名至少输入 ${minLength} 个字符`,
-      invalid: "用户名只能包含字母、数字和下划线，且首字符必须是字母或下划线",
+      empty: "Tên người dùng không được để trống",
+      minLength: `Tên người dùng cần ít nhất ${minLength} ký tự`,
+      invalid: "Tên người dùng chỉ được chứa chữ cái, số và dấu gạch dưới, ký tự đầu phải là chữ cái hoặc dấu gạch dưới",
     };
 
     if (!username.value) {
@@ -134,11 +134,11 @@ function useUsername() {
       prevent-close
     >
       <UCard>
-        <h3 class="mb-4 text-lg font-bold">设置用户名</h3>
+        <h3 class="mb-4 text-lg font-bold">Đặt tên người dùng</h3>
         <input
           v-model="username"
           type="text"
-          placeholder="请输入用户名"
+          placeholder="Nhập tên người dùng"
           class="input input-sm input-bordered w-full"
           maxlength="20"
           @keydown.enter="handleChangeUsername"
@@ -148,7 +148,7 @@ function useUsername() {
             type="submit"
             @click="handleChangeUsername"
           >
-            确定
+            Xác nhận
             <span
               v-if="isLoadingFetchUserSetup"
               class="loading loading-spinner loading-lg"

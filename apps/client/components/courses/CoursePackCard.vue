@@ -48,7 +48,7 @@ defineEmits<{
   @apply flex cursor-pointer flex-col overflow-hidden rounded-md rounded-t-xl border bg-white transition-all duration-300 dark:border-gray-700 dark:bg-gray-900;
   @apply hover:text-purple-500 hover:shadow-even-lg hover:shadow-gray-300 hover:dark:text-purple-400 dark:hover:shadow-gray-500;
   width: 100%;
-  max-width: 100%; /* 在移动端允许卡片占满整个宽度 */
+  max-width: 100%; /* Cho thẻ chiếm hết chiều rộng trên di động */
   height: 100%;
 }
 
@@ -105,19 +105,19 @@ defineEmits<{
 /* 移动端适配 */
 @media (max-width: 640px) {
   .course-pack-card {
-    max-width: 100%; /* 确保在小屏幕上占满宽度 */
+    max-width: 100%; /* Đảm bảo chiếm hết chiều rộng trên màn hình nhỏ */
   }
 
   .card-body {
-    padding: 0.75rem; /* 稍微减少内边距 */
+    padding: 0.75rem; /* Giảm nhẹ khoảng đệm bên trong */
   }
 
   .card-title {
-    @apply text-base; /* 减小标题字体大小 */
+    @apply text-base; /* Giảm cỡ chữ tiêu đề */
   }
 
   .description-text {
-    @apply text-xs; /* 减小描述文字大小 */
+    @apply text-xs; /* Giảm cỡ chữ mô tả */
   }
 }
 </style>

@@ -221,11 +221,11 @@ export function useInput({
 
     if (checkWordCorrect()) {
       mode.value = Mode.Input;
-      correctCallback?.(); // 调用输入正确的回调
+      correctCallback?.(); // Gọi callback khi nhập đúng
       inputValue.value = "";
     } else {
       mode.value = Mode.Fix;
-      wrongCallback?.(); // 调用输入错误的回调
+      wrongCallback?.(); // Gọi callback khi nhập sai
     }
   }
 
@@ -314,7 +314,7 @@ export function useInput({
     // Fix_Input/Input 下启用空格提交 且 在最后一个单词位置
     if (mode.value !== Mode.Fix && e.code === "Space" && lastWordIsActive()) {
       e.preventDefault();
-      e.stopPropagation(); // 阻止事件冒泡
+      e.stopPropagation(); // Chặn sự kiện lan ra ngoài (bubbling)
       handleSpaceSubmitAnswer(options?.useSpaceSubmitAnswer);
       return;
     }

@@ -37,7 +37,7 @@ export function useLearningTimeTracker() {
 
     updateDailyLearningDailyTotalTime({
       date: new Date().toISOString().split("T")[0],
-      duration, // 传给后端的应该是时间差 后端会累加这个时间
+      duration, // Gửi lên backend phần chênh lệch thời gian, backend sẽ cộng dồn
     });
   }
 
@@ -45,7 +45,7 @@ export function useLearningTimeTracker() {
     if (isTracking.value) return;
     loadTime();
     if (totalSeconds.value === 0) {
-      saveTime(); // 如果是新的一天，立即创建新的存储项
+      saveTime(); // Nếu là ngày mới thì tạo ngay mục lưu trữ mới
     }
     isTracking.value = true;
     lastTotalSeconds.value = totalSeconds.value;

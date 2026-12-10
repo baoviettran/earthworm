@@ -6,9 +6,9 @@
         v-if="isMobile"
         @click="startGame"
       >
-        准备好了吗？ 点我开始
+        Sẵn sàng chưa? Bấm vào đây để bắt đầu
       </button>
-      <p v-else>准备好了吗？(按任意键开启游戏)</p>
+      <p v-else>Sẵn sàng chưa? (Nhấn phím bất kỳ để bắt đầu)</p>
     </div>
     <div v-else>
       <template v-if="isQuestion()">

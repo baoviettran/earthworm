@@ -13,12 +13,12 @@ export enum PronunciationType {
 }
 
 export const pronunciationLabels: { [key in PronunciationType]: string } = {
-  [PronunciationType.American]: "美音",
-  [PronunciationType.British]: "英音",
+  [PronunciationType.American]: "Giọng Mỹ",
+  [PronunciationType.British]: "Giọng Anh",
 };
 
 const PRONUNCIATION_TYPE = "pronunciationType";
-const pronunciation = ref<PronunciationType>(PronunciationType.American); // 默认美音
+const pronunciation = ref<PronunciationType>(PronunciationType.American); // Mặc định giọng Mỹ
 export function usePronunciation() {
   loadCache();
 

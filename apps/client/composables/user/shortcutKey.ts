@@ -164,11 +164,11 @@ export function useShortcutKeyMode() {
   }
 
   return {
-    showModal, // 弹框对象
-    shortcutKeys, // 快捷键对象
-    shortcutKeyStr, // 单个修改的快捷键
-    shortcutKeyTip, // 快捷键输入框底部注释
-    hasSameShortcutKey, // 是否有相同的快捷键
+    showModal, // Đối tượng hộp thoại
+    shortcutKeys, // Đối tượng phím tắt
+    shortcutKeyStr, // Phím tắt đang được sửa
+    shortcutKeyTip, // Ghi chú bên dưới ô nhập phím tắt
+    hasSameShortcutKey, // Có phím tắt bị trùng không
     setShortcutKeys,
     handleKeydown,
     handleEdit,

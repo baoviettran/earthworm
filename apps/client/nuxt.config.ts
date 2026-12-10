@@ -1,7 +1,7 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 
 const appScripts: any = [];
-if (process.env.NODE_ENV === "production") {
+if (process.env.NODE_ENV === "production" && process.env.CLARITY) {
   addClarity();
 }
 
@@ -28,6 +28,7 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
+      htmlAttrs: { lang: "vi" },
       title: "Earthworm",
       link: [{ rel: "icon", href: "/favicon.ico" }],
       script: appScripts,

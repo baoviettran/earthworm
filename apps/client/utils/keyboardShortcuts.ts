@@ -22,7 +22,7 @@ function parseKey(keyString: string) {
   const keys = keyString.toLowerCase().split("+");
 
   const result = {
-    key: keys[keys.length - 1], // 取数组最后一个元素作为 key
+    key: keys[keys.length - 1], // Lấy phần tử cuối cùng của mảng làm key
     ctrlKey: keys.includes("ctrl"),
     metaKey: keys.includes("command"),
   };

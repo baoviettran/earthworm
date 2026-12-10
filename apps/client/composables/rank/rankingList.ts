@@ -35,22 +35,22 @@ export function cacheRanking() {
 export const useRanking = defineStore("ranking", () => {
   const { saveRankingCache, getRankingCache, hasRankingCache, cleanRankingCache } = cacheRanking();
 
-  const rankModal = ref(false); // 需要作用于不同页面
+  const rankModal = ref(false); // Cần dùng chung cho nhiều trang
   const isLoading = ref(false);
   const currentPeriod = ref<string>("weekly");
   const rankingList = ref<RankingItem[]>([]);
   const rankingSelf = ref<RankingSelf | null>(null);
   const rankingPeriodList = [
     {
-      label: "周排行",
+      label: "Xếp hạng tuần",
       value: "weekly",
     },
     {
-      label: "月排行",
+      label: "Xếp hạng tháng",
       value: "monthly",
     },
     {
-      label: "年排行",
+      label: "Xếp hạng năm",
       value: "yearly",
     },
   ];
@@ -86,7 +86,7 @@ export const useRanking = defineStore("ranking", () => {
 
     // 加载中不允许切换
     if (isLoading.value) {
-      toast.warning("请等待当前排行榜加载完成", { duration: 1200 });
+      toast.warning("Đợi bảng xếp hạng hiện tại tải xong đã nhé", { duration: 1200 });
       return;
     }
 

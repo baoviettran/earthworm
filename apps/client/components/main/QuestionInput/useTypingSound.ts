@@ -29,7 +29,7 @@ const PLAY_INTERVAL_TIME = 60;
 let audioCtxRef: AudioContext | null = null;
 let audioBuffer: AudioBuffer | null = null;
 export function useTypingSound() {
-  const lastPlayTime = ref(0); // 与上一次播放时间间隔
+  const lastPlayTime = ref(0); // Khoảng cách thời gian so với lần phát trước
 
   // 不需要等页面渲染就可以加载了（提前）
   if (!audioCtxRef) {

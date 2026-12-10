@@ -126,9 +126,9 @@ export class RankService {
     const rankKey = this.rankKeys[period];
     try {
       await this.redis.del(rankKey);
-      this.logger.verbose(`${period}重置排行榜成功: ${new Date()}`);
+      this.logger.verbose(`Đặt lại bảng xếp hạng ${period} thành công: ${new Date()}`);
     } catch (error) {
-      this.logger.error(`${period}重置排行榜时发生错误: ${error}`);
+      this.logger.error(`Lỗi khi đặt lại bảng xếp hạng ${period}: ${error}`);
     }
   }
 }

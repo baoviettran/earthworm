@@ -26,13 +26,13 @@
           class="btn btn-outline btn-sm"
           @click="showQuestion"
         >
-          再来一次
+          Làm lại lần nữa
         </button>
         <button
           class="btn btn-outline btn-sm ml-6"
           @click="goToNextQuestion"
         >
-          下一题
+          Câu tiếp theo
         </button>
       </div>
       <div class="md:hidden">
@@ -84,7 +84,7 @@ function usePlayEnglishSound() {
 
 function registerShortcutKeyForNextQuestion() {
   function handleKeydown(e: KeyboardEvent) {
-    e.preventDefault(); // 阻止到下一个页面的默认按键动作
+    e.preventDefault(); // Chặn hành động mặc định của phím khi chuyển sang trang tiếp theo
     goToNextQuestion();
   }
   onMounted(() => {

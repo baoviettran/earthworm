@@ -46,13 +46,13 @@ export function useWrapperQuestionInput() {
   }
 
   function handleAnswerRight() {
-    courseTimer.timeEnd(String(courseStore.statementIndex)); // 停止当前题目的计时
+    courseTimer.timeEnd(String(courseStore.statementIndex)); // Dừng bấm giờ cho câu hiện tại
     playRightSound();
 
     if (isAutoNextQuestion()) {
       // 自动下一题
       if (courseStore.isAllDone()) {
-        blurInput(); // 失去输入焦点，防止结束时光标仍然在输入框，造成后续结算面板回车事件无法触发
+        blurInput(); // Bỏ focus khỏi ô nhập, tránh con trỏ vẫn nằm trong ô nhập khi kết thúc làm bảng tổng kết không nhận được phím Enter
         showSummary();
       }
       courseStore.toNextStatement();

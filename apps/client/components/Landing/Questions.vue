@@ -4,8 +4,8 @@
     id="faq"
   >
     <CommonTitle
-      title="常见问题解答"
-      :description="[`如果您找不到所需的内容，请加入 Telegram 群组`, `我们会尽快回复您！`]"
+      title="Câu hỏi thường gặp"
+      :description="[`Nếu bạn không tìm thấy nội dung mình cần, hãy tham gia nhóm Telegram`, `Chúng mình sẽ phản hồi bạn sớm nhất có thể!`]"
     />
     <div class="divide-y divide-gray-100 py-16 dark:divide-gray-800">
       <template
@@ -48,29 +48,29 @@
 <script setup lang="ts">
 const QUESTIONS = [
   {
-    title: "如何向开发团队提出更多的功能需求？",
+    title: "Làm sao để đề xuất thêm tính năng cho đội phát triển?",
     content: [
-      "可以加入我们官方 Telegram 群组, 详细的描述您想要的功能以及告知这个功能想要解决的问题是什么",
-      "也可以去 github/issues 来提交您想要的功能需求",
+      "Bạn có thể tham gia nhóm Telegram chính thức của chúng mình, mô tả chi tiết tính năng bạn muốn và cho biết tính năng đó giúp giải quyết vấn đề gì",
+      "Bạn cũng có thể vào github/issues để gửi đề xuất tính năng mình muốn",
     ],
   },
   {
-    title: "如何向开发团队报告我在应用中遇到的错误或漏洞？",
+    title: "Làm sao để báo lỗi hoặc lỗ hổng mình gặp trong ứng dụng cho đội phát triển?",
     content: [
-      "如果您在应用中发现了错误或漏洞，可以加入我们官方 Telegram 群组，提供详细的描述和重现问题的步骤，当然最好提供一个小视频 🤪",
+      "Nếu bạn phát hiện lỗi hoặc lỗ hổng trong ứng dụng, hãy tham gia nhóm Telegram chính thức của chúng mình, mô tả chi tiết kèm các bước tái hiện lỗi, tốt nhất là gửi kèm một video ngắn 🤪",
     ],
   },
   {
-    title: "如何为 Earthworm 贡献代码？",
+    title: "Làm sao để đóng góp mã nguồn cho Earthworm?",
     content: [
-      "我们提供了完整的贡献代码指南，可以先读一读(页脚处有链接)",
-      "去 github/issues 逛一逛， 也可以基于你在使用中遇到的问题提一个 issue 并且自己尝试修复",
+      "Chúng mình có hướng dẫn đóng góp mã nguồn đầy đủ, bạn có thể đọc qua trước (có liên kết ở chân trang)",
+      "Ghé qua github/issues xem thử, hoặc tạo một issue dựa trên vấn đề bạn gặp khi sử dụng và tự thử sửa nhé",
     ],
   },
   {
-    title: "Earthworm 项目是完全免费的吗？",
+    title: "Dự án Earthworm có hoàn toàn miễn phí không?",
     content: [
-      "不完全免费，因为想要长久发展收费是必然的。未来会采用订阅模式，为会员提供更多的学习内容和功能",
+      "Không hoàn toàn miễn phí, vì muốn phát triển lâu dài thì thu phí là điều tất yếu. Trong tương lai sẽ áp dụng mô hình đăng ký gói, mang đến cho thành viên nhiều nội dung học và tính năng hơn",
     ],
   },
 ];

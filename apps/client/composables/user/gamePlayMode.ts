@@ -6,8 +6,8 @@ export enum GamePlayMode {
 }
 
 export const gamePlayModeLabels: { [key in GamePlayMode]: string } = {
-  [GamePlayMode.ChineseToEnglish]: "中译英",
-  [GamePlayMode.Dictation]: "听写",
+  [GamePlayMode.ChineseToEnglish]: "Dịch Việt–Anh",
+  [GamePlayMode.Dictation]: "Nghe chép",
 };
 
 const GamePlayModeKey = "gamePlayMode";

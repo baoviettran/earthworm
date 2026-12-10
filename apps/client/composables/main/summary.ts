@@ -20,7 +20,7 @@ export function useSummary() {
 }
 
 export const defaultEnSentence = "To be, or not to be, that is the question.";
-export const defaultZhSentence = "生存还是毁灭，这是一个问题。";
+export const defaultZhSentence = "Tồn tại hay không tồn tại, đó là câu hỏi.";
 
 const enSentence = ref(defaultEnSentence);
 const zhSentence = ref(defaultZhSentence);
@@ -32,12 +32,13 @@ export function useDailySentence() {
   const getDailySentence = async () => {
     if (!hasLoadingDailySentence.value) {
       hasLoadingDailySentence.value = true;
-      const { en, zh } = await fetchDailySentence().catch((err) => {
+      const { en } = await fetchDailySentence().catch((err) => {
         hasLoadingDailySentence.value = false;
         return Promise.reject(err);
       });
       enSentence.value = en;
-      zhSentence.value = zh;
+      // iciba only provides a Chinese translation, which Vietnamese learners cannot use.
+      zhSentence.value = "";
     }
   };
 

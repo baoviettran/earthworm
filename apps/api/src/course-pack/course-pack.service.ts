@@ -40,7 +40,7 @@ export class CoursePackService {
   async findFounderOnly() {
     const coursePacks = await this.db.query.coursePack.findMany({
       orderBy: asc(coursePack.order),
-      where: and(eq(coursePack.shareLevel, "founder_only")), // TODO 缺一个 shareLevel 的枚举类型
+      where: and(eq(coursePack.shareLevel, "founder_only")), // TODO thiếu kiểu enum cho shareLevel
     });
 
     return coursePacks;

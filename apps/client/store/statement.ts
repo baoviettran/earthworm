@@ -55,7 +55,7 @@ export function useStatement() {
     // 设置间隔性自动保存
     setInterval(() => {
       saveProgress();
-    }, INTERVAL_TIME); // 每5分钟自动保存一次
+    }, INTERVAL_TIME); // Tự động lưu mỗi 5 phút một lần
 
     function saveProgress() {
       if (!isSaveStatement) return;

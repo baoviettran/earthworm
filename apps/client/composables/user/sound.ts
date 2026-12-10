@@ -10,7 +10,7 @@ export function useAutoPronunciation() {
     isTrue: isAutoPlaySound,
     toggle: toggleAutoPlaySound,
     remove: removeAutoPlaySound,
-  } = useLocalStorageBoolean(AUTO_PRONUNCIATION, true); // 默认开启
+  } = useLocalStorageBoolean(AUTO_PRONUNCIATION, true); // Bật theo mặc định
 
   return {
     autoPlaySound,
@@ -26,7 +26,7 @@ export function useKeyboardSound() {
     isTrue: isKeyboardSoundEnabled,
     toggle: toggleKeyboardSound,
     remove: removeKeyboardSound,
-  } = useLocalStorageBoolean(KEYBOARD_SOUND_KEY, true); // 默认开启
+  } = useLocalStorageBoolean(KEYBOARD_SOUND_KEY, true); // Bật theo mặc định
 
   return {
     keyboardSound,
@@ -42,7 +42,7 @@ export function useAutoPlayEnglish() {
     isTrue: isAutoPlayEnglish,
     toggle: toggleAutoPlayEnglish,
     remove: removeAutoPlayEnglish,
-  } = useLocalStorageBoolean(AUTO_PLAYENGLISH, true); // 默认开启
+  } = useLocalStorageBoolean(AUTO_PLAYENGLISH, true); // Bật theo mặc định
 
   return {
     autoPlayEnglish,

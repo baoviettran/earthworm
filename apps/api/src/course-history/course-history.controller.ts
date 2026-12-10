@@ -12,7 +12,7 @@ export class CourseHistoryController {
   constructor(private readonly courseHistoryService: CourseHistoryService) {}
 
   @ApiOperation({
-    summary: "获取登陆用户的所有课程历史记录",
+    summary: "Lấy toàn bộ lịch sử bài học của người dùng đã đăng nhập",
   })
   @UseGuards(AuthGuard)
   @Get("")

@@ -36,7 +36,7 @@ export async function fetchCurrentUser() {
   return {
     ...logtoUserInfo,
     ...extraInfo,
-    avatar: logtoUserInfo!.picture || "", // 添加 avatar 字段，默认值为 picture （ picture 这个属性不够清晰 不喜欢）
-    id: logtoUserInfo!.sub || "", // logto 把 user 唯一 id  叫做 sub ， 不喜欢
+    avatar: logtoUserInfo!.picture || "", // Thêm trường avatar, mặc định lấy từ picture (thuộc tính picture tên chưa rõ nghĩa, không thích)
+    id: logtoUserInfo!.sub || "", // logto gọi id duy nhất của user là sub, không thích
   } as User;
 }

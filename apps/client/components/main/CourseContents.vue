@@ -7,7 +7,7 @@
       }"
     >
       <CommonModalHeader
-        title="课程目录"
+        title="Mục lục bài học"
         @close="hideCourseContents"
       />
       <!-- 添加选项菜单 -->
@@ -59,7 +59,7 @@
               @click=""
               class="flex w-11 flex-shrink-0 cursor-pointer items-center justify-center transition-transform duration-300 hover:scale-110"
             >
-              <UTooltip text="播放发音">
+              <UTooltip text="Phát âm">
                 <UIcon
                   name="i-ph-speaker-simple-high"
                   class="ml-1 inline-block h-7 w-7 cursor-pointer"
@@ -91,11 +91,11 @@ const contentsList = computed(() => {
   return coursesStore.currentCourse?.statements || [];
 });
 
-const filterOption = ref("all"); // 新增过滤选项
+const filterOption = ref("all"); // Thêm tùy chọn lọc
 const options = [
-  { label: "全部", value: "all" },
-  { label: "已经掌握", value: "mastered" },
-  { label: "未掌握", value: "notMastered" },
+  { label: "Tất cả", value: "all" },
+  { label: "Đã thuộc", value: "mastered" },
+  { label: "Chưa thuộc", value: "notMastered" },
 ];
 const filteredContentsList = computed(() => {
   if (filterOption.value === "mastered") {
@@ -103,7 +103,7 @@ const filteredContentsList = computed(() => {
   } else if (filterOption.value === "notMastered") {
     return contentsList.value.filter((item) => !item.isMastered);
   }
-  return contentsList.value; // 默认显示全部
+  return contentsList.value; // Mặc định hiện tất cả
 });
 
 function jumpTo(index: number, item: any) {

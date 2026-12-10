@@ -11,13 +11,13 @@ const weeks: Record<number, string> = {
   6: "Sat",
 };
 const weeksZh: Record<number, string> = {
-  0: "周日",
-  1: "周一",
-  2: "周二",
-  3: "周三",
-  4: "周四",
-  5: "周五",
-  6: "周六",
+  0: "CN",
+  1: "T2",
+  2: "T3",
+  3: "T4",
+  4: "T5",
+  5: "T6",
+  6: "T7",
 };
 const months: Record<number, string> = {
   0: "January",
@@ -34,18 +34,18 @@ const months: Record<number, string> = {
   11: "December",
 };
 const monthsZh: Record<number, string> = {
-  0: "一月",
-  1: "二月",
-  2: "三月",
-  3: "四月",
-  4: "五月",
-  5: "六月",
-  6: "七月",
-  7: "八月",
-  8: "九月",
-  9: "十月",
-  10: "十一月",
-  11: "十二月",
+  0: "T1",
+  1: "T2",
+  2: "T3",
+  3: "T4",
+  4: "T5",
+  5: "T6",
+  6: "T7",
+  7: "T8",
+  8: "T9",
+  9: "T10",
+  10: "T11",
+  11: "T12",
 };
 
 export interface EmitsType {

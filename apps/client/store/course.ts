@@ -65,7 +65,7 @@ export const useCourseStore = defineStore("course", () => {
         return index;
       }
     }
-    return -1; // 没有找到未掌握的元素
+    return -1; // Không tìm thấy phần tử nào chưa thuộc
   }
 
   function toPreviousStatement() {
