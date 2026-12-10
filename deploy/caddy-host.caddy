@@ -5,11 +5,11 @@
 # Both sites use the existing Cloudflare origin cert, which covers *.hoangtu34.dpdns.org.
 
 english.hoangtu34.dpdns.org {
-	tls /etc/caddy/origin/english.hoangtu34.dpdns.org.pem /etc/caddy/origin/english.hoangtu34.dpdns.org.key
+	tls /etc/caddy/origin/learn.hoangtu34.dpdns.org.pem /etc/caddy/origin/learn.hoangtu34.dpdns.org.key
 	reverse_proxy 127.0.0.1:8091
 }
 
 auth.hoangtu34.dpdns.org {
-	tls /etc/caddy/origin/auth.hoangtu34.dpdns.org.pem /etc/caddy/origin/auth.hoangtu34.dpdns.org.key
+	tls /etc/caddy/origin/learn.hoangtu34.dpdns.org.pem /etc/caddy/origin/learn.hoangtu34.dpdns.org.key
 	reverse_proxy 127.0.0.1:3010
 }
