@@ -1,3 +1,5 @@
+import defaultTheme from "tailwindcss/defaultTheme";
+
 /** @type {import('tailwindcss').Config} */
 export default {
   darkMode: "class",
@@ -40,7 +42,8 @@ export default {
         "theme-dark": "#05051d",
       },
       fontFamily: {
-        customFont: ["CustomFont", "sans-serif"], // 自定义字体
+        sans: ["Be Vietnam Pro", ...defaultTheme.fontFamily.sans],
+        customFont: ["CustomFont", "Be Vietnam Pro", "sans-serif"], // 自定义字体
       },
       borderColor: {
         "theme-dark": "#05051d",

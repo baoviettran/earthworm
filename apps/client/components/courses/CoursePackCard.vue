@@ -4,16 +4,17 @@
     @click="$emit('cardClick', coursePack)"
   >
     <figure class="relative aspect-video overflow-hidden">
-      <NuxtImg
+      <img
         :src="coursePack.cover"
-        :placeholder="[288, 180]"
+        :alt="coursePack.title"
         width="288"
         height="180"
+        loading="lazy"
         class="inset-0 h-full w-full object-cover"
       />
     </figure>
     <div class="card-body">
-      <h2 class="card-title truncate">{{ coursePack.title }}</h2>
+      <h2 class="card-title line-clamp-2">{{ coursePack.title }}</h2>
       <p
         class="description-text"
         :title="coursePack.description"
@@ -60,7 +61,7 @@ defineEmits<{
 }
 
 .card-title {
-  @apply text-lg font-semibold;
+  @apply text-lg font-semibold leading-snug;
   flex-grow: 0;
 }
 

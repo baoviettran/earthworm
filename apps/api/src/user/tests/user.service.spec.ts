@@ -138,8 +138,8 @@ describe("UserService", () => {
       const courseEntity = await insertCourse(db, coursePackEntity.id);
       const result = await userService.setupNewUser(user, dto);
 
-      const expectedAvatar =
-        "https://earthworm-prod-1312884695.cos.ap-beijing.myqcloud.com/avatars/avatar5.png";
+      process.env.APP_URL = "https://earthworm.example";
+      const expectedAvatar = "https://earthworm.example/avatars/avatar5.svg";
       expect(result).toEqual({
         avatar: expectedAvatar,
         username: dto.username,

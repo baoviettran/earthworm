@@ -5,19 +5,18 @@
   >
     <div class="mx-auto my-5 text-center">
       <h2
-        class="bg-gradient-to-r from-purple-600 to-gray-200 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent dark:from-purple-600 dark:to-gray-100 lg:text-4xl xl:text-5xl"
+        class="bg-gradient-to-r from-purple-600 to-gray-200 bg-clip-text py-1 text-3xl font-extrabold leading-normal tracking-tight text-transparent dark:from-purple-600 dark:to-gray-100 lg:text-4xl xl:text-5xl"
       >
         Công cụ học tiếng Anh khiến bạn mê mẩn
       </h2>
 
       <div class="mt-5 text-sm md:text-base xl:text-lg">
         <p class="pt-2 text-center text-gray-500 dark:text-gray-300 lg:text-xl">
-          Áp dụng<span class="text-purple-400 dark:text-purple-200"> ghép từ thành câu </span>, <span
-            class="text-purple-400 dark:text-purple-200"
-          >
-            i + 1 </span
-          >, <span class="text-purple-400 dark:text-purple-200"> bắt đầu từ đích đến </span
-          > cùng các lý thuyết học tập khác để giúp bạn tiếp thu tiếng Anh
+          Áp dụng
+          <span class="text-purple-400 dark:text-purple-200">ghép từ thành câu</span>,
+          <span class="text-purple-400 dark:text-purple-200">i + 1</span>,
+          <span class="text-purple-400 dark:text-purple-200">bắt đầu từ đích đến</span>
+          cùng các lý thuyết học tập khác để giúp bạn tiếp thu tiếng Anh
         </p>
         <p class="pt-2 text-center text-gray-500 dark:text-gray-300 lg:text-xl">
           Liên tục<span class="text-purple-400 dark:text-purple-200"> lặp lại </span>để hình thành trí nhớ cơ bắp
@@ -130,9 +129,10 @@ function handleKeydown() {
 
 strong {
   z-index: 2;
-  font-family: "Avalors Personal Use";
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 600;
   font-size: 15px;
-  letter-spacing: 5px;
+  letter-spacing: 0.5px;
   color: #ffffff;
   /* text-shadow: 0 0 4px white; */
 }

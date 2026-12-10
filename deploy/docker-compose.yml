@@ -86,6 +86,7 @@ services:
       LOGTO_M2M_API: https://default.logto.app/api
       LOGTO_ENDPOINT: https://${AUTH_DOMAIN}/
       BACKEND_ENDPOINT: ${BACKEND_ENDPOINT}
+      APP_URL: https://${APP_DOMAIN}
 
   web:
     build:

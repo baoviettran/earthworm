@@ -26,8 +26,7 @@ const courses = fs.readdirSync(path.resolve(__dirname, "../data/courses"));
       creatorId: "1",
       shareLevel: "public",
       isFree: true,
-      cover:
-        "https://earthworm-prod-1312884695.cos.ap-beijing.myqcloud.com/course-packs/xingrong.jpg",
+      cover: "/covers/xingrong.svg",
     })
     .returning();
 

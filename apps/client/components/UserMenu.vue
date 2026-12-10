@@ -96,12 +96,6 @@ const showMenuOptions = computed(() => {
       icon: "i-ph-book",
     },
     {
-      title: "Trình soạn thảo",
-      name: "setting",
-      eventName: handleGoToEditor,
-      icon: "i-ph-planet-duotone",
-    },
-    {
       title: "Tài liệu hướng dẫn",
       name: "helpDocs",
       eventName: handleHelpDocs,
@@ -160,11 +154,6 @@ function handleLogout() {
       signOut();
     },
   });
-}
-
-function handleGoToEditor() {
-  closeUserMenu();
-  window.open("https://earthworm-editor.cuixueshe.com", "_blank");
 }
 </script>
 

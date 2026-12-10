@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <g fill="#ffffff" fill-opacity="0.12" font-family="Georgia, serif" font-size="64" font-weight="700">
+    <text x="40" y="90">I like</text><text x="360" y="170">the food</text><text x="90" y="330">every day</text>
+  </g>
+  <g transform="translate(250 175)">
+    <path d="M0 80 C0 40 40 40 40 70 C40 100 80 100 80 60 C80 25 120 25 120 50" fill="none" stroke="#fde68a" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="120" cy="32" r="26" fill="#fde68a"/>
+    <circle cx="112" cy="27" r="5" fill="#1f2937"/><circle cx="130" cy="27" r="5" fill="#1f2937"/>
+  </g>
+  <text x="320" y="345" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Tiếng Anh từ con số 0</text>
+</svg>

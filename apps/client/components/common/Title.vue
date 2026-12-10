@@ -1,7 +1,7 @@
 <template>
   <div class="mx-auto my-5 text-center">
     <h2
-      class="bg-gradient-to-r from-purple-600 to-gray-200 bg-clip-text text-3xl font-extrabold tracking-tight text-transparent dark:from-purple-600 dark:to-gray-100 lg:text-4xl xl:text-5xl"
+      class="bg-gradient-to-r from-purple-600 to-gray-200 bg-clip-text py-1 text-3xl font-extrabold leading-normal tracking-tight text-transparent dark:from-purple-600 dark:to-gray-100 lg:text-4xl xl:text-5xl"
     >
       {{ title }}
     </h2>

@@ -96,7 +96,7 @@ export class UserService {
   private getAvatarUrl() {
     const order = this.getRandomNumber();
 
-    return `https://earthworm-prod-1312884695.cos.ap-beijing.myqcloud.com/avatars/avatar${order}.png`;
+    return new URL(`/avatars/avatar${order}.svg`, process.env.APP_URL).href;
   }
 
   private getRandomNumber() {

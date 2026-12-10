@@ -1,6 +1,6 @@
 <template>
   <div class="text-center">
-    <div class="mb-4 mt-10 text-2xl dark:text-gray-50">
+    <div class="mb-4 mt-10 text-2xl leading-relaxed dark:text-gray-50">
       {{ courseStore.currentStatement?.chinese || "Tồn tại hay không tồn tại, đó là vấn đề" }}
     </div>
     <MainQuestionInput />

@@ -98,7 +98,7 @@ export const tpl_1 = ({
           type: "p",
           props: {
             tw: "text-lg mb-2",
-            children: "© earthworm.cuixueshe.com",
+            children: "© Earthworm",
           },
         },
       ],
