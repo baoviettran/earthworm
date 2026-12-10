@@ -21,7 +21,7 @@ until dc exec -T logto-db pg_isready -U postgres >/dev/null 2>&1; do sleep 1; do
 pw=$(grep '^LOGTO_PG_PASSWORD=' .env | cut -d= -f2-)
 dc exec -T logto-db psql -q -U postgres -c "ALTER USER postgres PASSWORD '$pw';"
 
-dc build
+docker image inspect earthworm-api earthworm-web >/dev/null 2>&1 || dc build
 dc up -d db redis logto
 until curl -fsS -o /dev/null "http://127.0.0.1:$(grep '^LOGTO_PORT=' .env | cut -d= -f2-)/api/status"; do sleep 2; done
 
