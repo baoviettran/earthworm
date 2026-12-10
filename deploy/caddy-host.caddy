@@ -2,7 +2,7 @@
 #   sudo cp caddy-host.caddy /etc/caddy/earthworm.caddy
 #   echo 'import /etc/caddy/earthworm.caddy' | sudo tee -a /etc/caddy/Caddyfile
 #   sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
-# Certificates are Cloudflare origin certs placed in /etc/caddy/origin/.
+# Both sites use the existing Cloudflare origin cert, which covers *.hoangtu34.dpdns.org.
 
 english.hoangtu34.dpdns.org {
 	tls /etc/caddy/origin/english.hoangtu34.dpdns.org.pem /etc/caddy/origin/english.hoangtu34.dpdns.org.key
