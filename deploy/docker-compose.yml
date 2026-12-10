@@ -1,0 +1,105 @@
+name: earthworm
+
+x-client-args: &client-args
+  API_BASE: https://${APP_DOMAIN}/api
+  LOGTO_ENDPOINT: https://${AUTH_DOMAIN}/
+  LOGTO_APP_ID: ${LOGTO_APP_ID}
+  BACKEND_ENDPOINT: ${BACKEND_ENDPOINT}
+  LOGTO_SIGN_IN_REDIRECT_URI: https://${APP_DOMAIN}/callback
+  LOGTO_SIGN_OUT_REDIRECT_URI: https://${APP_DOMAIN}/
+
+services:
+  db:
+    image: postgres:14-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: earthworm
+      POSTGRES_PASSWORD: ${PG_PASSWORD}
+      POSTGRES_DB: earthworm
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U earthworm"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis:/data
+
+  logto-db:
+    image: postgres:14-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${LOGTO_PG_PASSWORD}
+    volumes:
+      - ./.volumes/logto_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  logto:
+    # Pinned to the version that produced logto_db_init_data.zip.
+    image: svhd/logto:1.18.0
+    restart: unless-stopped
+    depends_on:
+      logto-db:
+        condition: service_healthy
+    entrypoint: ["sh", "-c", "npm run cli db seed -- --swe && npm start"]
+    environment:
+      TRUST_PROXY_HEADER: "1"
+      DB_URL: postgres://postgres:${LOGTO_PG_PASSWORD}@logto-db:5432/logto
+      PORT: "3010"
+      ADMIN_PORT: "3011"
+      ENDPOINT: https://${AUTH_DOMAIN}
+      ADMIN_ENDPOINT: http://localhost:3011
+    ports:
+      - 127.0.0.1:${LOGTO_PORT:-3010}:3010
+      # Admin console stays off the internet: reach it with ssh -L 3011:127.0.0.1:3011.
+      - 127.0.0.1:3011:3011
+
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: api
+    image: earthworm-api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      DATABASE_URL: postgres://earthworm:${PG_PASSWORD}@db:5432/earthworm
+      REDIS_URL: redis://redis:6379
+      SECRET: ${API_SECRET}
+      LOGTO_CLIENT_ID: ${LOGTO_M2M_ID}
+      LOGTO_CLIENT_SECRET: ${LOGTO_M2M_SECRET}
+      LOGTO_M2M_API: https://default.logto.app/api
+      LOGTO_ENDPOINT: https://${AUTH_DOMAIN}/
+      BACKEND_ENDPOINT: ${BACKEND_ENDPOINT}
+
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: web
+      args: *client-args
+    image: earthworm-web
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - 127.0.0.1:${WEB_PORT:-8091}:80
+
+volumes:
+  db:
+  redis:

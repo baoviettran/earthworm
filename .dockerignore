@@ -1,0 +1,14 @@
+**/node_modules
+**/.nuxt
+**/.output
+**/dist
+**/.env
+**/.env.*
+.git
+.volumes
+logto_db_init_data.zip
+packages/xingrong-courses/data/pdf
+packages/docs
+assets
+deploy/.env
+scripts/vi

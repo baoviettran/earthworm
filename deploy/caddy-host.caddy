@@ -1,0 +1,15 @@
+# Site blocks for the host Caddy. Install with:
+#   sudo cp caddy-host.caddy /etc/caddy/earthworm.caddy
+#   echo 'import /etc/caddy/earthworm.caddy' | sudo tee -a /etc/caddy/Caddyfile
+#   sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
+# Certificates are Cloudflare origin certs placed in /etc/caddy/origin/.
+
+english.hoangtu34.dpdns.org {
+	tls /etc/caddy/origin/english.hoangtu34.dpdns.org.pem /etc/caddy/origin/english.hoangtu34.dpdns.org.key
+	reverse_proxy 127.0.0.1:8091
+}
+
+auth.hoangtu34.dpdns.org {
+	tls /etc/caddy/origin/auth.hoangtu34.dpdns.org.pem /etc/caddy/origin/auth.hoangtu34.dpdns.org.key
+	reverse_proxy 127.0.0.1:3010
+}

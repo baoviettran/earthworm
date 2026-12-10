@@ -138,3 +138,7 @@ dist
 .volumes
 cache
 course-db
+
+# deploy
+deploy/.env
+deploy/.volumes
