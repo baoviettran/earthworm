@@ -1,621 +1,621 @@
 [
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "老师",
+		"chinese": "giáo viên",
 		"english": "the teacher",
 		"soundmark": "/ðə/ /'titʃɚ/"
 	},
 	{
-		"chinese": "老师允许",
+		"chinese": "giáo viên cho phép",
 		"english": "the teacher permits",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "唱歌",
+		"chinese": "hát",
 		"english": "to sing",
 		"soundmark": "/tə/ /sɪŋ/"
 	},
 	{
-		"chinese": "课堂",
+		"chinese": "giờ học",
 		"english": "class",
 		"soundmark": "/klæs/"
 	},
 	{
-		"chinese": "在",
+		"chinese": "trong",
 		"english": "in",
 		"soundmark": "/ɪn/"
 	},
 	{
-		"chinese": "在课堂",
+		"chinese": "trong giờ học",
 		"english": "in the class",
 		"soundmark": "/ɪn/ /ðə/ /klæs/"
 	},
 	{
-		"chinese": "音乐",
+		"chinese": "âm nhạc",
 		"english": "music",
 		"soundmark": "/'mjuzɪk/"
 	},
 	{
-		"chinese": "在音乐课",
+		"chinese": "trong giờ học âm nhạc",
 		"english": "in the music class",
 		"soundmark": "/ɪn/ /ðə/ /'mjuzɪk/ /klæs/"
 	},
 	{
-		"chinese": "在音乐课唱歌",
+		"chinese": "hát trong giờ học âm nhạc",
 		"english": "to sing in the music class",
 		"soundmark": "/tə/ /sɪŋ/ /ɪn/ /ðə/ /'mjuzɪk/ /klæs/"
 	},
 	{
-		"chinese": "在音乐课唱歌(ing形式)",
+		"chinese": "việc hát trong giờ học âm nhạc",
 		"english": "singing in the music class",
 		"soundmark": "/'sɪŋɪŋ/ /ɪn/ /ðə/ /'mjuzɪk/ /klæs/"
 	},
 	{
-		"chinese": "老师允许",
+		"chinese": "giáo viên cho phép",
 		"english": "the teacher permits",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "老师允许在音乐课唱歌",
+		"chinese": "Giáo viên cho phép hát trong giờ học âm nhạc",
 		"english": "the teacher permits singing in the music class",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /'sɪŋɪŋ/ /ɪn/ /ðə/ /'mjuzɪk/ /klæs/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "him",
 		"soundmark": "/hɪm/"
 	},
 	{
-		"chinese": "老师允许他",
+		"chinese": "giáo viên cho phép anh ấy",
 		"english": "the teacher permits him",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /hɪm/"
 	},
 	{
-		"chinese": "在音乐课唱歌",
+		"chinese": "hát trong giờ học âm nhạc",
 		"english": "to sing in the music class",
 		"soundmark": "/tə/ /sɪŋ/ /ɪn/ /ðə/ /'mjuzɪk/ /klæs/"
 	},
 	{
-		"chinese": "老师允许他在音乐课唱歌",
+		"chinese": "Giáo viên cho phép anh ấy hát trong giờ học âm nhạc",
 		"english": "the teacher permits him to sing in the music class",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /hɪm/ /tə/ /sɪŋ/ /ɪn/ /ðə/ /'mjuzɪk/ /klæs/"
 	},
 	{
-		"chinese": "大海",
+		"chinese": "biển",
 		"english": "the sea",
 		"soundmark": "/ðə/ /si/"
 	},
 	{
-		"chinese": "在......里",
+		"chinese": "trong",
 		"english": "in",
 		"soundmark": "/ɪn/"
 	},
 	{
-		"chinese": "在大海里",
+		"chinese": "ở biển",
 		"english": "in the sea",
 		"soundmark": "/ɪn/ /ðə/ /si/"
 	},
 	{
-		"chinese": "游泳",
+		"chinese": "bơi",
 		"english": "to swim",
 		"soundmark": "/tə/ /swɪm/"
 	},
 	{
-		"chinese": "在大海里游泳",
+		"chinese": "bơi ở biển",
 		"english": "to swim in the sea",
 		"soundmark": "/tə/ /swɪm/ /ɪn/ /ðə/ /si/"
 	},
 	{
-		"chinese": "日落",
+		"chinese": "hoàng hôn",
 		"english": "sunset",
 		"soundmark": "/'sʌnsɛt/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在日落之前",
+		"chinese": "trước hoàng hôn",
 		"english": "before sunset",
 		"soundmark": "/bɪ'fɔr/ /'sʌnsɛt/"
 	},
 	{
-		"chinese": "在日落之前在大海里游泳",
+		"chinese": "bơi ở biển trước khi mặt trời lặn",
 		"english": "to swim in the sea before sunset",
 		"soundmark": "/tə/ /swɪm/ /ɪn/ /ðə/ /si/ /bɪ'fɔr/ /'sʌnsɛt/"
 	},
 	{
-		"chinese": "在日落之前在大海里游泳(ing形式)",
+		"chinese": "việc bơi ở biển trước khi mặt trời lặn",
 		"english": "swimming in the sea before sunset",
 		"soundmark": "/'swɪmɪŋ/ /ɪn/ /ðə/ /si/ /bɪ'fɔr/ /'sʌnsɛt/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "政策",
+		"chinese": "chính sách",
 		"english": "the policy",
 		"soundmark": "/ðə/ /ˈpɑləsi/"
 	},
 	{
-		"chinese": "政策允许",
+		"chinese": "chính sách cho phép",
 		"english": "the policy permits",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "政策允许在日落之前在大海里游泳",
+		"chinese": "Chính sách cho phép bơi ở biển trước khi mặt trời lặn",
 		"english": "the policy permits swimming in the sea before sunset",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'swɪmɪŋ/ /ɪn/ /ðə/ /si/ /bɪ'fɔr/ /'sʌnsɛt/"
 	},
 	{
-		"chinese": "父亲",
+		"chinese": "cha",
 		"english": "father",
 		"soundmark": "/'fɑðɚ/"
 	},
 	{
-		"chinese": "他的",
+		"chinese": "của anh ấy",
 		"english": "his",
 		"soundmark": "/hɪz/"
 	},
 	{
-		"chinese": "他的父亲",
+		"chinese": "bố của anh ấy",
 		"english": "his father",
 		"soundmark": "/hɪz/ /'fɑðɚ/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "他的父亲允许",
+		"chinese": "bố của anh ấy cho phép",
 		"english": "his father permits",
 		"soundmark": "/hɪz/ /'fɑðɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "him",
 		"soundmark": "/hɪm/"
 	},
 	{
-		"chinese": "他的父亲允许他",
+		"chinese": "bố của anh ấy cho phép anh ấy",
 		"english": "his father permits him",
 		"soundmark": "/hɪz/ /'fɑðɚ/ /pɚˈmɪts/ /hɪm/"
 	},
 	{
-		"chinese": "在日落之前在大海里游泳",
+		"chinese": "bơi ở biển trước khi mặt trời lặn",
 		"english": "to swim in the sea before sunset",
 		"soundmark": "/tə/ /swɪm/ /ɪn/ /ðə/ /si/ /bɪ'fɔr/ /'sʌnsɛt/"
 	},
 	{
-		"chinese": "他的父亲允许他在日落之前在大海里游泳",
+		"chinese": "Bố của anh ấy cho phép anh ấy bơi ở biển trước khi mặt trời lặn",
 		"english": "his father permits him to swim in the sea before sunset",
 		"soundmark": "/hɪz/ /'fɑðɚ/ /pɚˈmɪts/ /hɪm/ /tə/ /swɪm/ /ɪn/ /ðə/ /si/ /bɪ'fɔr/ /'sʌnsɛt/"
 	},
 	{
-		"chinese": "停止",
+		"chinese": "dừng lại",
 		"english": "to stop",
 		"soundmark": "/tə/ /stɑp/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "he",
 		"soundmark": "/hi/"
 	},
 	{
-		"chinese": "他停止",
+		"chinese": "anh ấy dừng lại",
 		"english": "he stops",
 		"soundmark": "/hi/ /stɑps/"
 	},
 	{
-		"chinese": "他停止(过去)",
+		"chinese": "anh ấy đã dừng lại",
 		"english": "he stopped",
 		"soundmark": "/hi/ /stɑpt/"
 	},
 	{
-		"chinese": "抽烟",
+		"chinese": "hút thuốc",
 		"english": "to smoke",
 		"soundmark": "/tə/ /smok/"
 	},
 	{
-		"chinese": "抽烟(ing形式)",
+		"chinese": "việc hút thuốc",
 		"english": "smoking",
 		"soundmark": "/'smokɪŋ/"
 	},
 	{
-		"chinese": "他停止抽烟",
+		"chinese": "Anh ấy đã bỏ hút thuốc",
 		"english": "he stopped smoking",
 		"soundmark": "/hi/ /stɑpt/ /'smokɪŋ/"
 	},
 	{
-		"chinese": "健康",
+		"chinese": "sức khỏe",
 		"english": "health",
 		"soundmark": "/hɛlθ/"
 	},
 	{
-		"chinese": "他的健康",
+		"chinese": "sức khỏe của anh ấy",
 		"english": "his health",
 		"soundmark": "/hɪz/ /hɛlθ/"
 	},
 	{
-		"chinese": "为了",
+		"chinese": "để",
 		"english": "for",
 		"soundmark": "/fɚ/"
 	},
 	{
-		"chinese": "为了他的健康",
+		"chinese": "vì sức khỏe của anh ấy",
 		"english": "for his health",
 		"soundmark": "/fɚ/ /hɪz/ /hɛlθ/"
 	},
 	{
-		"chinese": "他停止抽烟",
+		"chinese": "Anh ấy đã bỏ hút thuốc",
 		"english": "he stopped smoking",
 		"soundmark": "/hi/ /stɑpt/ /'smokɪŋ/"
 	},
 	{
-		"chinese": "他为了他的健康停止抽烟",
+		"chinese": "Anh ấy đã bỏ hút thuốc vì sức khỏe của mình",
 		"english": "he stopped smoking for his health",
 		"soundmark": "/hi/ /stɑpt/ /'smokɪŋ/ /fɚ/ /hɪz/ /hɛlθ/"
 	},
 	{
-		"chinese": "他停止抽烟",
+		"chinese": "Anh ấy đã bỏ hút thuốc",
 		"english": "he stopped smoking",
 		"soundmark": "/hi/ /stɑpt/ /'smokɪŋ/"
 	},
 	{
-		"chinese": "抽烟",
+		"chinese": "hút thuốc",
 		"english": "to smoke",
 		"soundmark": "/tə/ /smok/"
 	},
 	{
-		"chinese": "他停下来去抽烟",
+		"chinese": "Anh ấy đã dừng lại để hút thuốc",
 		"english": "he stopped to smoke",
 		"soundmark": "/hi/ /stɑpt/ /tə/ /smok/"
 	},
 	{
-		"chinese": "公交车",
+		"chinese": "xe buýt",
 		"english": "bus",
 		"soundmark": "/bʌs/"
 	},
 	{
-		"chinese": "停止",
+		"chinese": "điểm dừng",
 		"english": "stop",
 		"soundmark": "/stɑp/"
 	},
 	{
-		"chinese": "公交车站",
+		"chinese": "trạm xe buýt",
 		"english": "bus stop",
 		"soundmark": "/bʌs/ /stɑp/"
 	},
 	{
-		"chinese": "在公交车站",
+		"chinese": "ở trạm xe buýt",
 		"english": "at the bus stop",
 		"soundmark": "/ət/ /ðə/ /bʌs/ /stɑp/"
 	},
 	{
-		"chinese": "他停下来去抽烟",
+		"chinese": "Anh ấy đã dừng lại để hút thuốc",
 		"english": "he stopped to smoke",
 		"soundmark": "/hi/ /stɑpt/ /tə/ /smok/"
 	},
 	{
-		"chinese": "他在公交车站停下来去抽烟",
+		"chinese": "Anh ấy đã dừng lại ở trạm xe buýt để hút thuốc",
 		"english": "he stopped to smoke at the bus stop",
 		"soundmark": "/hi/ /stɑpt/ /tə/ /smok/ /ət/ /ðə/ /bʌs/ /stɑp/"
 	},
 	{
-		"chinese": "买",
+		"chinese": "mua",
 		"english": "to buy",
 		"soundmark": "/tə/ /baɪ/"
 	},
 	{
-		"chinese": "花",
+		"chinese": "hoa",
 		"english": "flower",
 		"soundmark": "/'flaʊɚ/"
 	},
 	{
-		"chinese": "一些",
+		"chinese": "một vài",
 		"english": "some",
 		"soundmark": "/səm/"
 	},
 	{
-		"chinese": "一些花",
+		"chinese": "vài bông hoa",
 		"english": "some flowers",
 		"soundmark": "/səm/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "买一些花",
+		"chinese": "mua vài bông hoa",
 		"english": "to buy some flowers",
 		"soundmark": "/tə/ /baɪ/ /səm/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "他停止",
+		"chinese": "anh ấy đã dừng lại",
 		"english": "he stopped",
 		"soundmark": "/hi/ /stɑpt/"
 	},
 	{
-		"chinese": "他停下来去买一些花",
+		"chinese": "Anh ấy đã dừng lại để mua vài bông hoa",
 		"english": "he stopped to buy some flowers",
 		"soundmark": "/hi/ /stɑpt/ /tə/ /baɪ/ /səm/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "路",
+		"chinese": "đường",
 		"english": "way",
 		"soundmark": "/we/"
 	},
 	{
-		"chinese": "他的",
+		"chinese": "của anh ấy",
 		"english": "his",
 		"soundmark": "/hɪz/"
 	},
 	{
-		"chinese": "他的路",
+		"chinese": "đường của anh ấy",
 		"english": "his way",
 		"soundmark": "/hɪz/ /we/"
 	},
 	{
-		"chinese": "家",
+		"chinese": "nhà",
 		"english": "home",
 		"soundmark": "/hom/"
 	},
 	{
-		"chinese": "他回家的路",
+		"chinese": "đường về nhà của anh ấy",
 		"english": "his way home",
 		"soundmark": "/hɪz/ /we/ /hom/"
 	},
 	{
-		"chinese": "在他回家的路上",
+		"chinese": "trên đường anh ấy về nhà",
 		"english": "on his way home",
 		"soundmark": "/ɑn/ /hɪz/ /we/ /hom/"
 	},
 	{
-		"chinese": "他停下来去买一些花",
+		"chinese": "Anh ấy đã dừng lại để mua vài bông hoa",
 		"english": "he stopped to buy some flowers",
 		"soundmark": "/hi/ /stɑpt/ /tə/ /baɪ/ /səm/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "他在他回家的路上停下来去买一些花",
+		"chinese": "Anh ấy đã dừng lại để mua vài bông hoa trên đường về nhà",
 		"english": "he stopped to buy some flowers on his way home",
 		"soundmark": "/hi/ /stɑpt/ /tə/ /baɪ/ /səm/ /'flaʊɚz/ /ɑn/ /hɪz/ /we/ /hom/"
 	},
 	{
-		"chinese": "买(ing形式)",
+		"chinese": "việc mua",
 		"english": "buying",
 		"soundmark": "/'baɪɪŋ/"
 	},
 	{
-		"chinese": "花",
+		"chinese": "hoa",
 		"english": "flowers",
 		"soundmark": "/'flaʊɚz/"
 	},
 	{
-		"chinese": "买花(ing形式)",
+		"chinese": "việc mua hoa",
 		"english": "buying flowers",
 		"soundmark": "/'baɪɪŋ/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "他停止",
+		"chinese": "anh ấy đã dừng lại",
 		"english": "he stopped",
 		"soundmark": "/hi/ /stɑpt/"
 	},
 	{
-		"chinese": "他停止买花",
+		"chinese": "Anh ấy đã thôi mua hoa",
 		"english": "he stopped buying flowers",
 		"soundmark": "/hi/ /stɑpt/ /'baɪɪŋ/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "her",
 		"soundmark": "/hɚ/"
 	},
 	{
-		"chinese": "为了",
+		"chinese": "để",
 		"english": "for",
 		"soundmark": "/fɚ/"
 	},
 	{
-		"chinese": "为她",
+		"chinese": "cho cô ấy",
 		"english": "for her",
 		"soundmark": "/fɚ/ /hɚ/"
 	},
 	{
-		"chinese": "他停止为她买花",
+		"chinese": "Anh ấy đã thôi mua hoa cho cô ấy",
 		"english": "he stopped buying flowers for her",
 		"soundmark": "/hi/ /stɑpt/ /'baɪɪŋ/ /'flaʊɚz/ /fɚ/ /hɚ/"
 	},
 	{
-		"chinese": "争吵",
+		"chinese": "cuộc cãi nhau",
 		"english": "fight",
 		"soundmark": "/faɪt/"
 	},
 	{
-		"chinese": "一次争吵",
+		"chinese": "một trận cãi nhau",
 		"english": "a fight",
 		"soundmark": "/ə/ /faɪt/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "有",
+		"chinese": "có",
 		"english": "have",
 		"soundmark": "/hæv/"
 	},
 	{
-		"chinese": "他们有",
+		"chinese": "họ có",
 		"english": "they have",
 		"soundmark": "/ðe/ /hæv/"
 	},
 	{
-		"chinese": "他们有一次争吵",
+		"chinese": "Họ cãi nhau một trận",
 		"english": "they have a fight",
 		"soundmark": "/ðe/ /hæv/ /ə/ /faɪt/"
 	},
 	{
-		"chinese": "他们(过去)有一次争吵",
+		"chinese": "Họ đã cãi nhau một trận",
 		"english": "they had a fight",
 		"soundmark": "/ðe/ /hæd/ /ə/ /faɪt/"
 	},
 	{
-		"chinese": "在......之后",
+		"chinese": "sau",
 		"english": "after",
 		"soundmark": "/'æftɚ/"
 	},
 	{
-		"chinese": "在他们(过去)有一次争吵之后",
+		"chinese": "sau khi họ đã cãi nhau một trận",
 		"english": "after they had a fight",
 		"soundmark": "/'æftɚ/ /ðe/ /hæd/ /ə/ /faɪt/"
 	},
 	{
-		"chinese": "他停止为她买花",
+		"chinese": "Anh ấy đã thôi mua hoa cho cô ấy",
 		"english": "he stopped buying flowers for her",
 		"soundmark": "/hi/ /stɑpt/ /'baɪɪŋ/ /'flaʊɚz/ /fɚ/ /hɚ/"
 	},
 	{
-		"chinese": "在他们(过去)有一次争吵之后他停止为她买花",
+		"chinese": "Anh ấy đã thôi mua hoa cho cô ấy sau khi họ cãi nhau một trận",
 		"english": "he stopped buying flowers for her after they had a fight",
 		"soundmark": "/hi/ /stɑpt/ /'baɪɪŋ/ /'flaʊɚz/ /fɚ/ /hɚ/ /'æftɚ/ /ðe/ /hæd/ /ə/ /faɪt/"
 	},
 	{
-		"chinese": "记得",
+		"chinese": "nhớ",
 		"english": "to remember",
 		"soundmark": "/tə/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "我需要记得",
+		"chinese": "tôi cần nhớ",
 		"english": "I need to remember",
 		"soundmark": "/aɪ/ /nid/ /tə/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "打电话给......",
+		"chinese": "gọi điện cho",
 		"english": "to call",
 		"soundmark": "/tə/ /kɔl/"
 	},
 	{
-		"chinese": "妈妈",
+		"chinese": "mẹ",
 		"english": "mom",
 		"soundmark": "/mɑm/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的妈妈",
+		"chinese": "mẹ của tôi",
 		"english": "my mom",
 		"soundmark": "/maɪ/ /mɑm/"
 	},
 	{
-		"chinese": "打电话给我的妈妈",
+		"chinese": "gọi điện cho mẹ tôi",
 		"english": "to call my mom",
 		"soundmark": "/tə/ /kɔl/ /maɪ/ /mɑm/"
 	},
 	{
-		"chinese": "明天",
+		"chinese": "ngày mai",
 		"english": "tomorrow",
 		"soundmark": "/tə'mɔro/"
 	},
 	{
-		"chinese": "明天打电话给我的妈妈",
+		"chinese": "gọi điện cho mẹ tôi vào ngày mai",
 		"english": "to call my mom tomorrow",
 		"soundmark": "/tə/ /kɔl/ /maɪ/ /mɑm/ /tə'mɔro/"
 	},
 	{
-		"chinese": "我需要记得",
+		"chinese": "tôi cần nhớ",
 		"english": "I need to remember",
 		"soundmark": "/aɪ/ /nid/ /tə/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "我需要记得明天打电话给我的妈妈",
+		"chinese": "Tôi cần nhớ gọi điện cho mẹ tôi vào ngày mai",
 		"english": "I need to remember to call my mom tomorrow",
 		"soundmark": "/aɪ/ /nid/ /tə/ /rɪ'mɛmbɚ/ /tə/ /kɔl/ /maɪ/ /mɑm/ /tə'mɔro/"
 	},
 	{
-		"chinese": "打电话给......",
+		"chinese": "gọi điện cho",
 		"english": "to call",
 		"soundmark": "/tə/ /kɔl/"
 	},
 	{
-		"chinese": "打电话给你",
+		"chinese": "gọi điện cho bạn",
 		"english": "to call you",
 		"soundmark": "/tə/ /kɔl/ /ju/"
 	},
 	{
-		"chinese": "打电话给你(ing形式)",
+		"chinese": "việc đã gọi điện cho bạn",
 		"english": "calling you",
 		"soundmark": "/ˈkɔlɪŋ/ /ju/"
 	},
 	{
-		"chinese": "昨天晚上",
+		"chinese": "tối qua",
 		"english": "last night",
 		"soundmark": "/læst/ /naɪt/"
 	},
 	{
-		"chinese": "昨天晚上打电话给你(ing形式)",
+		"chinese": "việc đã gọi điện cho bạn tối qua",
 		"english": "calling you last night",
 		"soundmark": "/ˈkɔlɪŋ/ /ju/ /læst/ /naɪt/"
 	},
 	{
-		"chinese": "我记得",
+		"chinese": "tôi nhớ",
 		"english": "I remember",
 		"soundmark": "/aɪ/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "我记得昨天晚上打电话给你",
+		"chinese": "Tôi nhớ là đã gọi điện cho bạn tối qua",
 		"english": "I remember calling you last night",
 		"soundmark": "/aɪ/ /rɪ'mɛmbɚ/ /ˈkɔlɪŋ/ /ju/ /læst/ /naɪt/"
 	},
 	{
-		"chinese": "忘记",
+		"chinese": "quên",
 		"english": "to forget",
 		"soundmark": "/tə/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "我忘记",
+		"chinese": "tôi quên",
 		"english": "I forget",
 		"soundmark": "/aɪ/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "我忘记(过去)",
+		"chinese": "tôi đã quên",
 		"english": "I forgot",
 		"soundmark": "/aɪ/ /fɚ'ɡɑt/"
 	},
 	{
-		"chinese": "昨天晚上打电话给你(ing形式)",
+		"chinese": "việc đã gọi điện cho bạn tối qua",
 		"english": "calling you last night",
 		"soundmark": "/ˈkɔlɪŋ/ /ju/ /læst/ /naɪt/"
 	},
 	{
-		"chinese": "我忘记昨天晚上打电话给你",
+		"chinese": "Tôi đã quên là mình đã gọi điện cho bạn tối qua",
 		"english": "I forgot calling you last night",
 		"soundmark": "/aɪ/ /fɚ'ɡɑt/ /ˈkɔlɪŋ/ /ju/ /læst/ /naɪt/"
 	},
 	{
-		"chinese": "打电话给......",
+		"chinese": "gọi điện cho",
 		"english": "to call",
 		"soundmark": "/tə/ /kɔl/"
 	},
 	{
-		"chinese": "昨天晚上打电话给你",
+		"chinese": "gọi điện cho bạn tối qua",
 		"english": "to call you last night",
 		"soundmark": "/tə/ /kɔl/ /ju/ /læst/ /naɪt/"
 	},
 	{
-		"chinese": "我忘记昨晚去给你打电话",
+		"chinese": "Tôi đã quên gọi điện cho bạn tối qua",
 		"english": "I forgot to call you last night",
 		"soundmark": "/aɪ/ /fɚ'ɡɑt/ /tə/ /kɔl/ /ju/ /læst/ /naɪt/"
 	}

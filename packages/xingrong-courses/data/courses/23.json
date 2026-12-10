@@ -1,646 +1,646 @@
 [
 	{
-		"chinese": "手",
+		"chinese": "bàn tay",
 		"english": "hand",
 		"soundmark": "/hænd/"
 	},
 	{
-		"chinese": "手（复数）",
+		"chinese": "đôi tay",
 		"english": "hands",
 		"soundmark": "/hændz/"
 	},
 	{
-		"chinese": "递给",
+		"chinese": "đưa cho",
 		"english": "to hand",
 		"soundmark": "/tə/ /hænd/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "him",
 		"soundmark": "/hɪm/"
 	},
 	{
-		"chinese": "递给他",
+		"chinese": "đưa cho anh ấy",
 		"english": "to hand him",
 		"soundmark": "/tə/ /hænd/ /hɪm/"
 	},
 	{
-		"chinese": "香蕉",
+		"chinese": "quả chuối",
 		"english": "banana",
 		"soundmark": "/bə'nænə/"
 	},
 	{
-		"chinese": "一个香蕉",
+		"chinese": "một quả chuối",
 		"english": "a banana",
 		"soundmark": "/ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "递给他一个香蕉",
+		"chinese": "đưa cho anh ấy một quả chuối",
 		"english": "to hand him a banana",
 		"soundmark": "/tə/ /hænd/ /hɪm/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "he",
 		"soundmark": "/hi/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "他想要",
+		"chinese": "anh ấy muốn",
 		"english": "he wants",
 		"soundmark": "/hi/ /wɑnts/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "他想要我",
+		"chinese": "anh ấy muốn tôi",
 		"english": "he wants me",
 		"soundmark": "/hi/ /wɑnts/ /mi/"
 	},
 	{
-		"chinese": "递给他一个香蕉",
+		"chinese": "đưa cho anh ấy một quả chuối",
 		"english": "to hand him a banana",
 		"soundmark": "/tə/ /hænd/ /hɪm/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "他想要我递给他一个香蕉",
+		"chinese": "anh ấy muốn tôi đưa cho anh ấy một quả chuối",
 		"english": "he wants me to hand him a banana",
 		"soundmark": "/hi/ /wɑnts/ /mi/ /tə/ /hænd/ /hɪm/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "手机",
+		"chinese": "điện thoại",
 		"english": "phone",
 		"soundmark": "/fon/"
 	},
 	{
-		"chinese": "他的",
+		"chinese": "của anh ấy",
 		"english": "his",
 		"soundmark": "/hɪz/"
 	},
 	{
-		"chinese": "他的手机",
+		"chinese": "điện thoại của anh ấy",
 		"english": "his phone",
 		"soundmark": "/hɪz/ /fon/"
 	},
 	{
-		"chinese": "递给他",
+		"chinese": "đưa cho anh ấy",
 		"english": "to hand him",
 		"soundmark": "/tə/ /hænd/ /hɪm/"
 	},
 	{
-		"chinese": "递给他他的手机",
+		"chinese": "đưa cho anh ấy điện thoại của anh ấy",
 		"english": "to hand him his phone",
 		"soundmark": "/tə/ /hænd/ /hɪm/ /hɪz/ /fon/"
 	},
 	{
-		"chinese": "他想要我",
+		"chinese": "anh ấy muốn tôi",
 		"english": "he wants me",
 		"soundmark": "/hi/ /wɑnts/ /mi/"
 	},
 	{
-		"chinese": "他想要我递给他他的手机",
+		"chinese": "anh ấy muốn tôi đưa cho anh ấy điện thoại của anh ấy",
 		"english": "he wants me to hand him his phone",
 		"soundmark": "/hi/ /wɑnts/ /mi/ /tə/ /hænd/ /hɪm/ /hɪz/ /fon/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "递给我",
+		"chinese": "đưa cho tôi",
 		"english": "to hand me",
 		"soundmark": "/tə/ /hænd/ /mi/"
 	},
 	{
-		"chinese": "包",
+		"chinese": "cái túi",
 		"english": "bag",
 		"soundmark": "/bæɡ/"
 	},
 	{
-		"chinese": "你的",
+		"chinese": "của bạn",
 		"english": "your",
 		"soundmark": "/jʊr/"
 	},
 	{
-		"chinese": "你的包",
+		"chinese": "túi của bạn",
 		"english": "your bag",
 		"soundmark": "/jʊr/ /bæɡ/"
 	},
 	{
-		"chinese": "递给我你的包",
+		"chinese": "đưa cho tôi túi của bạn",
 		"english": "to hand me your bag",
 		"soundmark": "/tə/ /hænd/ /mi/ /jʊr/ /bæɡ/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "我想要你",
+		"chinese": "tôi muốn bạn",
 		"english": "I want you",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/"
 	},
 	{
-		"chinese": "我想要你递给我你的包",
+		"chinese": "tôi muốn bạn đưa cho tôi túi của bạn",
 		"english": "I want you to hand me your bag",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /hænd/ /mi/ /jʊr/ /bæɡ/"
 	},
 	{
-		"chinese": "学校",
+		"chinese": "trường học",
 		"english": "school",
 		"soundmark": "/skul/"
 	},
 	{
-		"chinese": "包",
+		"chinese": "cái túi",
 		"english": "bag",
 		"soundmark": "/bæɡ/"
 	},
 	{
-		"chinese": "书包",
+		"chinese": "cặp sách",
 		"english": "school bag",
 		"soundmark": "/skul/ /bæɡ/"
 	},
 	{
-		"chinese": "你的",
+		"chinese": "của bạn",
 		"english": "your",
 		"soundmark": "/jʊr/"
 	},
 	{
-		"chinese": "你的书包",
+		"chinese": "cặp sách của bạn",
 		"english": "your school bag",
 		"soundmark": "/jʊr/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "递给我",
+		"chinese": "đưa cho tôi",
 		"english": "to hand me",
 		"soundmark": "/tə/ /hænd/ /mi/"
 	},
 	{
-		"chinese": "递给我你的书包",
+		"chinese": "đưa cho tôi cặp sách của bạn",
 		"english": "to hand me your school bag",
 		"soundmark": "/tə/ /hænd/ /mi/ /jʊr/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "我想要你",
+		"chinese": "tôi muốn bạn",
 		"english": "I want you",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/"
 	},
 	{
-		"chinese": "我想要你递给我你的书包",
+		"chinese": "tôi muốn bạn đưa cho tôi cặp sách của bạn",
 		"english": "I want you to hand me your school bag",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /hænd/ /mi/ /jʊr/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的书包",
+		"chinese": "cặp sách của tôi",
 		"english": "my school bag",
 		"soundmark": "/maɪ/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "递给我我的书包",
+		"chinese": "đưa cho tôi cặp sách của tôi",
 		"english": "to hand me my school bag",
 		"soundmark": "/tə/ /hænd/ /mi/ /maɪ/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "我想要你",
+		"chinese": "tôi muốn bạn",
 		"english": "I want you",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/"
 	},
 	{
-		"chinese": "我想要你递给我我的书包",
+		"chinese": "tôi muốn bạn đưa cho tôi cặp sách của tôi",
 		"english": "I want you to hand me my school bag",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /hænd/ /mi/ /maɪ/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "手机",
+		"chinese": "điện thoại",
 		"english": "phone",
 		"soundmark": "/fon/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的手机",
+		"chinese": "điện thoại của tôi",
 		"english": "my phone",
 		"soundmark": "/maɪ/ /fon/"
 	},
 	{
-		"chinese": "递给我",
+		"chinese": "đưa cho tôi",
 		"english": "to hand me",
 		"soundmark": "/tə/ /hænd/ /mi/"
 	},
 	{
-		"chinese": "递给我我的手机",
+		"chinese": "đưa cho tôi điện thoại của tôi",
 		"english": "to hand me my phone",
 		"soundmark": "/tə/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "我想要你",
+		"chinese": "tôi muốn bạn",
 		"english": "I want you",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/"
 	},
 	{
-		"chinese": "我想要你递给我我的手机",
+		"chinese": "tôi muốn bạn đưa cho tôi điện thoại của tôi",
 		"english": "I want you to hand me my phone",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "需要",
+		"chinese": "cần",
 		"english": "need",
 		"soundmark": "/nid/"
 	},
 	{
-		"chinese": "你需要",
+		"chinese": "bạn cần",
 		"english": "you need",
 		"soundmark": "/ju/ /nid/"
 	},
 	{
-		"chinese": "递给我我的手机",
+		"chinese": "đưa cho tôi điện thoại của tôi",
 		"english": "to hand me my phone",
 		"soundmark": "/tə/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你需要递给我我的手机",
+		"chinese": "bạn cần đưa cho tôi điện thoại của tôi",
 		"english": "you need to hand me my phone",
 		"soundmark": "/ju/ /nid/ /tə/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你递给我我的手机",
+		"chinese": "bạn đưa cho tôi điện thoại của tôi",
 		"english": "you hand me my phone",
 		"soundmark": "/ju/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "递给我我的手机",
+		"chinese": "đưa cho tôi điện thoại của tôi",
 		"english": "hand me my phone",
 		"soundmark": "/hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "一个香蕉",
+		"chinese": "một quả chuối",
 		"english": "a banana",
 		"soundmark": "/ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "递给我一个香蕉",
+		"chinese": "đưa cho tôi một quả chuối",
 		"english": "hand me a banana",
 		"soundmark": "/hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "我的包",
+		"chinese": "túi của tôi",
 		"english": "my bag",
 		"soundmark": "/maɪ/ /bæɡ/"
 	},
 	{
-		"chinese": "递给我我的包",
+		"chinese": "đưa cho tôi túi của tôi",
 		"english": "hand me my bag",
 		"soundmark": "/hænd/ /mi/ /maɪ/ /bæɡ/"
 	},
 	{
-		"chinese": "请求麻烦一下",
+		"chinese": "làm ơn",
 		"english": "please",
 		"soundmark": "/pliz/"
 	},
 	{
-		"chinese": "麻烦一下递给我我的包",
+		"chinese": "làm ơn đưa cho tôi túi của tôi",
 		"english": "please hand me my bag",
 		"soundmark": "/pliz/ /hænd/ /mi/ /maɪ/ /bæɡ/"
 	},
 	{
-		"chinese": "麻烦一下递给我一个香蕉",
+		"chinese": "làm ơn đưa cho tôi một quả chuối",
 		"english": "please hand me a banana",
 		"soundmark": "/pliz/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "麻烦一下递给我我的手机",
+		"chinese": "làm ơn đưa cho tôi điện thoại của tôi",
 		"english": "please hand me my phone",
 		"soundmark": "/pliz/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "可以",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kən/"
 	},
 	{
-		"chinese": "你可以",
+		"chinese": "bạn có thể",
 		"english": "you can",
 		"soundmark": "/ju/ /kən/"
 	},
 	{
-		"chinese": "递给我我的手机",
+		"chinese": "đưa cho tôi điện thoại của tôi",
 		"english": "to hand me my phone",
 		"soundmark": "/tə/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你可以递给我我的手机",
+		"chinese": "bạn có thể đưa cho tôi điện thoại của tôi",
 		"english": "you can hand me my phone",
 		"soundmark": "/ju/ /kən/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你可以递给我我的手机吗？",
+		"chinese": "bạn có thể đưa cho tôi điện thoại của tôi không",
 		"english": "can you hand me my phone",
 		"soundmark": "/kən/ /ju/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你可以......吗？",
+		"chinese": "bạn có thể... không",
 		"english": "can you",
 		"soundmark": "/kən/ /ju/"
 	},
 	{
-		"chinese": "一个香蕉",
+		"chinese": "một quả chuối",
 		"english": "a banana",
 		"soundmark": "/ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "递给我",
+		"chinese": "đưa cho tôi",
 		"english": "to hand me",
 		"soundmark": "/tə/ /hænd/ /mi/"
 	},
 	{
-		"chinese": "递给我一个香蕉",
+		"chinese": "đưa cho tôi một quả chuối",
 		"english": "to hand me a banana",
 		"soundmark": "/tə/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "你可以递给我一个香蕉吗？",
+		"chinese": "bạn có thể đưa cho tôi một quả chuối không",
 		"english": "can you hand me a banana",
 		"soundmark": "/kən/ /ju/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "请求麻烦一下",
+		"chinese": "làm ơn",
 		"english": "please",
 		"soundmark": "/pliz/"
 	},
 	{
-		"chinese": "你可以麻烦一下递给我我的手机吗？",
+		"chinese": "bạn có thể làm ơn đưa cho tôi điện thoại của tôi không",
 		"english": "can you please hand me my phone",
 		"soundmark": "/kən/ /ju/ /pliz/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你可以麻烦一下......吗？",
+		"chinese": "bạn có thể làm ơn... không",
 		"english": "can you please",
 		"soundmark": "/kən/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "递给我一个香蕉",
+		"chinese": "đưa cho tôi một quả chuối",
 		"english": "to hand me a banana",
 		"soundmark": "/tə/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "你可以麻烦一下递给我一个香蕉吗？",
+		"chinese": "bạn có thể làm ơn đưa cho tôi một quả chuối không",
 		"english": "can you please hand me a banana",
 		"soundmark": "/kən/ /ju/ /pliz/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "可以",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kən/"
 	},
 	{
-		"chinese": "可以（礼貌版）",
+		"chinese": "có thể (lịch sự)",
 		"english": "could",
 		"soundmark": "/kʊd/"
 	},
 	{
-		"chinese": "你可以麻烦一下递给我一个香蕉吗？",
+		"chinese": "bạn có thể làm ơn đưa cho tôi một quả chuối không",
 		"english": "can you please hand me a banana",
 		"soundmark": "/kən/ /ju/ /pliz/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下递给我一个香蕉吗？",
+		"chinese": "bạn có thể vui lòng đưa cho tôi một quả chuối được không",
 		"english": "could you please hand me a banana",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /hænd/ /mi/ /ə/ /bə'nænə/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "递给我我的手机",
+		"chinese": "đưa cho tôi điện thoại của tôi",
 		"english": "to hand me my phone",
 		"soundmark": "/tə/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下递给我我的手机吗？",
+		"chinese": "bạn có thể vui lòng đưa cho tôi điện thoại của tôi được không",
 		"english": "could you please hand me my phone",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /hænd/ /mi/ /maɪ/ /fon/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "递给我我的书包",
+		"chinese": "đưa cho tôi cặp sách của tôi",
 		"english": "to hand me my school bag",
 		"soundmark": "/tə/ /hænd/ /mi/ /maɪ/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下递给我我的书包吗？",
+		"chinese": "bạn có thể vui lòng đưa cho tôi cặp sách của tôi được không",
 		"english": "could you please hand me my school bag",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /hænd/ /mi/ /maɪ/ /skul/ /bæɡ/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "帮助",
+		"chinese": "giúp đỡ",
 		"english": "to help",
 		"soundmark": "/tə/ /hɛlp/"
 	},
 	{
-		"chinese": "帮助我",
+		"chinese": "giúp tôi",
 		"english": "to help me",
 		"soundmark": "/tə/ /hɛlp/ /mi/"
 	},
 	{
-		"chinese": "你可以（礼貌版）麻烦一下帮助我吗？",
+		"chinese": "bạn có thể vui lòng giúp tôi được không",
 		"english": "could you please help me",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /hɛlp/ /mi/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "告诉我",
+		"chinese": "nói với tôi",
 		"english": "to tell me",
 		"soundmark": "/tə/ /tɛl/ /mi/"
 	},
 	{
-		"chinese": "事实；真相",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "告诉我真相",
+		"chinese": "nói cho tôi sự thật",
 		"english": "to tell me the truth",
 		"soundmark": "/tə/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "请问你可以......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "请问你可以告诉我真相吗？",
+		"chinese": "bạn có thể vui lòng nói cho tôi sự thật được không",
 		"english": "could you please tell me the truth",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "离开我",
+		"chinese": "rời xa tôi",
 		"english": "to leave me",
 		"soundmark": "/tə/ /liv/ /mi/"
 	},
 	{
-		"chinese": "单独；一个人",
+		"chinese": "một mình",
 		"english": "alone",
 		"soundmark": "/ə'lon/"
 	},
 	{
-		"chinese": "离开我（让我变成）单独一个人",
+		"chinese": "để tôi yên",
 		"english": "to leave me alone",
 		"soundmark": "/tə/ /liv/ /mi/ /ə'lon/"
 	},
 	{
-		"chinese": "请问你可以......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "请问你可以走开别烦我吗？",
+		"chinese": "bạn có thể vui lòng để tôi yên được không",
 		"english": "could you please leave me alone",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /tə/ /liv/ /mi/ /ə'lon/"
 	},
 	{
-		"chinese": "打电话",
+		"chinese": "gọi điện",
 		"english": "to call",
 		"soundmark": "/tə/ /kɔl/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "打电话给我",
+		"chinese": "gọi điện cho tôi",
 		"english": "to call me",
 		"soundmark": "/tə/ /kɔl/ /mi/"
 	},
 	{
-		"chinese": "今晚",
+		"chinese": "tối nay",
 		"english": "tonight",
 		"soundmark": "/tə'naɪt/"
 	},
 	{
-		"chinese": "今晚打电话给我",
+		"chinese": "gọi điện cho tôi tối nay",
 		"english": "to call me tonight",
 		"soundmark": "/tə/ /kɔl/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "请问你可以......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "请问你可以今晚打电话给我吗？",
+		"chinese": "bạn có thể vui lòng gọi điện cho tôi tối nay được không",
 		"english": "could you please call me tonight",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /kɔl/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "给",
+		"chinese": "đưa",
 		"english": "to give",
 		"soundmark": "/tə/ /ɡɪv/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "给我",
+		"chinese": "đưa cho tôi",
 		"english": "to give me",
 		"soundmark": "/tə/ /ɡɪv/ /mi/"
 	},
 	{
-		"chinese": "手",
+		"chinese": "bàn tay",
 		"english": "hand",
 		"soundmark": "/hænd/"
 	},
 	{
-		"chinese": "一只手",
+		"chinese": "một bàn tay",
 		"english": "a hand",
 		"soundmark": "/ə/ /hænd/"
 	},
 	{
-		"chinese": "给我帮把手",
+		"chinese": "giúp tôi một tay",
 		"english": "to give me a hand",
 		"soundmark": "/tə/ /ɡɪv/ /mi/ /ə/ /hænd/"
 	},
 	{
-		"chinese": "请问你可以......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "请问你可以给我帮把手吗？",
+		"chinese": "bạn có thể vui lòng giúp tôi một tay được không",
 		"english": "could you please give me a hand",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /ɡɪv/ /mi/ /ə/ /hænd/"
 	},
 	{
-		"chinese": "打开",
+		"chinese": "mở",
 		"english": "to open",
 		"soundmark": "/tə/ /'opən/"
 	},
 	{
-		"chinese": "门",
+		"chinese": "cánh cửa",
 		"english": "the door",
 		"soundmark": "/ðə/ /dɔr/"
 	},
 	{
-		"chinese": "打开门",
+		"chinese": "mở cửa",
 		"english": "to open the door",
 		"soundmark": "/tə/ /'opən/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "请问你可以......吗？",
+		"chinese": "bạn có thể vui lòng... được không",
 		"english": "could you please",
 		"soundmark": "/kʊd/ /ju/ /pliz/"
 	},
 	{
-		"chinese": "请问你可以打开门吗",
+		"chinese": "bạn có thể vui lòng mở cửa được không",
 		"english": "could you please open the door",
 		"soundmark": "/kʊd/ /ju/ /pliz/ /'opən/ /ðə/ /dɔr/"
 	}

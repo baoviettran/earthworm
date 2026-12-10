@@ -1,766 +1,766 @@
 [
 	{
-		"chinese": "听见；听说",
+		"chinese": "nghe thấy; nghe nói",
 		"english": "to hear",
 		"soundmark": "/tə/ /hɪr/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "听见我",
+		"chinese": "nghe thấy tôi",
 		"english": "to hear me",
 		"soundmark": "/tə/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "你听见我",
+		"chinese": "Bạn nghe thấy tôi",
 		"english": "you hear me",
 		"soundmark": "/ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "可以",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kæn/"
 	},
 	{
-		"chinese": "你可以听见我",
+		"chinese": "Bạn có thể nghe thấy tôi",
 		"english": "you can hear me",
 		"soundmark": "/ju/ /kæn/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你可以听见我吗？",
+		"chinese": "Bạn có thể nghe thấy tôi không?",
 		"english": "can you hear me",
 		"soundmark": "/kæn/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你可以听见我",
+		"chinese": "Bạn có thể nghe thấy tôi",
 		"english": "you can hear me",
 		"soundmark": "/ju/ /kæn/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "不可以",
+		"chinese": "không thể",
 		"english": "can't",
 		"soundmark": "/kænt/"
 	},
 	{
-		"chinese": "你不可以听见我",
+		"chinese": "Bạn không thể nghe thấy tôi",
 		"english": "you can't hear me",
 		"soundmark": "/ju/ /kænt/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你不可以听见我吗？",
+		"chinese": "Bạn không thể nghe thấy tôi sao?",
 		"english": "can't you hear me",
 		"soundmark": "/kænt/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你不可以听见我",
+		"chinese": "Bạn không thể nghe thấy tôi",
 		"english": "you can't hear me",
 		"soundmark": "/ju/ /kænt/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你听见我",
+		"chinese": "Bạn nghe thấy tôi",
 		"english": "you hear me",
 		"soundmark": "/ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "不；没有",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "你没有听见我",
+		"chinese": "Bạn không nghe thấy tôi",
 		"english": "you don't hear me",
 		"soundmark": "/ju/ /dont/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你没有听见我吗？",
+		"chinese": "Bạn không nghe thấy tôi à?",
 		"english": "don't you hear me",
 		"soundmark": "/dont/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你没有听见我",
+		"chinese": "Bạn không nghe thấy tôi",
 		"english": "you don't hear me",
 		"soundmark": "/ju/ /dont/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你有听见我",
+		"chinese": "Bạn thật sự có nghe thấy tôi",
 		"english": "you do hear me",
 		"soundmark": "/ju/ /du/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你有听见我吗？",
+		"chinese": "Bạn có nghe thấy tôi không?",
 		"english": "do you hear me",
 		"soundmark": "/du/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "可以",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kæn/"
 	},
 	{
-		"chinese": "你可以听见我",
+		"chinese": "Bạn có thể nghe thấy tôi",
 		"english": "you can hear me",
 		"soundmark": "/ju/ /kæn/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你可以听见我吗？",
+		"chinese": "Bạn có thể nghe thấy tôi không?",
 		"english": "can you hear me",
 		"soundmark": "/kæn/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你没有听见我",
+		"chinese": "Bạn không nghe thấy tôi",
 		"english": "you don't hear me",
 		"soundmark": "/ju/ /dont/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你有听见我吗？",
+		"chinese": "Bạn có nghe thấy tôi không?",
 		"english": "do you hear me",
 		"soundmark": "/du/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你(过去)有听见我吗？",
+		"chinese": "Bạn đã nghe thấy tôi chưa?",
 		"english": "did you hear me",
 		"soundmark": "/dɪd/ /ju/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "你(过去)有听见我",
+		"chinese": "Bạn đã thật sự nghe thấy tôi",
 		"english": "you did hear me",
 		"soundmark": "/ju/ /dɪd/ /hɪr/ /mi/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to do",
 		"soundmark": "/tə/ /du/"
 	},
 	{
-		"chinese": "这件事",
+		"chinese": "nó",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你做这件事",
+		"chinese": "Bạn làm việc này",
 		"english": "you do it",
 		"soundmark": "/ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "没有",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "你没有做这件事",
+		"chinese": "Bạn không làm việc này",
 		"english": "you don't do it",
 		"soundmark": "/ju/ /dont/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你有做这件事",
+		"chinese": "Bạn thật sự làm việc này",
 		"english": "you do do it",
 		"soundmark": "/ju/ /du/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你没有做这件事",
+		"chinese": "Bạn không làm việc này",
 		"english": "you don't do it",
 		"soundmark": "/ju/ /dont/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)没有做这件事",
+		"chinese": "Bạn đã không làm việc này",
 		"english": "you didn't do it",
 		"soundmark": "/ju/ /ˈdɪdnt/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)有做这件事",
+		"chinese": "Bạn đã thật sự làm việc này",
 		"english": "you did do it",
 		"soundmark": "/ju/ /dɪd/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)有做这件事吗？",
+		"chinese": "Có phải bạn đã làm việc này không?",
 		"english": "did you do it",
 		"soundmark": "/dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "什么时候",
+		"chinese": "khi nào",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "在哪里",
+		"chinese": "ở đâu",
 		"english": "where",
 		"soundmark": "/wɛr/"
 	},
 	{
-		"chinese": "什么",
+		"chinese": "cái gì",
 		"english": "what",
 		"soundmark": "/wɑt/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "你(过去)如何做这件事？",
+		"chinese": "bạn đã làm việc đó như thế nào",
 		"english": "how did you do it",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "你(过去)为什么做这件事？",
+		"chinese": "tại sao bạn đã làm việc đó",
 		"english": "why did you do it",
 		"soundmark": "/waɪ/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "什么时候",
+		"chinese": "khi nào",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "你(过去)什么时候做这件事？",
+		"chinese": "bạn đã làm việc đó khi nào",
 		"english": "when did you do it",
 		"soundmark": "/wɛn/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "在哪里",
+		"chinese": "ở đâu",
 		"english": "where",
 		"soundmark": "/wɛr/"
 	},
 	{
-		"chinese": "你(过去)在哪里做这件事？",
+		"chinese": "bạn đã làm việc đó ở đâu",
 		"english": "where did you do it",
 		"soundmark": "/wɛr/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "什么",
+		"chinese": "cái gì",
 		"english": "what",
 		"soundmark": "/wɑt/"
 	},
 	{
-		"chinese": "你(过去)有做这件事吗？",
+		"chinese": "Có phải bạn đã làm việc này không?",
 		"english": "did you do it",
 		"soundmark": "/dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)做了什么？",
+		"chinese": "bạn đã làm gì",
 		"english": "what did you do",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /du/"
 	},
 	{
-		"chinese": "找到",
+		"chinese": "tìm thấy",
 		"english": "to find",
 		"soundmark": "/tə/ /faɪnd/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "找到我",
+		"chinese": "tìm thấy tôi",
 		"english": "to find me",
 		"soundmark": "/tə/ /faɪnd/ /mi/"
 	},
 	{
-		"chinese": "你(过去)是如何",
+		"chinese": "bạn đã... như thế nào",
 		"english": "how did you",
 		"soundmark": "/haʊ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)是如何找到我的？",
+		"chinese": "bạn đã tìm thấy tôi bằng cách nào",
 		"english": "how did you find me",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /faɪnd/ /mi/"
 	},
 	{
-		"chinese": "她的",
+		"chinese": "của cô ấy",
 		"english": "her",
 		"soundmark": "/hɚ/"
 	},
 	{
-		"chinese": "名字",
+		"chinese": "tên",
 		"english": "name",
 		"soundmark": "/nem/"
 	},
 	{
-		"chinese": "她的名字",
+		"chinese": "tên của cô ấy",
 		"english": "her name",
 		"soundmark": "/hɚ/ /nem/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "知道她的名字",
+		"chinese": "biết tên của cô ấy",
 		"english": "to know her name",
 		"soundmark": "/tə/ /no/ /hɚ/ /nem/"
 	},
 	{
-		"chinese": "你(过去)是如何",
+		"chinese": "bạn đã... như thế nào",
 		"english": "how did you",
 		"soundmark": "/haʊ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)是如何知道她的名字的？",
+		"chinese": "bạn đã biết tên của cô ấy bằng cách nào",
 		"english": "how did you know her name",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /no/ /hɚ/ /nem/"
 	},
 	{
-		"chinese": "电话",
+		"chinese": "điện thoại",
 		"english": "phone",
 		"soundmark": "/fon/"
 	},
 	{
-		"chinese": "号码",
+		"chinese": "số",
 		"english": "number",
 		"soundmark": "/'nʌmbɚ/"
 	},
 	{
-		"chinese": "电话号码",
+		"chinese": "số điện thoại",
 		"english": "phone number",
 		"soundmark": "/fon/ /'nʌmbɚ/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的电话号码",
+		"chinese": "số điện thoại của tôi",
 		"english": "my phone number",
 		"soundmark": "/maɪ/ /fon/ /'nʌmbɚ/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "知道我的电话号码",
+		"chinese": "biết số điện thoại của tôi",
 		"english": "to know my phone number",
 		"soundmark": "/tə/ /no/ /maɪ/ /fon/ /'nʌmbɚ/"
 	},
 	{
-		"chinese": "你(过去)是如何",
+		"chinese": "bạn đã... như thế nào",
 		"english": "how did you",
 		"soundmark": "/haʊ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)是如何知道我的电话号码的？",
+		"chinese": "bạn đã biết số điện thoại của tôi bằng cách nào",
 		"english": "how did you know my phone number",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /no/ /maɪ/ /fon/ /'nʌmbɚ/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to do",
 		"soundmark": "/tə/ /du/"
 	},
 	{
-		"chinese": "这件事",
+		"chinese": "nó",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "决定",
+		"chinese": "quyết định",
 		"english": "to decide",
 		"soundmark": "/tə/ /dɪ'saɪd/"
 	},
 	{
-		"chinese": "决定做这件事",
+		"chinese": "quyết định làm việc đó",
 		"english": "to decide to do it",
 		"soundmark": "/tə/ /dɪ'saɪd/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)为什么",
+		"chinese": "tại sao bạn đã",
 		"english": "why did you",
 		"soundmark": "/waɪ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)为什么决定做这件事？",
+		"chinese": "tại sao bạn đã quyết định làm việc đó",
 		"english": "why did you decide to do it",
 		"soundmark": "/waɪ/ /dɪd/ /ju/ /dɪ'saɪd/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "离开我",
+		"chinese": "rời xa tôi",
 		"english": "to leave me",
 		"soundmark": "/tə/ /liv/ /mi/"
 	},
 	{
-		"chinese": "你(过去)为什么",
+		"chinese": "tại sao bạn đã",
 		"english": "why did you",
 		"soundmark": "/waɪ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)为什么离开我？",
+		"chinese": "tại sao bạn đã rời bỏ tôi",
 		"english": "why did you leave me",
 		"soundmark": "/waɪ/ /dɪd/ /ju/ /liv/ /mi/"
 	},
 	{
-		"chinese": "说",
+		"chinese": "nói",
 		"english": "to say",
 		"soundmark": "/tə/ /seɪ/"
 	},
 	{
-		"chinese": "它；那句话",
+		"chinese": "nó",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "说那句话",
+		"chinese": "nói điều đó",
 		"english": "to say it",
 		"soundmark": "/tə/ /seɪ/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)为什么",
+		"chinese": "tại sao bạn đã",
 		"english": "why did you",
 		"soundmark": "/waɪ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)为什么说那句话？",
+		"chinese": "tại sao bạn đã nói điều đó",
 		"english": "why did you say it",
 		"soundmark": "/waɪ/ /dɪd/ /ju/ /seɪ/ /ɪt/"
 	},
 	{
-		"chinese": "到达",
+		"chinese": "đến",
 		"english": "to get",
 		"soundmark": "/tə/ /ɡɛt/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "到达这里",
+		"chinese": "đến đây",
 		"english": "to get here",
 		"soundmark": "/tə/ /ɡɛt/ /hɪr/"
 	},
 	{
-		"chinese": "你(过去)什么时候",
+		"chinese": "bạn đã... khi nào",
 		"english": "when did you",
 		"soundmark": "/wɛn/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)什么时候到达这里的？",
+		"chinese": "bạn đã đến đây khi nào",
 		"english": "when did you get here",
 		"soundmark": "/wɛn/ /dɪd/ /ju/ /ɡɛt/ /hɪr/"
 	},
 	{
-		"chinese": "见到",
+		"chinese": "gặp",
 		"english": "to meet",
 		"soundmark": "/tə/ /mit/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "him",
 		"soundmark": "/hɪm/"
 	},
 	{
-		"chinese": "见到他",
+		"chinese": "gặp anh ấy",
 		"english": "to meet him",
 		"soundmark": "/tə/ /mit/ /hɪm/"
 	},
 	{
-		"chinese": "你(过去)什么时候",
+		"chinese": "bạn đã... khi nào",
 		"english": "when did you",
 		"soundmark": "/wɛn/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)什么时候见到他的？",
+		"chinese": "bạn đã gặp anh ấy khi nào",
 		"english": "when did you meet him",
 		"soundmark": "/wɛn/ /dɪd/ /ju/ /mit/ /hɪm/"
 	},
 	{
-		"chinese": "家",
+		"chinese": "nhà",
 		"english": "home",
 		"soundmark": "/hom/"
 	},
 	{
-		"chinese": "工作",
+		"chinese": "công việc",
 		"english": "work",
 		"soundmark": "/wɝk/"
 	},
 	{
-		"chinese": "家庭作业",
+		"chinese": "bài tập về nhà",
 		"english": "homework",
 		"soundmark": "/'homwɝk/"
 	},
 	{
-		"chinese": "你的",
+		"chinese": "của bạn",
 		"english": "your",
 		"soundmark": "/jʊr/"
 	},
 	{
-		"chinese": "你的家庭作业",
+		"chinese": "bài tập về nhà của bạn",
 		"english": "your homework",
 		"soundmark": "/jʊr/ /'homwɝk/"
 	},
 	{
-		"chinese": "完成",
+		"chinese": "hoàn thành",
 		"english": "to finish",
 		"soundmark": "/tə/ /'fɪnɪʃ/"
 	},
 	{
-		"chinese": "完成你的家庭做作业",
+		"chinese": "làm xong bài tập về nhà của bạn",
 		"english": "to finish your homework",
 		"soundmark": "/tə/ /'fɪnɪʃ/ /jʊr/ /'homwɝk/"
 	},
 	{
-		"chinese": "你(过去)什么时候",
+		"chinese": "bạn đã... khi nào",
 		"english": "when did you",
 		"soundmark": "/wɛn/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)什么时候完成你的家庭作业的？",
+		"chinese": "bạn đã làm xong bài tập về nhà của bạn khi nào",
 		"english": "when did you finish your homework",
 		"soundmark": "/wɛn/ /dɪd/ /ju/ /'fɪnɪʃ/ /jʊr/ /'homwɝk/"
 	},
 	{
-		"chinese": "找到",
+		"chinese": "tìm thấy",
 		"english": "to find",
 		"soundmark": "/tə/ /faɪnd/"
 	},
 	{
-		"chinese": "他们/她们/它们",
+		"chinese": "họ",
 		"english": "them",
 		"soundmark": "/ðəm/"
 	},
 	{
-		"chinese": "找到他们",
+		"chinese": "tìm thấy họ",
 		"english": "to find them",
 		"soundmark": "/tə/ /faɪnd/ /ðəm/"
 	},
 	{
-		"chinese": "你(过去)在哪里",
+		"chinese": "bạn đã... ở đâu",
 		"english": "where did you",
 		"soundmark": "/wɛr/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)在哪里找到他们的？",
+		"chinese": "bạn đã tìm thấy họ ở đâu",
 		"english": "where did you find them",
 		"soundmark": "/wɛr/ /dɪd/ /ju/ /faɪnd/ /ðəm/"
 	},
 	{
-		"chinese": "购买",
+		"chinese": "mua",
 		"english": "to buy",
 		"soundmark": "/tə/ /baɪ/"
 	},
 	{
-		"chinese": "这个",
+		"chinese": "này",
 		"english": "this",
 		"soundmark": "/ðɪs/"
 	},
 	{
-		"chinese": "购买这个",
+		"chinese": "mua cái này",
 		"english": "to buy this",
 		"soundmark": "/tə/ /baɪ/ /ðɪs/"
 	},
 	{
-		"chinese": "你(过去)在哪里",
+		"chinese": "bạn đã... ở đâu",
 		"english": "where did you",
 		"soundmark": "/wɛr/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)在哪里购买这个的？",
+		"chinese": "bạn đã mua cái này ở đâu",
 		"english": "where did you buy this",
 		"soundmark": "/wɛr/ /dɪd/ /ju/ /baɪ/ /ðɪs/"
 	},
 	{
-		"chinese": "睡觉",
+		"chinese": "ngủ",
 		"english": "to sleep",
 		"soundmark": "/tə/ /slip/"
 	},
 	{
-		"chinese": "你(过去)在哪里",
+		"chinese": "bạn đã... ở đâu",
 		"english": "where did you",
 		"soundmark": "/wɛr/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)在哪里睡觉的？",
+		"chinese": "bạn đã ngủ ở đâu",
 		"english": "where did you sleep",
 		"soundmark": "/wɛr/ /dɪd/ /ju/ /slip/"
 	},
 	{
-		"chinese": "上一个",
+		"chinese": "trước",
 		"english": "last",
 		"soundmark": "/læst/"
 	},
 	{
-		"chinese": "晚上",
+		"chinese": "buổi tối",
 		"english": "night",
 		"soundmark": "/naɪt/"
 	},
 	{
-		"chinese": "昨晚",
+		"chinese": "tối qua",
 		"english": "last night",
 		"soundmark": "/læst/ /naɪt/"
 	},
 	{
-		"chinese": "你(过去)昨晚在哪里睡觉的？",
+		"chinese": "tối qua bạn đã ngủ ở đâu",
 		"english": "where did you sleep last night",
 		"soundmark": "/wɛr/ /dɪd/ /ju/ /slip/ /læst/ /naɪt/"
 	},
 	{
-		"chinese": "说",
+		"chinese": "nói",
 		"english": "to say",
 		"soundmark": "/tə/ /seɪ/"
 	},
 	{
-		"chinese": "你(过去)......了什么",
+		"chinese": "bạn đã... gì",
 		"english": "what did you",
 		"soundmark": "/wɑt/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)说了什么？",
+		"chinese": "bạn đã nói gì",
 		"english": "what did you say",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /seɪ/"
 	},
 	{
-		"chinese": "学",
+		"chinese": "học",
 		"english": "to learn",
 		"soundmark": "/tə/ /lɝn/"
 	},
 	{
-		"chinese": "你(过去)......了什么",
+		"chinese": "bạn đã... gì",
 		"english": "what did you",
 		"soundmark": "/wɑt/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)学到了什么？",
+		"chinese": "bạn đã học được gì",
 		"english": "what did you learn",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /lɝn/"
 	},
 	{
-		"chinese": "找到",
+		"chinese": "tìm thấy",
 		"english": "to find",
 		"soundmark": "/tə/ /faɪnd/"
 	},
 	{
-		"chinese": "你(过去)......了什么",
+		"chinese": "bạn đã... gì",
 		"english": "what did you",
 		"soundmark": "/wɑt/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)找到了什么？",
+		"chinese": "bạn đã tìm thấy gì",
 		"english": "what did you find",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /faɪnd/"
 	},
 	{
-		"chinese": "听到",
+		"chinese": "nghe thấy",
 		"english": "to hear",
 		"soundmark": "/tə/ /hɪr/"
 	},
 	{
-		"chinese": "你(过去)......了什么",
+		"chinese": "bạn đã... gì",
 		"english": "what did you",
 		"soundmark": "/wɑt/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)听到了什么？",
+		"chinese": "bạn đã nghe thấy gì",
 		"english": "what did you hear",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /hɪr/"
 	},
 	{
-		"chinese": "看到",
+		"chinese": "nhìn thấy",
 		"english": "to see",
 		"soundmark": "/tə/ /si/"
 	},
 	{
-		"chinese": "你(过去)......了什么",
+		"chinese": "bạn đã... gì",
 		"english": "what did you",
 		"soundmark": "/wɑt/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)看到了什么？",
+		"chinese": "bạn đã nhìn thấy gì",
 		"english": "what did you see",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /si/"
 	},
 	{
-		"chinese": "你(过去)如何做这件事？",
+		"chinese": "bạn đã làm việc đó như thế nào",
 		"english": "how did you do it",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)为什么做这件事？",
+		"chinese": "tại sao bạn đã làm việc đó",
 		"english": "why did you do it",
 		"soundmark": "/waɪ/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)什么时候做这件事？",
+		"chinese": "bạn đã làm việc đó khi nào",
 		"english": "when did you do it",
 		"soundmark": "/wɛn/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)在哪里做这件事？",
+		"chinese": "bạn đã làm việc đó ở đâu",
 		"english": "where did you do it",
 		"soundmark": "/wɛr/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)做了什么？",
+		"chinese": "bạn đã làm gì",
 		"english": "what did you do",
 		"soundmark": "/wɑt/ /dɪd/ /ju/ /du/"
 	},
 	{
-		"chinese": "你(过去)如何......？",
+		"chinese": "bạn đã... như thế nào",
 		"english": "how did you",
 		"soundmark": "/haʊ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)为什么......？",
+		"chinese": "tại sao bạn đã...",
 		"english": "why did you",
 		"soundmark": "/waɪ/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)什么时候......？",
+		"chinese": "bạn đã... khi nào",
 		"english": "when did you",
 		"soundmark": "/wɛn/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)在哪里......？",
+		"chinese": "bạn đã... ở đâu",
 		"english": "where did you",
 		"soundmark": "/wɛr/ /dɪd/ /ju/"
 	},
 	{
-		"chinese": "你(过去)......了什么？",
+		"chinese": "bạn đã... gì",
 		"english": "what did you",
 		"soundmark": "/wɑt/ /dɪd/ /ju/"
 	}

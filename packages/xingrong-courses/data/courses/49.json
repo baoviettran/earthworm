@@ -1,866 +1,866 @@
 [
 	{
-		"chinese": "解决",
+		"chinese": "giải quyết",
 		"english": "to solve",
 		"soundmark": "/tə/ /sɑlv/"
 	},
 	{
-		"chinese": "解决办法",
+		"chinese": "giải pháp",
 		"english": "solution",
 		"soundmark": "/səˈluʃn/"
 	},
 	{
-		"chinese": "那个问题",
+		"chinese": "vấn đề đó",
 		"english": "the problem",
 		"soundmark": "/ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "那个问题的一个解决办法",
+		"chinese": "một giải pháp cho vấn đề đó",
 		"english": "a solution to the problem",
 		"soundmark": "/ə/ /səˈluʃn/ /tə/ /ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "找到",
+		"chinese": "tìm thấy",
 		"english": "to find",
 		"soundmark": "/tə/ /faɪnd/"
 	},
 	{
-		"chinese": "找到(过去分词)",
+		"chinese": "tìm thấy (quá khứ phân từ)",
 		"english": "found",
 		"soundmark": "/faʊnd/"
 	},
 	{
-		"chinese": "我们(已经)找到",
+		"chinese": "chúng tôi đã tìm thấy",
 		"english": "we have found",
 		"soundmark": "/wi/ /hæv/ /faʊnd/"
 	},
 	{
-		"chinese": "我们(已经)找到那个问题的一个解决办法",
+		"chinese": "chúng tôi đã tìm ra một giải pháp cho vấn đề đó",
 		"english": "we have found a solution to the problem",
 		"soundmark": "/wi/ /hæv/ /faʊnd/ /ə/ /səˈluʃn/ /tə/ /ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "haven't",
 		"soundmark": "/ˈhævnt/"
 	},
 	{
-		"chinese": "我们(还没有)找到那个问题的一个解决办法",
+		"chinese": "chúng tôi chưa tìm ra giải pháp cho vấn đề đó",
 		"english": "we haven't found a solution to the problem",
 		"soundmark": "/wi/ /ˈhævnt/ /faʊnd/ /ə/ /səˈluʃn/ /tə/ /ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "参观",
+		"chinese": "tham quan",
 		"english": "to visit",
 		"soundmark": "/tə/ /'vɪzɪt/"
 	},
 	{
-		"chinese": "参观(过去分词)",
+		"chinese": "đã tham quan",
 		"english": "visited",
 		"soundmark": "/'vɪzɪtɪd/"
 	},
 	{
-		"chinese": "他们(已经)参观过",
+		"chinese": "họ đã từng tham quan",
 		"english": "they have visited",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/"
 	},
 	{
-		"chinese": "博物馆",
+		"chinese": "bảo tàng",
 		"english": "museum",
 		"soundmark": "/mjuˈziəm/"
 	},
 	{
-		"chinese": "那个博物馆",
+		"chinese": "bảo tàng đó",
 		"english": "that museum",
 		"soundmark": "/ðæt/ /mjuˈziəm/"
 	},
 	{
-		"chinese": "他们(已经)参观过那个博物馆",
+		"chinese": "họ đã từng tham quan bảo tàng đó",
 		"english": "they have visited that museum",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/ /ðæt/ /mjuˈziəm/"
 	},
 	{
-		"chinese": "两次",
+		"chinese": "hai lần",
 		"english": "twice",
 		"soundmark": "/twaɪs/"
 	},
 	{
-		"chinese": "他们(已经)参观过那个博物馆两次",
+		"chinese": "họ đã tham quan bảo tàng đó hai lần",
 		"english": "they have visited that museum twice",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/ /ðæt/ /mjuˈziəm/ /twaɪs/"
 	},
 	{
-		"chinese": "遗弃",
+		"chinese": "bỏ hoang",
 		"english": "to abandon",
 		"soundmark": "/tə/ /əˈbændən/"
 	},
 	{
-		"chinese": "遗弃(过去分词)",
+		"chinese": "bỏ hoang (quá khứ phân từ)",
 		"english": "abandoned",
 		"soundmark": "/ə'bændənd/"
 	},
 	{
-		"chinese": "被遗弃了",
+		"chinese": "bị bỏ hoang",
 		"english": "be abandoned",
 		"soundmark": "/bi/ /ə'bændənd/"
 	},
 	{
-		"chinese": "那个博物馆",
+		"chinese": "bảo tàng đó",
 		"english": "that museum",
 		"soundmark": "/ðæt/ /mjuˈziəm/"
 	},
 	{
-		"chinese": "那个博物馆被遗弃了",
+		"chinese": "bảo tàng đó bị bỏ hoang",
 		"english": "that museum is abandoned",
 		"soundmark": "/ðæt/ /mjuˈziəm/ /ɪz/ /ə'bændənd/"
 	},
 	{
-		"chinese": "被遗弃了的",
+		"chinese": "bị bỏ hoang",
 		"english": "abandoned",
 		"soundmark": "/ə'bændənd/"
 	},
 	{
-		"chinese": "那个博物馆",
+		"chinese": "bảo tàng đó",
 		"english": "that museum",
 		"soundmark": "/ðæt/ /mjuˈziəm/"
 	},
 	{
-		"chinese": "那个被遗弃的博物馆",
+		"chinese": "bảo tàng bị bỏ hoang đó",
 		"english": "that abandoned museum",
 		"soundmark": "/ðæt/ /ə'bændənd/ /mjuˈziəm/"
 	},
 	{
-		"chinese": "他们(已经)参观过那个被遗弃的博物馆两次",
+		"chinese": "họ đã tham quan bảo tàng bị bỏ hoang đó hai lần",
 		"english": "they have visited that abandoned museum twice",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/ /ðæt/ /ə'bændənd/ /mjuˈziəm/ /twaɪs/"
 	},
 	{
-		"chinese": "年",
+		"chinese": "năm",
 		"english": "year",
 		"soundmark": "/jɪr/"
 	},
 	{
-		"chinese": "今年",
+		"chinese": "năm nay",
 		"english": "this year",
 		"soundmark": "/ðɪs/ /jɪr/"
 	},
 	{
-		"chinese": "他们今年(已经)参观过那个被遗弃的博物馆两次",
+		"chinese": "năm nay họ đã tham quan bảo tàng bị bỏ hoang đó hai lần",
 		"english": "they have visited that abandoned museum twice this year",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/ /ðæt/ /ə'bændənd/ /mjuˈziəm/ /twaɪs/ /ðɪs/ /jɪr/"
 	},
 	{
-		"chinese": "许多",
+		"chinese": "nhiều",
 		"english": "many",
 		"soundmark": "/'mɛni/"
 	},
 	{
-		"chinese": "次数",
+		"chinese": "lần",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "多次",
+		"chinese": "nhiều lần",
 		"english": "many times",
 		"soundmark": "/'mɛni/ /taɪmz/"
 	},
 	{
-		"chinese": "他们(已经)参观过那个被遗弃的博物馆多次",
+		"chinese": "họ đã tham quan bảo tàng bị bỏ hoang đó nhiều lần",
 		"english": "they have visited that abandoned museum many times",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/ /ðæt/ /ə'bændənd/ /mjuˈziəm/ /'mɛni/ /taɪmz/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "haven't",
 		"soundmark": "/ˈhævnt/"
 	},
 	{
-		"chinese": "他们(还没)参观过那个博物馆",
+		"chinese": "họ chưa từng tham quan bảo tàng đó",
 		"english": "they haven't visited that museum",
 		"soundmark": "/ðe/ /ˈhævnt/ /'vɪzɪtɪd/ /ðæt/ /mjuˈziəm/"
 	},
 	{
-		"chinese": "以前",
+		"chinese": "trước đây",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "他们以前(还没有)参观过那个博物馆",
+		"chinese": "trước đây họ chưa từng tham quan bảo tàng đó",
 		"english": "they haven't visited that museum before",
 		"soundmark": "/ðe/ /ˈhævnt/ /'vɪzɪtɪd/ /ðæt/ /mjuˈziəm/ /bɪ'fɔr/"
 	},
 	{
-		"chinese": "地",
+		"chinese": "đất",
 		"english": "land",
 		"soundmark": "/lænd/"
 	},
 	{
-		"chinese": "标志",
+		"chinese": "dấu hiệu",
 		"english": "mark",
 		"soundmark": "/mɑrk/"
 	},
 	{
-		"chinese": "地标",
+		"chinese": "địa danh",
 		"english": "landmark",
 		"soundmark": "/ˈlændmɑrk/"
 	},
 	{
-		"chinese": "有名的",
+		"chinese": "nổi tiếng",
 		"english": "famous",
 		"soundmark": "/'feməs/"
 	},
 	{
-		"chinese": "最",
+		"chinese": "nhất",
 		"english": "the most",
 		"soundmark": "/ðə/ /most/"
 	},
 	{
-		"chinese": "最有名的",
+		"chinese": "nổi tiếng nhất",
 		"english": "the most famous",
 		"soundmark": "/ðə/ /most/ /'feməs/"
 	},
 	{
-		"chinese": "最有名的地标",
+		"chinese": "địa danh nổi tiếng nhất",
 		"english": "the most famous landmark",
 		"soundmark": "/ðə/ /most/ /'feməs/ /ˈlændmɑrk/"
 	},
 	{
-		"chinese": "他们(已经)参观过",
+		"chinese": "họ đã từng tham quan",
 		"english": "they have visited",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/"
 	},
 	{
-		"chinese": "他们(已经)参观过那个最有名的地标",
+		"chinese": "họ đã từng tham quan địa danh nổi tiếng nhất",
 		"english": "they have visited the most famous landmark",
 		"soundmark": "/ðe/ /hæv/ /'vɪzɪtɪd/ /ðə/ /most/ /'feməs/ /ˈlændmɑrk/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "haven't",
 		"soundmark": "/ˈhævnt/"
 	},
 	{
-		"chinese": "他们(还没有)参观过",
+		"chinese": "họ chưa từng tham quan",
 		"english": "they haven't visited",
 		"soundmark": "/ðe/ /ˈhævnt/ /'vɪzɪtɪd/"
 	},
 	{
-		"chinese": "他们(还没有)参观过那个最有名的地标",
+		"chinese": "họ chưa từng tham quan địa danh nổi tiếng nhất",
 		"english": "they haven't visited the most famous landmark",
 		"soundmark": "/ðe/ /ˈhævnt/ /'vɪzɪtɪd/ /ðə/ /most/ /'feməs/ /ˈlændmɑrk/"
 	},
 	{
-		"chinese": "以前",
+		"chinese": "trước đây",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "他们以前(还没有)参观过那个最有名的地标",
+		"chinese": "trước đây họ chưa từng tham quan địa danh nổi tiếng nhất",
 		"english": "they haven't visited the most famous landmark before",
 		"soundmark": "/ðe/ /ˈhævnt/ /'vɪzɪtɪd/ /ðə/ /most/ /'feməs/ /ˈlændmɑrk/ /bɪ'fɔr/"
 	},
 	{
-		"chinese": "那个餐厅",
+		"chinese": "nhà hàng đó",
 		"english": "the restaurant",
 		"soundmark": "/ðe/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "新的",
+		"chinese": "mới",
 		"english": "new",
 		"soundmark": "/nu/"
 	},
 	{
-		"chinese": "那个新餐厅",
+		"chinese": "nhà hàng mới đó",
 		"english": "the new restaurant",
 		"soundmark": "/ðə/ /nu/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "城镇",
+		"chinese": "thị trấn",
 		"english": "town",
 		"soundmark": "/taʊn/"
 	},
 	{
-		"chinese": "在镇上",
+		"chinese": "trong thị trấn",
 		"english": "in town",
 		"soundmark": "/ɪn/ /taʊn/"
 	},
 	{
-		"chinese": "在镇上的那家新餐厅",
+		"chinese": "nhà hàng mới trong thị trấn",
 		"english": "the new restaurant in town",
 		"soundmark": "/ðə/ /nu/ /'rɛstrɑnt/ /ɪn/ /taʊn/"
 	},
 	{
-		"chinese": "尝试",
+		"chinese": "thử",
 		"english": "to try",
 		"soundmark": "/tə/ /traɪ/"
 	},
 	{
-		"chinese": "尝试(过去分词)",
+		"chinese": "thử (quá khứ phân từ)",
 		"english": "tried",
 		"soundmark": "/traɪd/"
 	},
 	{
-		"chinese": "我们(已经)尝试了",
+		"chinese": "chúng tôi đã thử",
 		"english": "we have tried",
 		"soundmark": "/wi/ /hæv/ /traɪd/"
 	},
 	{
-		"chinese": "我们(已经)尝试了在镇上的那家新餐厅",
+		"chinese": "chúng tôi đã thử nhà hàng mới trong thị trấn",
 		"english": "we have tried the new restaurant in town",
 		"soundmark": "/wi/ /hæv/ /traɪd/ /ðə/ /nu/ /'rɛstrɑnt/ /ɪn/ /taʊn/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "haven't",
 		"soundmark": "/ˈhævnt/"
 	},
 	{
-		"chinese": "我们(还没有)尝试在镇上的那家新餐厅",
+		"chinese": "chúng tôi chưa thử nhà hàng mới trong thị trấn",
 		"english": "we haven't tried the new restaurant in town",
 		"soundmark": "/wi/ /ˈhævnt/ /traɪd/ /ðə/ /nu/ /'rɛstrɑnt/ /ɪn/ /taʊn/"
 	},
 	{
-		"chinese": "见",
+		"chinese": "gặp",
 		"english": "to meet",
 		"soundmark": "/tə/ /mit/"
 	},
 	{
-		"chinese": "见(过去分词)",
+		"chinese": "gặp (quá khứ phân từ)",
 		"english": "met",
 		"soundmark": "/mɛt/"
 	},
 	{
-		"chinese": "他们(已经)见过",
+		"chinese": "họ đã gặp",
 		"english": "they have met",
 		"soundmark": "/ðe/ /hæv/ /mɛt/"
 	},
 	{
-		"chinese": "邻居",
+		"chinese": "hàng xóm",
 		"english": "neighbor",
 		"soundmark": "/ˈnebɚ/"
 	},
 	{
-		"chinese": "新的邻居",
+		"chinese": "hàng xóm mới",
 		"english": "new neighbor",
 		"soundmark": "/nu/ /ˈnebɚ/"
 	},
 	{
-		"chinese": "他们的",
+		"chinese": "của họ",
 		"english": "their",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "他们的新邻居",
+		"chinese": "những người hàng xóm mới của họ",
 		"english": "their new neighbors",
 		"soundmark": "/ðɛr/ /nu/ /ˈnebɚ/"
 	},
 	{
-		"chinese": "他们(已经)见过",
+		"chinese": "họ đã gặp",
 		"english": "they have met",
 		"soundmark": "/ðe/ /hæv/ /mɛt/"
 	},
 	{
-		"chinese": "他们(已经)见过他们的新邻居",
+		"chinese": "họ đã gặp những người hàng xóm mới của họ",
 		"english": "they have met their new neighbors",
 		"soundmark": "/ðe/ /hæv/ /mɛt/ /ðɛr/ /nu/ /ˈnebɚ/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "haven't",
 		"soundmark": "/ˈhævnt/"
 	},
 	{
-		"chinese": "他们(还没有)见过他们的新邻居",
+		"chinese": "họ chưa gặp những người hàng xóm mới của họ",
 		"english": "they haven't met their new neighbors",
 		"soundmark": "/ðe/ /ˈhævnt/ /mɛt/ /ðɛr/ /nu/ /ˈnebɚ/"
 	},
 	{
-		"chinese": "参加",
+		"chinese": "tham gia",
 		"english": "to attend",
 		"soundmark": "/tə/ /əˈtɛnd/"
 	},
 	{
-		"chinese": "参加(过去分词)",
+		"chinese": "tham gia (quá khứ phân từ)",
 		"english": "attended",
 		"soundmark": "/əˈtɛndɪd/"
 	},
 	{
-		"chinese": "她(已经)参加过",
+		"chinese": "cô ấy đã từng tham gia",
 		"english": "she has attended",
 		"soundmark": "/ʃi/ /hæz/ /əˈtɛndɪd/"
 	},
 	{
-		"chinese": "课程",
+		"chinese": "lớp học",
 		"english": "class",
 		"soundmark": "/klæs/"
 	},
 	{
-		"chinese": "瑜伽",
+		"chinese": "yoga",
 		"english": "yoga",
 		"soundmark": "/ˈjoɡə/"
 	},
 	{
-		"chinese": "一个瑜伽课程",
+		"chinese": "một lớp yoga",
 		"english": "a yoga class",
 		"soundmark": "/ə/ /ˈjoɡə/ /klæs/"
 	},
 	{
-		"chinese": "她(已经)参加过一个瑜伽课程",
+		"chinese": "cô ấy đã từng tham gia một lớp yoga",
 		"english": "she has attended a yoga class",
 		"soundmark": "/ʃi/ /hæz/ /əˈtɛndɪd/ /ə/ /ˈjoɡə/ /klæs/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "hasn't",
 		"soundmark": "/ˈhæzənt/"
 	},
 	{
-		"chinese": "她(还没)参加过一个瑜伽课程",
+		"chinese": "cô ấy chưa từng tham gia lớp yoga nào",
 		"english": "she hasn't attended a yoga class",
 		"soundmark": "/ʃi/ /ˈhæzənt/ /əˈtɛndɪd/ /ə/ /ˈjoɡə/ /klæs/"
 	},
 	{
-		"chinese": "以前",
+		"chinese": "trước đây",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "她以前(还没有)参加过一个瑜伽课程",
+		"chinese": "trước đây cô ấy chưa từng tham gia lớp yoga nào",
 		"english": "she hasn't attended a yoga class before",
 		"soundmark": "/ʃi/ /ˈhæzənt/ /əˈtɛndɪd/ /ə/ /ˈjoɡə/ /klæs/ /bɪ'fɔr/"
 	},
 	{
-		"chinese": "修理",
+		"chinese": "sửa",
 		"english": "to fix",
 		"soundmark": "/tə/ /fɪks/"
 	},
 	{
-		"chinese": "修理(过去分词)",
+		"chinese": "sửa (quá khứ phân từ)",
 		"english": "fixed",
 		"soundmark": "/fɪkst/"
 	},
 	{
-		"chinese": "他(已经)修理了",
+		"chinese": "anh ấy đã sửa",
 		"english": "he has fixed",
 		"soundmark": "/hi/ /hæz/ /fɪkst/"
 	},
 	{
-		"chinese": "那个窗户",
+		"chinese": "cái cửa sổ đó",
 		"english": "the window",
 		"soundmark": "/ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "他(已经)修理了那个窗户",
+		"chinese": "anh ấy đã sửa cửa sổ",
 		"english": "he has fixed the window",
 		"soundmark": "/hi/ /hæz/ /fɪkst/ /ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "打破",
+		"chinese": "làm vỡ",
 		"english": "to break",
 		"soundmark": "/tə/ /brek/"
 	},
 	{
-		"chinese": "打破(过去分词)",
+		"chinese": "làm vỡ (quá khứ phân từ)",
 		"english": "broken",
 		"soundmark": "/'brokən/"
 	},
 	{
-		"chinese": "被打破",
+		"chinese": "bị làm vỡ",
 		"english": "be broken",
 		"soundmark": "/bi/ /'brokən/"
 	},
 	{
-		"chinese": "那个窗户",
+		"chinese": "cái cửa sổ đó",
 		"english": "the window",
 		"soundmark": "/ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "那个窗户被打破了",
+		"chinese": "cái cửa sổ đó bị vỡ",
 		"english": "the window is broken",
 		"soundmark": "/ðə/ /'wɪndo/ /ɪz/ /'brokən/"
 	},
 	{
-		"chinese": "被打破的",
+		"chinese": "bị vỡ",
 		"english": "broken",
 		"soundmark": "/'brokən/"
 	},
 	{
-		"chinese": "那个被打破了的窗户",
+		"chinese": "cái cửa sổ bị vỡ",
 		"english": "the broken window",
 		"soundmark": "/ðə/ /'brokən/ /'wɪndo/"
 	},
 	{
-		"chinese": "他(已经)修理了那个被打破的窗户",
+		"chinese": "anh ấy đã sửa cái cửa sổ bị vỡ",
 		"english": "he has fixed the broken window",
 		"soundmark": "/hi/ /hæz/ /fɪkst/ /ðə/ /'brokən/ /'wɪndo/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "hasn't",
 		"soundmark": "/ˈhæzənt/"
 	},
 	{
-		"chinese": "他(还没有)修理那个被打破的窗户",
+		"chinese": "anh ấy chưa sửa cái cửa sổ bị vỡ",
 		"english": "he hasn't fixed the broken window",
 		"soundmark": "/hi/ /ˈhæzənt/ /fɪkst/ /ðə/ /'brokən/ /'wɪndo/"
 	},
 	{
-		"chinese": "收到",
+		"chinese": "nhận được",
 		"english": "to receive",
 		"soundmark": "/tə/ /rɪ'siv/"
 	},
 	{
-		"chinese": "收到(过去分词)",
+		"chinese": "nhận được (quá khứ phân từ)",
 		"english": "received",
 		"soundmark": "/rɪ'sivd/"
 	},
 	{
-		"chinese": "他(已经)收到",
+		"chinese": "anh ấy đã nhận được",
 		"english": "he has received",
 		"soundmark": "/hi/ /hæz/ /rɪ'sivd/"
 	},
 	{
-		"chinese": "那个电子邮件",
+		"chinese": "email đó",
 		"english": "the email",
 		"soundmark": "/ði/ /ˈimel/"
 	},
 	{
-		"chinese": "他(已经)收到那个电子邮件",
+		"chinese": "anh ấy đã nhận được email đó",
 		"english": "he has received the email",
 		"soundmark": "/hi/ /hæz/ /rɪ'sivd/ /ði/ /ˈimel/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "hasn't",
 		"soundmark": "/ˈhæzənt/"
 	},
 	{
-		"chinese": "他(还没有)收到那个电子邮件",
+		"chinese": "anh ấy chưa nhận được email đó",
 		"english": "he hasn't received the email",
 		"soundmark": "/hi/ /ˈhæzənt/ /rɪ'sivd/ /ði/ /ˈimel/"
 	},
 	{
-		"chinese": "完成",
+		"chinese": "hoàn thành",
 		"english": "to finish",
 		"soundmark": "/tə/ /'fɪnɪʃ/"
 	},
 	{
-		"chinese": "完成(过去分词)",
+		"chinese": "đã hoàn thành",
 		"english": "finished",
 		"soundmark": "/'fɪnɪʃt/"
 	},
 	{
-		"chinese": "他(已经)完成了",
+		"chinese": "anh ấy đã hoàn thành",
 		"english": "he has finished",
 		"soundmark": "/hi/ /hæz/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "家庭作业",
+		"chinese": "bài tập về nhà",
 		"english": "homework",
 		"soundmark": "/'homwɝk/"
 	},
 	{
-		"chinese": "他的家庭作业",
+		"chinese": "bài tập về nhà của anh ấy",
 		"english": "his homework",
 		"soundmark": "/hɪz/ /'homwɝk/"
 	},
 	{
-		"chinese": "他(已经)完成了他的家庭作业",
+		"chinese": "anh ấy đã làm xong bài tập về nhà của mình",
 		"english": "he has finished his homework",
 		"soundmark": "/hi/ /hæz/ /'fɪnɪʃt/ /hɪz/ /'homwɝk/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "hasn't",
 		"soundmark": "/ˈhæzənt/"
 	},
 	{
-		"chinese": "他(还没有)完成他的家庭作业",
+		"chinese": "anh ấy chưa làm xong bài tập về nhà của mình",
 		"english": "he hasn't finished his homework",
 		"soundmark": "/hi/ /ˈhæzənt/ /'fɪnɪʃt/ /hɪz/ /'homwɝk/"
 	},
 	{
-		"chinese": "那份报告",
+		"chinese": "bản báo cáo đó",
 		"english": "the report",
 		"soundmark": "/ðə/ /rɪ'pɔrt/"
 	},
 	{
-		"chinese": "写",
+		"chinese": "viết",
 		"english": "to write",
 		"soundmark": "/tə/ /raɪt/"
 	},
 	{
-		"chinese": "写那份报告",
+		"chinese": "viết bản báo cáo",
 		"english": "to write the report",
 		"soundmark": "/tə/ /raɪt/ /ðə/ /rɪ'pɔrt/"
 	},
 	{
-		"chinese": "写(ing形式)",
+		"chinese": "viết (dạng -ing)",
 		"english": "writing",
 		"soundmark": "/'raɪtɪŋ/"
 	},
 	{
-		"chinese": "写那份报告(ing形式)",
+		"chinese": "việc viết bản báo cáo",
 		"english": "writing the report",
 		"soundmark": "/'raɪtɪŋ/ /ðə/ /rɪ'pɔrt/"
 	},
 	{
-		"chinese": "他(还没有)完成",
+		"chinese": "anh ấy chưa hoàn thành",
 		"english": "he hasn't finished",
 		"soundmark": "/hi/ /ˈhæzənt/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "他(还没有)完成写那份报告",
+		"chinese": "anh ấy chưa viết xong bản báo cáo",
 		"english": "he hasn't finished writing the report",
 		"soundmark": "/hi/ /ˈhæzənt/ /'fɪnɪʃt/ /'raɪtɪŋ/ /ðə/ /rɪ'pɔrt/"
 	},
 	{
-		"chinese": "阅读",
+		"chinese": "đọc sách",
 		"english": "to read",
 		"soundmark": "/tə/ /rid/"
 	},
 	{
-		"chinese": "那本小说",
+		"chinese": "cuốn tiểu thuyết đó",
 		"english": "the novel",
 		"soundmark": "/ðə/ /ˈnɑvl/"
 	},
 	{
-		"chinese": "阅读那本小说",
+		"chinese": "đọc cuốn tiểu thuyết",
 		"english": "to read the novel",
 		"soundmark": "/tə/ /rid/ /ðə/ /ˈnɑvl/"
 	},
 	{
-		"chinese": "阅读(ing形式)",
+		"chinese": "việc đọc (dạng -ing)",
 		"english": "reading",
 		"soundmark": "/'ridɪŋ/"
 	},
 	{
-		"chinese": "阅读那本小说(ing形式)",
+		"chinese": "việc đọc cuốn tiểu thuyết",
 		"english": "reading the novel",
 		"soundmark": "/'ridɪŋ/ /ðə/ /ˈnɑvl/"
 	},
 	{
-		"chinese": "他(还没有)完成",
+		"chinese": "anh ấy chưa hoàn thành",
 		"english": "he hasn't finished",
 		"soundmark": "/hi/ /ˈhæzənt/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "他(还没有)完成阅读那本小说",
+		"chinese": "anh ấy chưa đọc xong cuốn tiểu thuyết",
 		"english": "he hasn't finished reading the novel",
 		"soundmark": "/hi/ /ˈhæzənt/ /'fɪnɪʃt/ /'ridɪŋ/ /ðə/ /ˈnɑvl/"
 	},
 	{
-		"chinese": "树",
+		"chinese": "cây",
 		"english": "tree",
 		"soundmark": "/tri/"
 	},
 	{
-		"chinese": "圣诞节",
+		"chinese": "Giáng sinh",
 		"english": "Christmas",
 		"soundmark": "/ˈkrɪsməs/"
 	},
 	{
-		"chinese": "一棵圣诞树",
+		"chinese": "một cây thông Noel",
 		"english": "a Christmas tree",
 		"soundmark": "/ə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "买",
+		"chinese": "mua",
 		"english": "to buy",
 		"soundmark": "/tə/ /baɪ/"
 	},
 	{
-		"chinese": "买一棵圣诞树",
+		"chinese": "mua một cây thông Noel",
 		"english": "to buy a Christmas tree",
 		"soundmark": "/tə/ /baɪ/ /ə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "买(过去分词)",
+		"chinese": "mua (quá khứ phân từ)",
 		"english": "bought",
 		"soundmark": "/bɔt/"
 	},
 	{
-		"chinese": "他(已经)买了",
+		"chinese": "anh ấy đã mua",
 		"english": "he has bought",
 		"soundmark": "/hi/ /hæz/ /bɔt/"
 	},
 	{
-		"chinese": "他(已经)买了一棵圣诞树",
+		"chinese": "anh ấy đã mua một cây thông Noel",
 		"english": "he has bought a Christmas tree",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "家庭",
+		"chinese": "gia đình",
 		"english": "family",
 		"soundmark": "/ˈfæməli/"
 	},
 	{
-		"chinese": "他的家庭",
+		"chinese": "gia đình của anh ấy",
 		"english": "his family",
 		"soundmark": "/hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "为了他的家庭",
+		"chinese": "cho gia đình của anh ấy",
 		"english": "for his family",
 		"soundmark": "/fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình",
 		"english": "he has bought a Christmas tree for his family",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "装饰",
+		"chinese": "trang trí",
 		"english": "to decorate",
 		"soundmark": "/tə/ /ˈdɛkəret/"
 	},
 	{
-		"chinese": "装饰(过去分词)",
+		"chinese": "trang trí (quá khứ phân từ)",
 		"english": "decorated",
 		"soundmark": "/ˈdɛkəretɪd/"
 	},
 	{
-		"chinese": "被装饰",
+		"chinese": "được trang trí",
 		"english": "be decorated",
 		"soundmark": "/bi/ /ˈdɛkəretɪd/"
 	},
 	{
-		"chinese": "那棵圣诞树",
+		"chinese": "cây thông Noel đó",
 		"english": "the Christmas tree",
 		"soundmark": "/ðə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "那棵圣诞树被装饰了的",
+		"chinese": "cây thông Noel đã được trang trí",
 		"english": "the Christmas tree is decorated",
 		"soundmark": "/ðə/ /ˈkrɪsməs/ /tri/ /ɪz/ /ˈdɛkəretɪd/"
 	},
 	{
-		"chinese": "一棵被装饰的圣诞树",
+		"chinese": "một cây thông Noel đã được trang trí",
 		"english": "a decorated Christmas tree",
 		"soundmark": "/ə/ /ˈdɛkəretɪd/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵装饰好了的圣诞树",
+		"chinese": "anh ấy đã mua một cây thông Noel đã trang trí sẵn cho gia đình mình",
 		"english": "he has bought a decorated Christmas tree for his family",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈdɛkəretɪd/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "装饰",
+		"chinese": "trang trí",
 		"english": "to decorate",
 		"soundmark": "/tə/ /ˈdɛkəret/"
 	},
 	{
-		"chinese": "装饰(过去分词)",
+		"chinese": "trang trí (quá khứ phân từ)",
 		"english": "decorated",
 		"soundmark": "/ˈdɛkəretɪd/"
 	},
 	{
-		"chinese": "他(已经)装饰了",
+		"chinese": "anh ấy đã trang trí",
 		"english": "he has decorated",
 		"soundmark": "/hi/ /hæz/ /ˈdɛkəretɪd/"
 	},
 	{
-		"chinese": "那棵圣诞树",
+		"chinese": "cây thông Noel đó",
 		"english": "the Christmas tree",
 		"soundmark": "/ðə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "他(已经)装饰了那棵圣诞树",
+		"chinese": "anh ấy đã trang trí cây thông Noel",
 		"english": "he has decorated the Christmas tree",
 		"soundmark": "/hi/ /hæz/ /ˈdɛkəretɪd/ /ðə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "hasn't",
 		"soundmark": "/ˈhæzənt/"
 	},
 	{
-		"chinese": "他(还没有)装饰那棵圣诞树",
+		"chinese": "anh ấy chưa trang trí cây thông Noel",
 		"english": "he hasn't decorated the Christmas tree",
 		"soundmark": "/hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ðə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "但是",
+		"chinese": "nhưng",
 		"english": "but",
 		"soundmark": "/bʌt/"
 	},
 	{
-		"chinese": "但是他(还没有)装饰那棵圣诞树",
+		"chinese": "nhưng anh ấy chưa trang trí cây thông Noel",
 		"english": "but he hasn't decorated the Christmas tree",
 		"soundmark": "/bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ðə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình",
 		"english": "he has bought a Christmas tree for his family",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树但是他(还没有)装饰那棵圣诞树",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình nhưng anh ấy chưa trang trí cây thông Noel",
 		"english": "he has bought a Christmas tree for his family but he hasn't decorated the Christmas tree",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/ /bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ðə/ /ˈkrɪsməs/ /tri/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树但是他(还没有)装饰它",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình nhưng anh ấy chưa trang trí nó",
 		"english": "he has bought a Christmas tree for his family but he hasn't decorated it",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/ /bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ɪt/"
 	},
 	{
-		"chinese": "迄今为止",
+		"chinese": "vẫn (chưa)",
 		"english": "yet",
 		"soundmark": "/jɛt/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树但是迄今为止他(还没有)装饰它",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình nhưng anh ấy vẫn chưa trang trí nó",
 		"english": "he has bought a Christmas tree for his family but he hasn't decorated it yet",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/ /bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ɪt/ /jɛt/"
 	},
 	{
-		"chinese": "繁忙的",
+		"chinese": "bận",
 		"english": "busy",
 		"soundmark": "/'bɪzi/"
 	},
 	{
-		"chinese": "他是繁忙的",
+		"chinese": "anh ấy bận",
 		"english": "he is busy",
 		"soundmark": "/hi/ /ɪz/ /'bɪzi/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "quá",
 		"english": "too",
 		"soundmark": "/tu/"
 	},
 	{
-		"chinese": "他是非常忙的",
+		"chinese": "anh ấy quá bận",
 		"english": "he is too busy",
 		"soundmark": "/hi/ /ɪz/ /tu/ /'bɪzi/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "因为他太忙了",
+		"chinese": "vì anh ấy quá bận",
 		"english": "because he is too busy",
 		"soundmark": "/bɪ'kɔz/ /hi/ /ɪz/ /tu/ /'bɪzi/"
 	},
 	{
-		"chinese": "但是迄今为止他(还没有)装饰它",
+		"chinese": "nhưng anh ấy vẫn chưa trang trí nó",
 		"english": "but he hasn't decorated it yet",
 		"soundmark": "/bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ɪt/ /jɛt/"
 	},
 	{
-		"chinese": "但是迄今为止他(还没有)装饰它因为他太忙了",
+		"chinese": "nhưng anh ấy vẫn chưa trang trí nó vì anh ấy quá bận",
 		"english": "but he hasn't decorated it yet because he is too busy",
 		"soundmark": "/bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ɪt/ /jɛt/ /bɪ'kɔz/ /hi/ /ɪz/ /tu/ /'bɪzi/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình",
 		"english": "he has bought a Christmas tree for his family",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "他为了他的家庭(已经)买了一棵圣诞树但是迄今为止他(还没有)装饰它因为他太忙了",
+		"chinese": "anh ấy đã mua một cây thông Noel cho gia đình mình nhưng anh ấy vẫn chưa trang trí nó vì anh ấy quá bận",
 		"english": "he has bought a Christmas tree for his family but he hasn't decorated it yet because he is too busy",
 		"soundmark": "/hi/ /hæz/ /bɔt/ /ə/ /ˈkrɪsməs/ /tri/ /fɝ/ /hɪz/ /ˈfæməli/ /bʌt/ /hi/ /ˈhæzənt/ /ˈdɛkəretɪd/ /ɪt/ /jɛt/ /bɪ'kɔz/ /hi/ /ɪz/ /tu/ /'bɪzi/"
 	}

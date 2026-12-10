@@ -1,731 +1,731 @@
 [
 	{
-		"chinese": "我喜欢",
+		"chinese": "tôi thích",
 		"english": "I like",
 		"soundmark": "/aɪ/ /laɪk/"
 	},
 	{
-		"chinese": "阅读",
+		"chinese": "đọc sách",
 		"english": "to read",
 		"soundmark": "/tə/ /rid/"
 	},
 	{
-		"chinese": "我喜欢阅读",
+		"chinese": "tôi thích đọc",
 		"english": "I like to read",
 		"soundmark": "/aɪ/ /laɪk/ /tə/ /rid/"
 	},
 	{
-		"chinese": "阅读(ing形式)",
+		"chinese": "việc đọc (dạng -ing)",
 		"english": "reading",
 		"soundmark": "/'ridɪŋ/"
 	},
 	{
-		"chinese": "我喜欢阅读",
+		"chinese": "tôi thích đọc sách",
 		"english": "I like reading",
 		"soundmark": "/aɪ/ /laɪk/ /ridɪŋ/"
 	},
 	{
-		"chinese": "烹饪",
+		"chinese": "nấu ăn",
 		"english": "to cook",
 		"soundmark": "/tə/ /kʊk/"
 	},
 	{
-		"chinese": "烹饪(ing形式)",
+		"chinese": "việc nấu ăn (dạng -ing)",
 		"english": "cooking",
 		"soundmark": "/'kʊkɪŋ/"
 	},
 	{
-		"chinese": "我喜欢烹饪",
+		"chinese": "tôi thích nấu ăn",
 		"english": "I like cooking",
 		"soundmark": "/aɪ/ /laɪk/ /'kʊkɪŋ/"
 	},
 	{
-		"chinese": "购物",
+		"chinese": "mua sắm",
 		"english": "to shop",
 		"soundmark": "/tə/ /ʃɑp/"
 	},
 	{
-		"chinese": "购物(ing形式)",
+		"chinese": "mua sắm (dạng -ing)",
 		"english": "shopping",
 		"soundmark": "/'ʃɑpɪŋ/"
 	},
 	{
-		"chinese": "我喜欢购物",
+		"chinese": "tôi thích mua sắm",
 		"english": "I like shopping",
 		"soundmark": "/aɪ/ /laɪk/ /'ʃɑpɪŋ/"
 	},
 	{
-		"chinese": "篮球",
+		"chinese": "bóng rổ",
 		"english": "basketball",
 		"soundmark": "/'bæskɪtbɔl/"
 	},
 	{
-		"chinese": "打",
+		"chinese": "chơi",
 		"english": "to play",
 		"soundmark": "/tə/ /ple/"
 	},
 	{
-		"chinese": "打篮球",
+		"chinese": "chơi bóng rổ",
 		"english": "to play basketball",
 		"soundmark": "/tə/ /ple/ /'bæskɪtbɔl/"
 	},
 	{
-		"chinese": "打(ing形式)",
+		"chinese": "việc chơi (dạng -ing)",
 		"english": "playing",
 		"soundmark": "/'pleɪŋ/"
 	},
 	{
-		"chinese": "打篮球(ing形式)",
+		"chinese": "việc chơi bóng rổ",
 		"english": "playing basketball",
 		"soundmark": "/'pleɪŋ/ /'bæskɪtbɔl/"
 	},
 	{
-		"chinese": "我喜欢打篮球",
+		"chinese": "tôi thích chơi bóng rổ",
 		"english": "I like playing basketball",
 		"soundmark": "/aɪ/ /laɪk/ /'pleɪŋ/ /'bæskɪtbɔl/"
 	},
 	{
-		"chinese": "享受",
+		"chinese": "thích thú, tận hưởng",
 		"english": "to enjoy",
 		"soundmark": "/tə/ /ɪn'dʒɔɪ/"
 	},
 	{
-		"chinese": "我享受",
+		"chinese": "tôi thích thú",
 		"english": "I enjoy",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/"
 	},
 	{
-		"chinese": "打篮球(ing形式)",
+		"chinese": "việc chơi bóng rổ",
 		"english": "playing basketball",
 		"soundmark": "/'pleɪŋ/ /'bæskɪtbɔl/"
 	},
 	{
-		"chinese": "我享受打篮球",
+		"chinese": "tôi thích thú chơi bóng rổ",
 		"english": "I enjoy playing basketball",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/ /'pleɪŋ/ /'bæskɪtbɔl/"
 	},
 	{
-		"chinese": "书",
+		"chinese": "những cuốn sách",
 		"english": "books",
 		"soundmark": "/bʊks/"
 	},
 	{
-		"chinese": "阅读(ing形式)",
+		"chinese": "việc đọc (dạng -ing)",
 		"english": "reading",
 		"soundmark": "/'ridɪŋ/"
 	},
 	{
-		"chinese": "读书(ing形式）",
+		"chinese": "việc đọc sách",
 		"english": "reading books",
 		"soundmark": "/'ridɪŋ/ /bʊks/"
 	},
 	{
-		"chinese": "我享受",
+		"chinese": "tôi thích thú",
 		"english": "I enjoy",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/"
 	},
 	{
-		"chinese": "我享受读书",
+		"chinese": "tôi thích đọc sách",
 		"english": "I enjoy reading books",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/ /'ridɪŋ/ /bʊks/"
 	},
 	{
-		"chinese": "自由的",
+		"chinese": "rảnh rỗi",
 		"english": "free",
 		"soundmark": "/fri/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "thời gian",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "自由时间",
+		"chinese": "thời gian rảnh",
 		"english": "free time",
 		"soundmark": "/fri/ /taɪm/"
 	},
 	{
-		"chinese": "我的自由时间",
+		"chinese": "thời gian rảnh của tôi",
 		"english": "my free time",
 		"soundmark": "/maɪ/ /fri/ /taɪm/"
 	},
 	{
-		"chinese": "在我的自由时间里",
+		"chinese": "vào thời gian rảnh của tôi",
 		"english": "in my free time",
 		"soundmark": "/ɪn/ /maɪ/ /fri/ /taɪm/"
 	},
 	{
-		"chinese": "在我空闲的时候我享受读书",
+		"chinese": "tôi thích đọc sách vào thời gian rảnh",
 		"english": "I enjoy reading books in my free time",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/ /'ridɪŋ/ /bʊks/ /ɪn/ /maɪ/ /fri/ /taɪm/"
 	},
 	{
-		"chinese": "他享受",
+		"chinese": "anh ấy thích",
 		"english": "he enjoys",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "朋友",
+		"chinese": "bạn bè",
 		"english": "friends",
 		"soundmark": "/frɛndz/"
 	},
 	{
-		"chinese": "交朋友",
+		"chinese": "kết bạn",
 		"english": "to make friends",
 		"soundmark": "/tə/ /mek/ /frɛndz/"
 	},
 	{
-		"chinese": "交朋友(ing形式)",
+		"chinese": "việc kết bạn",
 		"english": "making friends",
 		"soundmark": "/'mekɪŋ/ /frɛndz/"
 	},
 	{
-		"chinese": "他享受交朋友",
+		"chinese": "anh ấy thích kết bạn",
 		"english": "he enjoys making friends",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'mekɪŋ/ /frɛndz/"
 	},
 	{
-		"chinese": "人",
+		"chinese": "người",
 		"english": "people",
 		"soundmark": "/'pipl/"
 	},
 	{
-		"chinese": "不同的",
+		"chinese": "khác nhau",
 		"english": "different",
 		"soundmark": "/'dɪfrənt/"
 	},
 	{
-		"chinese": "不同的人",
+		"chinese": "những người khác nhau",
 		"english": "different people",
 		"soundmark": "/'dɪfrənt/ /'pipl/"
 	},
 	{
-		"chinese": "和不同的人",
+		"chinese": "với những người khác nhau",
 		"english": "with different people",
 		"soundmark": "/wɪð/ /'dɪfrənt/ /'pipl/"
 	},
 	{
-		"chinese": "他享受交朋友",
+		"chinese": "anh ấy thích kết bạn",
 		"english": "he enjoys making friends",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'mekɪŋ/ /frɛndz/"
 	},
 	{
-		"chinese": "他享受和不同的人交朋友",
+		"chinese": "anh ấy thích kết bạn với những người khác nhau",
 		"english": "he enjoys making friends with different people",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'mekɪŋ/ /frɛndz/ /wɪð/ /'dɪfrənt/ /'pipl/"
 	},
 	{
-		"chinese": "看",
+		"chinese": "xem",
 		"english": "to watch",
 		"soundmark": "/tə/ /wɑtʃ/"
 	},
 	{
-		"chinese": "电影",
+		"chinese": "phim",
 		"english": "movies",
 		"soundmark": "/'muviz/"
 	},
 	{
-		"chinese": "看电影",
+		"chinese": "xem phim",
 		"english": "to watch movies",
 		"soundmark": "/tə/ /wɑtʃ/ /'muviz/"
 	},
 	{
-		"chinese": "看电影(ing形式)",
+		"chinese": "việc xem phim",
 		"english": "watching movies",
 		"soundmark": "/'wɑtʃɪŋ/ /'muviz/"
 	},
 	{
-		"chinese": "他享受",
+		"chinese": "anh ấy thích",
 		"english": "he enjoys",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/"
 	},
 	{
-		"chinese": "他享受看电影",
+		"chinese": "anh ấy thích xem phim",
 		"english": "he enjoys watching movies",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'wɑtʃɪŋ/ /'muviz/"
 	},
 	{
-		"chinese": "朋友",
+		"chinese": "bạn bè",
 		"english": "friend",
 		"soundmark": "/frɛnd/"
 	},
 	{
-		"chinese": "女孩",
+		"chinese": "cô gái",
 		"english": "girl",
 		"soundmark": "/ɡɝl/"
 	},
 	{
-		"chinese": "女朋友",
+		"chinese": "bạn gái",
 		"english": "girlfriend",
 		"soundmark": "/'ɡɝlfrɛnd/"
 	},
 	{
-		"chinese": "他的女朋友",
+		"chinese": "bạn gái của anh ấy",
 		"english": "his girlfriend",
 		"soundmark": "/hɪz/ /'ɡɝlfrɛnd/"
 	},
 	{
-		"chinese": "和......一起",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和他的女朋友一起",
+		"chinese": "cùng với bạn gái của anh ấy",
 		"english": "with his girlfriend",
 		"soundmark": "/wɪð/ /hɪz/ /'ɡɝlfrɛnd/"
 	},
 	{
-		"chinese": "他享受看电影",
+		"chinese": "anh ấy thích xem phim",
 		"english": "he enjoys watching movies",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'wɑtʃɪŋ/ /'muviz/"
 	},
 	{
-		"chinese": "他享受和他的女朋友一起看电影",
+		"chinese": "anh ấy thích xem phim cùng với bạn gái",
 		"english": "he enjoys watching movies with his girlfriend",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'wɑtʃɪŋ/ /'muviz/ /wɪð/ /hɪz/ /'ɡɝlfrɛnd/"
 	},
 	{
-		"chinese": "世界",
+		"chinese": "thế giới",
 		"english": "the world",
 		"soundmark": "/ðə/ /wɝld/"
 	},
 	{
-		"chinese": "围着",
+		"chinese": "vòng quanh",
 		"english": "around",
 		"soundmark": "/ə'raʊnd/"
 	},
 	{
-		"chinese": "围着世界",
+		"chinese": "vòng quanh thế giới",
 		"english": "around the world",
 		"soundmark": "/ə'raʊnd/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "旅行",
+		"chinese": "đi du lịch",
 		"english": "to travel",
 		"soundmark": "/tə/ /'trævl/"
 	},
 	{
-		"chinese": "环游世界",
+		"chinese": "du lịch vòng quanh thế giới",
 		"english": "to travel around the world",
 		"soundmark": "/tə/ /'trævl/ /ə'raʊnd/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "环游世界(ing形式)",
+		"chinese": "việc du lịch vòng quanh thế giới",
 		"english": "traveling around the world",
 		"soundmark": "/'trævlɪŋ/ /ə'raʊnd/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "他们享受",
+		"chinese": "họ thích",
 		"english": "they enjoy",
 		"soundmark": "/ðe/ /ɪn'dʒɔɪ/"
 	},
 	{
-		"chinese": "他们享受环游世界",
+		"chinese": "họ thích du lịch vòng quanh thế giới",
 		"english": "they enjoy traveling around the world",
 		"soundmark": "/ðe/ /ɪn'dʒɔɪ/ /'trævlɪŋ/ /ə'raʊnd/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "游戏",
+		"chinese": "trò chơi",
 		"english": "games",
 		"soundmark": "/ɡemz/"
 	},
 	{
-		"chinese": "视频",
+		"chinese": "video",
 		"english": "video",
 		"soundmark": "/'vɪdɪo/"
 	},
 	{
-		"chinese": "电子游戏",
+		"chinese": "trò chơi điện tử",
 		"english": "video games",
 		"soundmark": "/'vɪdɪo/ /ɡemz/"
 	},
 	{
-		"chinese": "玩",
+		"chinese": "chơi",
 		"english": "to play",
 		"soundmark": "/tə/ /ple/"
 	},
 	{
-		"chinese": "玩电子游戏",
+		"chinese": "chơi trò chơi điện tử",
 		"english": "to play video games",
 		"soundmark": "/tə/ /ple/ /'vɪdɪo/ /ɡemz/"
 	},
 	{
-		"chinese": "玩电子游戏(ing形式)",
+		"chinese": "việc chơi trò chơi điện tử",
 		"english": "playing video games",
 		"soundmark": "/'pleɪŋ/ /'vɪdɪo/ /ɡemz/"
 	},
 	{
-		"chinese": "他享受",
+		"chinese": "anh ấy thích",
 		"english": "he enjoys",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/"
 	},
 	{
-		"chinese": "他享受玩电子游戏",
+		"chinese": "anh ấy thích chơi trò chơi điện tử",
 		"english": "he enjoys playing video games",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'pleɪŋ/ /'vɪdɪo/ /ɡemz/"
 	},
 	{
-		"chinese": "朋友们",
+		"chinese": "những người bạn",
 		"english": "friends",
 		"soundmark": "/frɛndz/"
 	},
 	{
-		"chinese": "他的朋友们",
+		"chinese": "bạn bè của anh ấy",
 		"english": "his friends",
 		"soundmark": "/hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "和......一起",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和他的朋友们一起",
+		"chinese": "cùng với bạn bè của anh ấy",
 		"english": "with his friends",
 		"soundmark": "/wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "他享受和他的朋友们一起玩电子游戏",
+		"chinese": "anh ấy thích chơi trò chơi điện tử cùng với bạn bè",
 		"english": "he enjoys playing video games with his friends",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /'pleɪŋ/ /'vɪdɪo/ /ɡemz/ /wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "瑜伽",
+		"chinese": "yoga",
 		"english": "yoga",
 		"soundmark": "/ˈjoɡə/"
 	},
 	{
-		"chinese": "练习瑜伽",
+		"chinese": "tập yoga",
 		"english": "to practice yoga",
 		"soundmark": "/tə/ /ˈpræktɪs/ /ˈjoɡə/"
 	},
 	{
-		"chinese": "练习瑜伽(ing形式)",
+		"chinese": "việc tập yoga",
 		"english": "practicing yoga",
 		"soundmark": "/ˈpræktɪsɪŋ/ /ˈjoɡə/"
 	},
 	{
-		"chinese": "我享受",
+		"chinese": "tôi thích thú",
 		"english": "I enjoy",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/"
 	},
 	{
-		"chinese": "我享受练习瑜伽",
+		"chinese": "tôi thích tập yoga",
 		"english": "I enjoy practicing yoga",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/ /ˈpræktɪsɪŋ/ /ˈjoɡə/"
 	},
 	{
-		"chinese": "每天早上",
+		"chinese": "mỗi sáng",
 		"english": "every morning",
 		"soundmark": "/'ɛvri/ /'mɔrnɪŋ/"
 	},
 	{
-		"chinese": "我享受每天早上练习瑜伽",
+		"chinese": "tôi thích tập yoga mỗi sáng",
 		"english": "I enjoy practicing yoga every morning",
 		"soundmark": "/aɪ/ /ɪn'dʒɔɪ/ /ˈpræktɪsɪŋ/ /ˈjoɡə/ /'ɛvri/ /'mɔrnɪŋ/"
 	},
 	{
-		"chinese": "他们享受",
+		"chinese": "họ thích",
 		"english": "they enjoy",
 		"soundmark": "/ðe/ /ɪn'dʒɔɪ/"
 	},
 	{
-		"chinese": "练习(ing形式)",
+		"chinese": "việc luyện tập",
 		"english": "practicing",
 		"soundmark": "/ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "他们享受练习",
+		"chinese": "họ thích luyện tập",
 		"english": "they enjoy practicing",
 		"soundmark": "/ðe/ /ɪn'dʒɔɪ/ /ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "他们的",
+		"chinese": "của họ",
 		"english": "their",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "他们的英语",
+		"chinese": "tiếng Anh của họ",
 		"english": "their English",
 		"soundmark": "/ðɛr/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "他们享受练习他们的英语",
+		"chinese": "họ thích luyện tiếng Anh",
 		"english": "they enjoy practicing their English",
 		"soundmark": "/ðe/ /ɪn'dʒɔɪ/ /ˈpræktɪsɪŋ/ /ðɛr/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "说话",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "说话的人",
+		"chinese": "người nói",
 		"english": "speaker",
 		"soundmark": "/'spikɚ/"
 	},
 	{
-		"chinese": "当地的",
+		"chinese": "bản xứ",
 		"english": "native",
 		"soundmark": "/ˈnetɪv/"
 	},
 	{
-		"chinese": "母语使用者",
+		"chinese": "người bản xứ",
 		"english": "native speakers",
 		"soundmark": "/ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "和母语使用者",
+		"chinese": "với người bản xứ",
 		"english": "with native speakers",
 		"soundmark": "/wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "他们享受和母语使用者练习他们的英语",
+		"chinese": "họ thích luyện tiếng Anh với người bản xứ",
 		"english": "they enjoy practicing their English with native speakers",
 		"soundmark": "/ðe/ /ɪn'dʒɔɪ/ /ˈpræktɪsɪŋ/ /ðɛr/ /ˈɪŋɡlɪʃ/ /wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "吉他",
+		"chinese": "đàn guitar",
 		"english": "guitar",
 		"soundmark": "/ɡɪ'tɑr/"
 	},
 	{
-		"chinese": "技术",
+		"chinese": "kỹ năng",
 		"english": "skills",
 		"soundmark": "/'skɪlz/"
 	},
 	{
-		"chinese": "吉他技术",
+		"chinese": "kỹ năng chơi guitar",
 		"english": "guitar skills",
 		"soundmark": "/ɡɪ'tɑr/ /'skɪlz/"
 	},
 	{
-		"chinese": "他的吉他技术",
+		"chinese": "kỹ năng chơi guitar của anh ấy",
 		"english": "his guitar skills",
 		"soundmark": "/hɪz/ /ɡɪ'tɑr/ /'skɪlz/"
 	},
 	{
-		"chinese": "练习(ing形式)",
+		"chinese": "việc luyện tập",
 		"english": "practicing",
 		"soundmark": "/ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "练习他的吉他技术",
+		"chinese": "việc luyện kỹ năng chơi guitar của anh ấy",
 		"english": "practicing his guitar skills",
 		"soundmark": "/ˈpræktɪsɪŋ/ /hɪz/ /ɡɪ'tɑr/ /'skɪlz/"
 	},
 	{
-		"chinese": "他享受",
+		"chinese": "anh ấy thích",
 		"english": "he enjoys",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/"
 	},
 	{
-		"chinese": "他享受练习他的吉他技术",
+		"chinese": "anh ấy thích luyện kỹ năng chơi guitar",
 		"english": "he enjoys practicing his guitar skills",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /ˈpræktɪsɪŋ/ /hɪz/ /ɡɪ'tɑr/ /'skɪlz/"
 	},
 	{
-		"chinese": "每天",
+		"chinese": "mỗi ngày",
 		"english": "every day",
 		"soundmark": "/'ɛvri/ /de/"
 	},
 	{
-		"chinese": "他享受每天练习他的吉他技术",
+		"chinese": "anh ấy thích luyện kỹ năng chơi guitar mỗi ngày",
 		"english": "he enjoys practicing his guitar skills every day",
 		"soundmark": "/hi/ /ɪn'dʒɔɪz/ /ˈpræktɪsɪŋ/ /hɪz/ /ɡɪ'tɑr/ /'skɪlz/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "你应该",
+		"chinese": "bạn nên",
 		"english": "you should",
 		"soundmark": "/ju/ /ʃʊd/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "你应该练习",
+		"chinese": "bạn nên luyện tập",
 		"english": "you should practice",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "跳舞",
+		"chinese": "nhảy",
 		"english": "to dance",
 		"soundmark": "/tə/ /dæns/"
 	},
 	{
-		"chinese": "跳舞(ing形式)",
+		"chinese": "việc nhảy múa",
 		"english": "dancing",
 		"soundmark": "/'dænsɪŋ/"
 	},
 	{
-		"chinese": "你应该练习跳舞",
+		"chinese": "bạn nên tập nhảy",
 		"english": "you should practice dancing",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/ /'dænsɪŋ/"
 	},
 	{
-		"chinese": "更加",
+		"chinese": "hơn",
 		"english": "more",
 		"soundmark": "/mɔr/"
 	},
 	{
-		"chinese": "经常",
+		"chinese": "thường xuyên",
 		"english": "often",
 		"soundmark": "/'ɔfn/"
 	},
 	{
-		"chinese": "更加经常",
+		"chinese": "thường xuyên hơn",
 		"english": "more often",
 		"soundmark": "/mɔr/ /'ɔfn/"
 	},
 	{
-		"chinese": "你应该更加经常地练习跳舞",
+		"chinese": "bạn nên tập nhảy thường xuyên hơn",
 		"english": "you should practice dancing more often",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/ /'dænsɪŋ/ /mɔr/ /'ɔfn/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "他需要",
+		"chinese": "anh ấy cần",
 		"english": "he needs",
 		"soundmark": "/hi/ /nidz/"
 	},
 	{
-		"chinese": "他需要练习",
+		"chinese": "anh ấy cần luyện tập",
 		"english": "he needs to practice",
 		"soundmark": "/hi/ /nidz/ /tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "说",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "说英语",
+		"chinese": "nói tiếng Anh",
 		"english": "to speak English",
 		"soundmark": "/tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "说英语(ing形式)",
+		"chinese": "việc nói tiếng Anh",
 		"english": "speaking English",
 		"soundmark": "/'spikɪŋ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "他需要练习",
+		"chinese": "anh ấy cần luyện tập",
 		"english": "he needs to practice",
 		"soundmark": "/hi/ /nidz/ /tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "他需要练习说英语",
+		"chinese": "anh ấy cần luyện nói tiếng Anh",
 		"english": "he needs to practice speaking English",
 		"soundmark": "/hi/ /nidz/ /tə/ /ˈpræktɪs/ /'spikɪŋ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "更加经常",
+		"chinese": "thường xuyên hơn",
 		"english": "more often",
 		"soundmark": "/mɔr/ /'ɔfn/"
 	},
 	{
-		"chinese": "他需要更经常地练习说英语",
+		"chinese": "anh ấy cần luyện nói tiếng Anh thường xuyên hơn",
 		"english": "he needs to practice speaking English more often",
 		"soundmark": "/hi/ /nidz/ /tə/ /ˈpræktɪs/ /'spikɪŋ/ /ˈɪŋɡlɪʃ/ /mɔr/ /'ɔfn/"
 	},
 	{
-		"chinese": "你应该",
+		"chinese": "bạn nên",
 		"english": "you should",
 		"soundmark": "/ju/ /ʃʊd/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "你应该练习",
+		"chinese": "bạn nên luyện tập",
 		"english": "you should practice",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "阅读",
+		"chinese": "đọc sách",
 		"english": "to read",
 		"soundmark": "/tə/ /rid/"
 	},
 	{
-		"chinese": "大声的",
+		"chinese": "thành tiếng",
 		"english": "aloud",
 		"soundmark": "/ə'laʊd/"
 	},
 	{
-		"chinese": "大声地读",
+		"chinese": "đọc to",
 		"english": "to read aloud",
 		"soundmark": "/tə/ /rid/ /ə'laʊd/"
 	},
 	{
-		"chinese": "大声地读(ing形式)",
+		"chinese": "việc đọc to",
 		"english": "reading aloud",
 		"soundmark": "/'ridɪŋ/ /ə'laʊd/"
 	},
 	{
-		"chinese": "你应该练习",
+		"chinese": "bạn nên luyện tập",
 		"english": "you should practice",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "你应该练习大声地读",
+		"chinese": "bạn nên luyện đọc to",
 		"english": "you should practice reading aloud",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/ /'ridɪŋ/ /ə'laʊd/"
 	},
 	{
-		"chinese": "发音",
+		"chinese": "phát âm",
 		"english": "pronunciation",
 		"soundmark": "/prənʌnsɪ'eʃən/"
 	},
 	{
-		"chinese": "你的发音",
+		"chinese": "phát âm của bạn",
 		"english": "your pronunciation",
 		"soundmark": "/jʊr/ /prənʌnsɪ'eʃən/"
 	},
 	{
-		"chinese": "改善",
+		"chinese": "cải thiện",
 		"english": "to improve",
 		"soundmark": "/tə/ /ɪmˈpruv/"
 	},
 	{
-		"chinese": "改善你的发音",
+		"chinese": "cải thiện phát âm của bạn",
 		"english": "to improve your pronunciation",
 		"soundmark": "/tə/ /ɪmˈpruv/ /jʊr/ /prənʌnsɪ'eʃən/"
 	},
 	{
-		"chinese": "你应该练习大声地读",
+		"chinese": "bạn nên luyện đọc to",
 		"english": "you should practice reading aloud",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/ /'ridɪŋ/ /ə'laʊd/"
 	},
 	{
-		"chinese": "你应该练习大声地读去改善你的发音",
+		"chinese": "bạn nên luyện đọc to để cải thiện phát âm",
 		"english": "you should practice reading aloud to improve your pronunciation",
 		"soundmark": "/ju/ /ʃʊd/ /ˈpræktɪs/ /'ridɪŋ/ /ə'laʊd/ /tə/ /ɪmˈpruv/ /jʊr/ /prənʌnsɪ'eʃən/"
 	}

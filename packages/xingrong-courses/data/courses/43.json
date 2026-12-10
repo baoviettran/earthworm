@@ -1,711 +1,711 @@
 [
 	{
-		"chinese": "锁",
+		"chinese": "khóa",
 		"english": "to lock",
 		"soundmark": "/tə/ /lɑk/"
 	},
 	{
-		"chinese": "门",
+		"chinese": "cánh cửa",
 		"english": "the door",
 		"soundmark": "/ðə/ /dɔr/"
 	},
 	{
-		"chinese": "锁门",
+		"chinese": "khóa cửa",
 		"english": "to lock the door",
 		"soundmark": "/lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "忘记",
+		"chinese": "quên",
 		"english": "to forget",
 		"soundmark": "/tə/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "忘记锁门",
+		"chinese": "quên khóa cửa",
 		"english": "to forget to lock the door",
 		"soundmark": "/tə/ /fɚ'ɡɛt/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "忘记锁门(ing形式)",
+		"chinese": "việc quên khóa cửa",
 		"english": "forgetting to lock the door",
 		"soundmark": "/fɚ'ɡɛtɪŋ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "承认",
+		"chinese": "thừa nhận",
 		"english": "to admit",
 		"soundmark": "/tə/ /ədˈmɪt/"
 	},
 	{
-		"chinese": "他们承认",
+		"chinese": "họ thừa nhận",
 		"english": "they admit",
 		"soundmark": "/ðe/ /ədˈmɪt/"
 	},
 	{
-		"chinese": "他们(过去)承认",
+		"chinese": "họ đã thừa nhận",
 		"english": "they admitted",
 		"soundmark": "/ðe/ /ədˈmɪtɪd/"
 	},
 	{
-		"chinese": "他们(过去)承认忘记锁门",
+		"chinese": "họ đã thừa nhận việc quên khóa cửa",
 		"english": "they admitted forgetting to lock the door",
 		"soundmark": "/ðe/ /ədˈmɪtɪd/ /fɚ'ɡɛtɪŋ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "灯",
+		"chinese": "đèn",
 		"english": "light",
 		"soundmark": "/laɪt/"
 	},
 	{
-		"chinese": "红色",
+		"chinese": "màu đỏ",
 		"english": "red",
 		"soundmark": "/rɛd/"
 	},
 	{
-		"chinese": "一个红灯",
+		"chinese": "một đèn đỏ",
 		"english": "a red light",
 		"soundmark": "/ə/ /rɛd/ /laɪt/"
 	},
 	{
-		"chinese": "跑",
+		"chinese": "chạy",
 		"english": "to run",
 		"soundmark": "/tə/ /rʌn/"
 	},
 	{
-		"chinese": "闯一个红灯",
+		"chinese": "vượt đèn đỏ",
 		"english": "to run a red light",
 		"soundmark": "/tə/ /rʌn/ /ə/ /rɛd/ /laɪt/"
 	},
 	{
-		"chinese": "闯一个红灯(ing形式)",
+		"chinese": "việc vượt đèn đỏ",
 		"english": "running a red light",
 		"soundmark": "/'rʌnɪŋ/ /ə/ /rɛd/ /laɪt/"
 	},
 	{
-		"chinese": "驾驶",
+		"chinese": "lái xe",
 		"english": "to drive",
 		"soundmark": "/tə/ /draɪv/"
 	},
 	{
-		"chinese": "司机",
+		"chinese": "người tài xế",
 		"english": "the driver",
 		"soundmark": "/ðə/ /'draɪvɚ/"
 	},
 	{
-		"chinese": "司机(过去)承认",
+		"chinese": "người tài xế đã thừa nhận",
 		"english": "the driver admitted",
 		"soundmark": "/ðə/ /'draɪvɚ/ /ədˈmɪtɪd/"
 	},
 	{
-		"chinese": "司机(过去)承认闯一个红灯",
+		"chinese": "người tài xế đã thừa nhận việc vượt đèn đỏ",
 		"english": "the driver admitted running a red light",
 		"soundmark": "/ðə/ /'draɪvɚ/ /ədˈmɪtɪd/ /'rʌnɪŋ/ /ə/ /rɛd/ /laɪt/"
 	},
 	{
-		"chinese": "答案",
+		"chinese": "các câu trả lời",
 		"english": "the answers",
 		"soundmark": "/ði/ /'ænsɚz/"
 	},
 	{
-		"chinese": "复制",
+		"chinese": "sao chép",
 		"english": "to copy",
 		"soundmark": "/tə/ /ˈkɑpɪ/"
 	},
 	{
-		"chinese": "抄答案",
+		"chinese": "chép các câu trả lời",
 		"english": "to copy the answers",
 		"soundmark": "/tə/ /ˈkɑpɪ/ /ði/ /'ænsɚz/"
 	},
 	{
-		"chinese": "同学",
+		"chinese": "bạn cùng lớp",
 		"english": "classmate",
 		"soundmark": "/'klæsmet/"
 	},
 	{
-		"chinese": "从......那里",
+		"chinese": "từ",
 		"english": "from",
 		"soundmark": "/frʌm/"
 	},
 	{
-		"chinese": "从一个同学那里",
+		"chinese": "từ một bạn cùng lớp",
 		"english": "from a classmate",
 		"soundmark": "/frʌm/ /ə/ /'klæsmet/"
 	},
 	{
-		"chinese": "从一个同学那里抄答案",
+		"chinese": "chép các câu trả lời từ một bạn cùng lớp",
 		"english": "to copy the answers from a classmate",
 		"soundmark": "/tə/ /ˈkɑpɪ/ /ði/ /'ænsɚz/ /frʌm/ /ə/ /'klæsmet/"
 	},
 	{
-		"chinese": "从一个同学那里抄答案(ing形式)",
+		"chinese": "việc chép các câu trả lời từ một bạn cùng lớp",
 		"english": "copying the answers from a classmate",
 		"soundmark": "/ˈkɑpɪɪŋ/ /ði/ /'ænsɚz/ /frʌm/ /ə/ /'klæsmet/"
 	},
 	{
-		"chinese": "那个学生",
+		"chinese": "người học sinh đó",
 		"english": "the student",
 		"soundmark": "/ðə/ /'studnt/"
 	},
 	{
-		"chinese": "那个学生(过去)承认",
+		"chinese": "cậu học sinh đã thừa nhận",
 		"english": "the student admitted",
 		"soundmark": "/ðə/ /'studnt/ /ədˈmɪtɪd/"
 	},
 	{
-		"chinese": "那个学生(过去)承认从一个同学那里抄答案",
+		"chinese": "cậu học sinh đã thừa nhận việc chép các câu trả lời từ một bạn cùng lớp",
 		"english": "the student admitted copying the answers from a classmate",
 		"soundmark": "/ðə/ /'studnt/ /ədˈmɪtɪd/ /ˈkɑpɪɪŋ/ /ði/ /'ænsɚz/ /frʌm/ /ə/ /'klæsmet/"
 	},
 	{
-		"chinese": "迟到的",
+		"chinese": "muộn",
 		"english": "late",
 		"soundmark": "/let/"
 	},
 	{
-		"chinese": "她是迟到的",
+		"chinese": "cô ấy đến muộn",
 		"english": "she is late",
 		"soundmark": "/ʃi/ /ɪz/ /let/"
 	},
 	{
-		"chinese": "碰面；见到",
+		"chinese": "gặp",
 		"english": "to meet",
 		"soundmark": "/tə/ /mit/"
 	},
 	{
-		"chinese": "会议",
+		"chinese": "cuộc họp",
 		"english": "meeting",
 		"soundmark": "/'mitɪŋ/"
 	},
 	{
-		"chinese": "为了；对于",
+		"chinese": "cho",
 		"english": "for",
 		"soundmark": "/fɚ/"
 	},
 	{
-		"chinese": "对于这个会议",
+		"chinese": "cho cuộc họp",
 		"english": "for the meeting",
 		"soundmark": "/fɚ/ /ðə/ /'mitɪŋ/"
 	},
 	{
-		"chinese": "她是迟到的对于这个会议",
+		"chinese": "cô ấy đến muộn cuộc họp",
 		"english": "she is late for the meeting",
 		"soundmark": "/ʃi/ /ɪz/ /let/ /fɚ/ /ðə/ /'mitɪŋ/ /ədˈmɪtɪd/"
 	},
 	{
-		"chinese": "是(ing形式)",
+		"chinese": "việc là",
 		"english": "being",
 		"soundmark": "/ˈbiɪŋ/"
 	},
 	{
-		"chinese": "她(过去)承认是迟到的对于这个会议",
+		"chinese": "cô ấy đã thừa nhận việc đến muộn cuộc họp",
 		"english": "she admitted being late for the meeting",
 		"soundmark": "/ʃi/ /ədˈmɪtɪd/ /ˈbiɪŋ/ /let/ /fɚ/ /ðə/ /'mitɪŋ/"
 	},
 	{
-		"chinese": "说话",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "演讲",
+		"chinese": "việc nói",
 		"english": "speaking",
 		"soundmark": "/'spikɪŋ/"
 	},
 	{
-		"chinese": "公开的",
+		"chinese": "công khai",
 		"english": "public",
 		"soundmark": "/ˈpʌblɪk/"
 	},
 	{
-		"chinese": "公开演讲",
+		"chinese": "việc nói trước công chúng",
 		"english": "public speaking",
 		"soundmark": "/ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "害怕的",
+		"chinese": "sợ",
 		"english": "afraid",
 		"soundmark": "/ə'fred/"
 	},
 	{
-		"chinese": "她是害怕的",
+		"chinese": "cô ấy sợ",
 		"english": "she is afraid",
 		"soundmark": "/ʃi/ /ɪz/ /ə'fred/"
 	},
 	{
-		"chinese": "她害怕公开演讲",
+		"chinese": "cô ấy sợ nói trước đám đông",
 		"english": "she is afraid of public speaking",
 		"soundmark": "/ʃi/ /ɪz/ /ə'fred/ /əv/ /ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "是(ing形式)",
+		"chinese": "việc là",
 		"english": "being",
 		"soundmark": "/ˈbiɪŋ/"
 	},
 	{
-		"chinese": "她(过去)承认",
+		"chinese": "cô ấy đã thừa nhận",
 		"english": "she admitted",
 		"soundmark": "/ʃi/ /ədˈmɪtɪd/"
 	},
 	{
-		"chinese": "她(过去)承认害怕公开演讲",
+		"chinese": "cô ấy đã thừa nhận sợ nói trước đám đông",
 		"english": "she admitted being afraid of public speaking",
 		"soundmark": "/ʃi/ /ədˈmɪtɪd/ /ˈbiɪŋ/ /ə'fred/ /əv/ /ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "食物",
+		"chinese": "thức ăn",
 		"english": "food",
 		"soundmark": "/fud/"
 	},
 	{
-		"chinese": "垃圾",
+		"chinese": "rác",
 		"english": "junk",
 		"soundmark": "/dʒʌŋk/"
 	},
 	{
-		"chinese": "垃圾食物",
+		"chinese": "đồ ăn vặt",
 		"english": "junk food",
 		"soundmark": "/dʒʌŋk/ /fud/"
 	},
 	{
-		"chinese": "吃",
+		"chinese": "ăn",
 		"english": "to eat",
 		"soundmark": "/tə/ /it/"
 	},
 	{
-		"chinese": "吃垃圾食物",
+		"chinese": "ăn đồ ăn vặt",
 		"english": "to eat junk food",
 		"soundmark": "/tə/ /it/ /dʒʌŋk/ /fud/"
 	},
 	{
-		"chinese": "吃垃圾食物(ing形式)",
+		"chinese": "việc ăn đồ ăn vặt",
 		"english": "eating junk food",
 		"soundmark": "/'itɪŋ/ /dʒʌŋk/ /fud/"
 	},
 	{
-		"chinese": "避免",
+		"chinese": "tránh",
 		"english": "to avoid",
 		"soundmark": "/tə/ /əˈvɔɪd/"
 	},
 	{
-		"chinese": "她避免",
+		"chinese": "cô ấy tránh",
 		"english": "she avoids",
 		"soundmark": "/ʃi/ /əˈvɔɪdz/"
 	},
 	{
-		"chinese": "她避免吃垃圾食物",
+		"chinese": "cô ấy tránh ăn đồ ăn vặt",
 		"english": "she avoids eating junk food",
 		"soundmark": "/ʃi/ /əˈvɔɪdz/ /'itɪŋ/ /dʒʌŋk/ /fud/"
 	},
 	{
-		"chinese": "生活",
+		"chinese": "cuộc sống",
 		"english": "life",
 		"soundmark": "/laɪf/"
 	},
 	{
-		"chinese": "方式",
+		"chinese": "phong cách",
 		"english": "style",
 		"soundmark": "/staɪl/"
 	},
 	{
-		"chinese": "生活方式",
+		"chinese": "lối sống",
 		"english": "lifestyle",
 		"soundmark": "/'laɪfstaɪl/"
 	},
 	{
-		"chinese": "健康的",
+		"chinese": "khỏe mạnh",
 		"english": "healthy",
 		"soundmark": "/'hɛlθi/"
 	},
 	{
-		"chinese": "一个健康的生活方式",
+		"chinese": "một lối sống lành mạnh",
 		"english": "a healthy lifestyle",
 		"soundmark": "/ə/ /'hɛlθi/ /'laɪfstaɪl/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "duy trì",
 		"english": "to maintain",
 		"soundmark": "/tə/ /menˈten/"
 	},
 	{
-		"chinese": "保持一个健康的生活方式",
+		"chinese": "duy trì một lối sống lành mạnh",
 		"english": "to maintain a healthy lifestyle",
 		"soundmark": "/tə/ /menˈten/ /ə/ /'hɛlθi/ /'laɪfstaɪl/"
 	},
 	{
-		"chinese": "她避免吃垃圾食物",
+		"chinese": "cô ấy tránh ăn đồ ăn vặt",
 		"english": "she avoids eating junk food",
 		"soundmark": "/ʃi/ /əˈvɔɪdz/ /'itɪŋ/ /dʒʌŋk/ /fud/"
 	},
 	{
-		"chinese": "她避免吃垃圾食物来保持一个健康的生活方式",
+		"chinese": "cô ấy tránh ăn đồ ăn vặt để duy trì một lối sống lành mạnh",
 		"english": "she avoids eating junk food to maintain a healthy lifestyle",
 		"soundmark": "/ʃi/ /əˈvɔɪdz/ /'itɪŋ/ /dʒʌŋk/ /fud/ /tə/ /menˈten/ /ə/ /'hɛlθi/ /'laɪfstaɪl/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "事实",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "告诉事实",
+		"chinese": "nói sự thật",
 		"english": "to tell the truth",
 		"soundmark": "/tə/ /tɛl/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "告诉事实(ing形式)",
+		"chinese": "việc nói sự thật",
 		"english": "telling the truth",
 		"soundmark": "/ˈtɛlɪŋ/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "避免",
+		"chinese": "tránh",
 		"english": "to avoid",
 		"soundmark": "/tə/ /əˈvɔɪd/"
 	},
 	{
-		"chinese": "她(过去)避免",
+		"chinese": "cô ấy đã tránh",
 		"english": "she avoided",
 		"soundmark": "/ʃi/ /əˈvɔɪdɪd/"
 	},
 	{
-		"chinese": "她(过去)避免告诉事实",
+		"chinese": "cô ấy đã tránh nói sự thật",
 		"english": "she avoided telling the truth",
 		"soundmark": "/ʃi/ /əˈvɔɪdɪd/ /ˈtɛlɪŋ/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "说谎",
+		"chinese": "nói dối",
 		"english": "to lie",
 		"soundmark": "/tə/ /laɪ/"
 	},
 	{
-		"chinese": "说谎(ing形式)",
+		"chinese": "việc nói dối",
 		"english": "lying",
 		"soundmark": "/'laɪɪŋ/"
 	},
 	{
-		"chinese": "父母",
+		"chinese": "bố mẹ",
 		"english": "parents",
 		"soundmark": "/'pɛrənts/"
 	},
 	{
-		"chinese": "她的父母",
+		"chinese": "bố mẹ cô ấy",
 		"english": "her parents",
 		"soundmark": "/hɚ/ /'pɛrənts/"
 	},
 	{
-		"chinese": "向她的父母说谎(ing形式)",
+		"chinese": "việc nói dối bố mẹ cô ấy",
 		"english": "lying to her parents",
 		"soundmark": "/'laɪɪŋ/ /tə/ /hɚ/ /'pɛrənts/"
 	},
 	{
-		"chinese": "通过",
+		"chinese": "bởi",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过向她的父母说谎",
+		"chinese": "bằng cách nói dối bố mẹ",
 		"english": "by lying to her parents",
 		"soundmark": "/baɪ/ /'laɪɪŋ/ /tə/ /hɚ/ /'pɛrənts/"
 	},
 	{
-		"chinese": "她(过去)避免告诉事实",
+		"chinese": "cô ấy đã tránh nói sự thật",
 		"english": "she avoided telling the truth",
 		"soundmark": "/ʃi/ /əˈvɔɪdɪd/ /ˈtɛlɪŋ/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "她通过向她的父母说谎来(过去)避免告诉事实",
+		"chinese": "cô ấy đã tránh nói sự thật bằng cách nói dối bố mẹ",
 		"english": "she avoided telling the truth by lying to her parents",
 		"soundmark": "/ʃi/ /əˈvɔɪdɪd/ /ˈtɛlɪŋ/ /ðə/ /trʊθ/ /baɪ/ /'laɪɪŋ/ /tə/ /hɚ/ /'pɛrənts/"
 	},
 	{
-		"chinese": "伤害",
+		"chinese": "làm tổn thương",
 		"english": "to hurt",
 		"soundmark": "/tə/ /hɝt/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "her",
 		"soundmark": "/hɚ/"
 	},
 	{
-		"chinese": "伤害她",
+		"chinese": "làm tổn thương cô ấy",
 		"english": "to hurt her",
 		"soundmark": "/tə/ /hɝt/ /hɚ/"
 	},
 	{
-		"chinese": "伤害她(ing形式)",
+		"chinese": "việc làm tổn thương cô ấy",
 		"english": "hurting her",
 		"soundmark": "/ˈhɝtɪŋ/ /hɚ/"
 	},
 	{
-		"chinese": "避免",
+		"chinese": "tránh",
 		"english": "to avoid",
 		"soundmark": "/tə/ /əˈvɔɪd/"
 	},
 	{
-		"chinese": "我(过去)避免",
+		"chinese": "tôi đã tránh",
 		"english": "I avoided",
 		"soundmark": "/aɪ/ /əˈvɔɪdɪd/"
 	},
 	{
-		"chinese": "我(过去)避免伤害她",
+		"chinese": "tôi đã tránh làm tổn thương cô ấy",
 		"english": "I avoided hurting her",
 		"soundmark": "/aɪ/ /əˈvɔɪdɪd/ /ˈhɝtɪŋ/ /hɚ/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "沉默",
+		"chinese": "im lặng",
 		"english": "silent",
 		"soundmark": "/'saɪlənt/"
 	},
 	{
-		"chinese": "保持沉默",
+		"chinese": "giữ im lặng",
 		"english": "to keep silent",
 		"soundmark": "/tə/ /kip/ /'saɪlənt/"
 	},
 	{
-		"chinese": "保持沉默(ing形式)",
+		"chinese": "việc giữ im lặng",
 		"english": "keeping silent",
 		"soundmark": "/'kipɪŋ/ /'saɪlənt/"
 	},
 	{
-		"chinese": "通过",
+		"chinese": "bởi",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过保持沉默",
+		"chinese": "bằng cách giữ im lặng",
 		"english": "by keeping silent",
 		"soundmark": "/baɪ/ /'kipɪŋ/ /'saɪlənt/"
 	},
 	{
-		"chinese": "我通过保持沉默来(过去)避免伤害她",
+		"chinese": "tôi đã tránh làm tổn thương cô ấy bằng cách giữ im lặng",
 		"english": "I avoided hurting her by keeping silent",
 		"soundmark": "/aɪ/ /əˈvɔɪdɪd/ /ˈhɝtɪŋ/ /hɚ/ /baɪ/ /'kipɪŋ/ /'saɪlənt/"
 	},
 	{
-		"chinese": "迟到的",
+		"chinese": "muộn",
 		"english": "late",
 		"soundmark": "/let/"
 	},
 	{
-		"chinese": "我是迟到的",
+		"chinese": "tôi bị muộn",
 		"english": "I am late",
 		"soundmark": "/aɪ/ /æm/ /let/"
 	},
 	{
-		"chinese": "是(ing形式)",
+		"chinese": "việc là",
 		"english": "being",
 		"soundmark": "/ˈbiɪŋ/"
 	},
 	{
-		"chinese": "我(过去)避免迟到",
+		"chinese": "tôi đã tránh bị muộn",
 		"english": "I avoided being late",
 		"soundmark": "/aɪ/ /əˈvɔɪdɪd/ /ˈbiɪŋ/ /let/"
 	},
 	{
-		"chinese": "出租车",
+		"chinese": "taxi",
 		"english": "taxi",
 		"soundmark": "/'tæksi/"
 	},
 	{
-		"chinese": "乘坐",
+		"chinese": "đi (phương tiện)",
 		"english": "to take",
 		"soundmark": "/tə/ /tek/"
 	},
 	{
-		"chinese": "乘坐一辆出租车",
+		"chinese": "đi taxi",
 		"english": "to take a taxi",
 		"soundmark": "/tə/ /tek/ /ə/ /'tæksi/"
 	},
 	{
-		"chinese": "乘坐一辆出租车(ing形式)",
+		"chinese": "việc đi taxi",
 		"english": "taking a taxi",
 		"soundmark": "/ˈtekɪŋ/ /ə/ /'tæksi/"
 	},
 	{
-		"chinese": "通过",
+		"chinese": "bởi",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过乘坐一辆出租车",
+		"chinese": "bằng cách đi taxi",
 		"english": "by taking a taxi",
 		"soundmark": "/baɪ/ /ˈtekɪŋ/ /ə/ /'tæksi/"
 	},
 	{
-		"chinese": "我(过去)避免迟到",
+		"chinese": "tôi đã tránh bị muộn",
 		"english": "I avoided being late",
 		"soundmark": "/aɪ/ /əˈvɔɪdɪd/ /ˈbiɪŋ/ /let/"
 	},
 	{
-		"chinese": "我通过乘坐一辆出租车来(过去)避免迟到",
+		"chinese": "tôi đã tránh bị muộn bằng cách đi taxi",
 		"english": "I avoided being late by taking a taxi",
 		"soundmark": "/aɪ/ /əˈvɔɪdɪd/ /ˈbiɪŋ/ /let/ /baɪ/ /ˈtekɪŋ/ /ə/ /'tæksi/"
 	},
 	{
-		"chinese": "避免",
+		"chinese": "tránh",
 		"english": "to avoid",
 		"soundmark": "/tə/ /əˈvɔɪd/"
 	},
 	{
-		"chinese": "他避免",
+		"chinese": "anh ấy tránh",
 		"english": "he avoids",
 		"soundmark": "/hi/ /əˈvɔɪdz/"
 	},
 	{
-		"chinese": "抽烟",
+		"chinese": "hút thuốc",
 		"english": "to smoke",
 		"soundmark": "/tə/ /smok/"
 	},
 	{
-		"chinese": "抽烟(ing形式)",
+		"chinese": "việc hút thuốc",
 		"english": "smoking",
 		"soundmark": "/'smokɪŋ/"
 	},
 	{
-		"chinese": "他避免抽烟",
+		"chinese": "anh ấy tránh hút thuốc",
 		"english": "he avoids smoking",
 		"soundmark": "/hi/ /əˈvɔɪdz/ /'smokɪŋ/"
 	},
 	{
-		"chinese": "健康的",
+		"chinese": "khỏe mạnh",
 		"english": "healthy",
 		"soundmark": "/'hɛlθi/"
 	},
 	{
-		"chinese": "健康",
+		"chinese": "sức khỏe",
 		"english": "health",
 		"soundmark": "/hɛlθ/"
 	},
 	{
-		"chinese": "他的健康",
+		"chinese": "sức khỏe của anh ấy",
 		"english": "his health",
 		"soundmark": "/hɪz/ /hɛlθ/"
 	},
 	{
-		"chinese": "保护",
+		"chinese": "bảo vệ",
 		"english": "to protect",
 		"soundmark": "/tə/ /prə'tɛkt/"
 	},
 	{
-		"chinese": "保护他的健康",
+		"chinese": "bảo vệ sức khỏe của anh ấy",
 		"english": "to protect his health",
 		"soundmark": "/tə/ /prə'tɛkt/ /hɪz/ /hɛlθ/"
 	},
 	{
-		"chinese": "他避免抽烟来保护他的健康",
+		"chinese": "anh ấy tránh hút thuốc để bảo vệ sức khỏe của mình",
 		"english": "he avoids smoking to protect his health",
 		"soundmark": "/hi/ /əˈvɔɪdz/ /'smokɪŋ/ /tə/ /prə'tɛkt/ /hɪz/ /hɛlθ/"
 	},
 	{
-		"chinese": "谎言",
+		"chinese": "lời nói dối",
 		"english": "lie",
 		"soundmark": "/laɪ/"
 	},
 	{
-		"chinese": "一个谎言",
+		"chinese": "một lời nói dối",
 		"english": "a lie",
 		"soundmark": "/ə/ /laɪ/"
 	},
 	{
-		"chinese": "白色的",
+		"chinese": "trắng",
 		"english": "white",
 		"soundmark": "/waɪt/"
 	},
 	{
-		"chinese": "一个善意的谎言",
+		"chinese": "một lời nói dối vô hại",
 		"english": "a white lie",
 		"soundmark": "/ə/ /waɪt/ /laɪ/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "说一个善意的谎言",
+		"chinese": "nói một lời nói dối vô hại",
 		"english": "to tell a white lie",
 		"soundmark": "/tə/ /tɛl/ /ə/ /waɪt/ /laɪ/"
 	},
 	{
-		"chinese": "说一个善意的谎言(ing形式)",
+		"chinese": "việc nói một lời nói dối vô hại",
 		"english": "telling a white lie",
 		"soundmark": "/ˈtɛlɪŋ/ /ə/ /waɪt/ /laɪ/"
 	},
 	{
-		"chinese": "承认",
+		"chinese": "thừa nhận",
 		"english": "to admit",
 		"soundmark": "/tə/ /ədˈmɪt/"
 	},
 	{
-		"chinese": "他(过去)承认",
+		"chinese": "anh ấy đã thừa nhận",
 		"english": "he admitted",
 		"soundmark": "/hi/ /ədˈmɪtɪd/"
 	},
 	{
-		"chinese": "他(过去)承认说一个善意的谎言(ing形式)",
+		"chinese": "anh ấy đã thừa nhận nói một lời nói dối vô hại",
 		"english": "he admitted telling a white lie",
 		"soundmark": "/hi/ /ədˈmɪtɪd/ /ˈtɛlɪŋ/ /ə/ /waɪt/ /laɪ/"
 	},
 	{
-		"chinese": "感觉",
+		"chinese": "cảm thấy",
 		"english": "to feel",
 		"soundmark": "/tə/ /fil/"
 	},
 	{
-		"chinese": "感情",
+		"chinese": "cảm xúc",
 		"english": "feelings",
 		"soundmark": "/'filɪŋz/"
 	},
 	{
-		"chinese": "某个人",
+		"chinese": "ai đó",
 		"english": "someone",
 		"soundmark": "/'sʌmwʌn/"
 	},
 	{
-		"chinese": "某个人的感情",
+		"chinese": "cảm xúc của ai đó",
 		"english": "someone's feelings",
 		"soundmark": "/'sʌmwʌnz/ /'filɪŋz/"
 	},
 	{
-		"chinese": "伤害",
+		"chinese": "làm tổn thương",
 		"english": "to hurt",
 		"soundmark": "/tə/ /hɝt/"
 	},
 	{
-		"chinese": "伤害某个人的感情",
+		"chinese": "làm tổn thương cảm xúc của ai đó",
 		"english": "to hurt someone's feelings",
 		"soundmark": "/tə/ /hɝt/ /'sʌmwʌnz/ /'filɪŋz/"
 	},
 	{
-		"chinese": "伤害某个人的感情(ing形式)",
+		"chinese": "việc làm tổn thương cảm xúc của ai đó",
 		"english": "hurting someone's feelings",
 		"soundmark": "/ˈhɝtɪŋ/ /'sʌmwʌnz/ /'filɪŋz/"
 	},
 	{
-		"chinese": "避免",
+		"chinese": "tránh",
 		"english": "to avoid",
 		"soundmark": "/tə/ /əˈvɔɪd/"
 	},
 	{
-		"chinese": "避免伤害某个人的感情",
+		"chinese": "tránh làm tổn thương cảm xúc của ai đó",
 		"english": "to avoid hurting someone's feelings",
 		"soundmark": "/tə/ /əˈvɔɪd/ /ˈhɝtɪŋ/ /'sʌmwʌnz/ /'filɪŋz/"
 	},
 	{
-		"chinese": "他(过去)承认说一个善意的谎言",
+		"chinese": "anh ấy đã thừa nhận nói một lời nói dối vô hại",
 		"english": "he admitted telling a white lie",
 		"soundmark": "/hi/ /ədˈmɪtɪd/ /ˈtɛlɪŋ/ /ə/ /waɪt/ /laɪ/"
 	},
 	{
-		"chinese": "他(过去)承认说一个善意的谎言来避免伤害某个人的感情",
+		"chinese": "anh ấy đã thừa nhận nói một lời nói dối vô hại để tránh làm tổn thương cảm xúc của ai đó",
 		"english": "he admitted telling a white lie to avoid hurting someone's feelings",
 		"soundmark": "/hi/ /ədˈmɪtɪd/ /tə/ /ədˈmɪt/ /tə/ /əˈvɔɪd/ /ˈhɝtɪŋ/ /'sʌmwʌnz/ /'filɪŋz/"
 	}

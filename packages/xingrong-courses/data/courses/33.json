@@ -1,691 +1,691 @@
 [
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "保存",
+		"chinese": "để dành",
 		"english": "to save",
 		"soundmark": "/tə/ /sev/"
 	},
 	{
-		"chinese": "钱",
+		"chinese": "tiền",
 		"english": "money",
 		"soundmark": "/ˈmʌni/"
 	},
 	{
-		"chinese": "存钱",
+		"chinese": "tiết kiệm tiền",
 		"english": "to save money",
 		"soundmark": "/tə/ /sev/ /ˈmʌni/"
 	},
 	{
-		"chinese": "一些",
+		"chinese": "một vài",
 		"english": "some",
 		"soundmark": "/sʌm/"
 	},
 	{
-		"chinese": "存一些钱",
+		"chinese": "tiết kiệm một ít tiền",
 		"english": "to save some money",
 		"soundmark": "/tə/ /sev/ /sʌm/ /ˈmʌni/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "我需要存一些钱",
+		"chinese": "tôi cần tiết kiệm một ít tiền",
 		"english": "I need to save some money",
 		"soundmark": "/aɪ/ /nid/ /tə/ /sev/ /sʌm/ /ˈmʌni/"
 	},
 	{
-		"chinese": "买",
+		"chinese": "mua",
 		"english": "to buy",
 		"soundmark": "/tə/ /baɪ/"
 	},
 	{
-		"chinese": "车",
+		"chinese": "xe hơi",
 		"english": "car",
 		"soundmark": "/kɑr/"
 	},
 	{
-		"chinese": "新",
+		"chinese": "mới",
 		"english": "new",
 		"soundmark": "/nu/"
 	},
 	{
-		"chinese": "一辆新车",
+		"chinese": "một chiếc xe hơi mới",
 		"english": "a new car",
 		"soundmark": "/ə/ /nu/ /kɑr/"
 	},
 	{
-		"chinese": "买一辆新车",
+		"chinese": "mua một chiếc xe hơi mới",
 		"english": "to buy a new car",
 		"soundmark": "/tə/ /baɪ/ /ə/ /nu/ /kɑr/"
 	},
 	{
-		"chinese": "我需要存一些钱买一辆新车",
+		"chinese": "tôi cần tiết kiệm một ít tiền để mua một chiếc xe hơi mới",
 		"english": "I need to save some money to buy a new car",
 		"soundmark": "/aɪ/ /nid/ /tə/ /sev/ /sʌm/ /ˈmʌni/ /tə/ /baɪ/ /ə/ /nu/ /kɑr/"
 	},
 	{
-		"chinese": "未来",
+		"chinese": "tương lai",
 		"english": "the future",
 		"soundmark": "/ðə/ /'fjʊtʃɚ/"
 	},
 	{
-		"chinese": "为了",
+		"chinese": "để",
 		"english": "for",
 		"soundmark": "/fɝ/"
 	},
 	{
-		"chinese": "为了未来",
+		"chinese": "cho tương lai",
 		"english": "for the future",
 		"soundmark": "/fɝ/ /ðə/ /'fjʊtʃɚ/"
 	},
 	{
-		"chinese": "我需要存一些钱",
+		"chinese": "tôi cần tiết kiệm một ít tiền",
 		"english": "I need to save some money",
 		"soundmark": "/aɪ/ /nid/ /tə/ /sev/ /sʌm/ /ˈmʌni/"
 	},
 	{
-		"chinese": "我需要为了未来存一些钱",
+		"chinese": "tôi cần tiết kiệm một ít tiền cho tương lai",
 		"english": "I need to save some money for the future",
 		"soundmark": "/aɪ/ /nid/ /tə/ /sev/ /sʌm/ /ˈmʌni/ /fɝ/ /ðə/ /'fjʊtʃɚ/"
 	},
 	{
-		"chinese": "每一个",
+		"chinese": "mỗi",
 		"english": "every",
 		"soundmark": "/'ɛvri/"
 	},
 	{
-		"chinese": "身体",
+		"chinese": "cơ thể",
 		"english": "body",
 		"soundmark": "/'bɑdi/"
 	},
 	{
-		"chinese": "每个人",
+		"chinese": "mọi người",
 		"english": "everybody",
 		"soundmark": "/'ɛvrɪbɑdi/"
 	},
 	{
-		"chinese": "需要",
+		"chinese": "cần",
 		"english": "need",
 		"soundmark": "/nid/"
 	},
 	{
-		"chinese": "每个人需要",
+		"chinese": "mọi người đều cần",
 		"english": "everybody needs",
 		"soundmark": "/'ɛvrɪbɑdi/ /nidz/"
 	},
 	{
-		"chinese": "为了未来存一些钱",
+		"chinese": "tiết kiệm một ít tiền cho tương lai",
 		"english": "to save some money for the future",
 		"soundmark": "/tə/ /sev/ /sʌm/ /ˈmʌni/ /fɝ/ /ðə/ /'fjʊtʃɚ/"
 	},
 	{
-		"chinese": "每个人需要为了未来存一些钱",
+		"chinese": "mọi người đều cần tiết kiệm một ít tiền cho tương lai",
 		"english": "everybody needs to save some money for the future",
 		"soundmark": "/'ɛvrɪbɑdi/ /nidz/ /tə/ /sev/ /sʌm/ /ˈmʌni/ /fɝ/ /ðə/ /'fjʊtʃɚ/"
 	},
 	{
-		"chinese": "存钱",
+		"chinese": "tiết kiệm tiền",
 		"english": "to save money",
 		"soundmark": "/tə/ /sev/ /ˈmʌni/"
 	},
 	{
-		"chinese": "足够的",
+		"chinese": "đủ",
 		"english": "enough",
 		"soundmark": "/ɪ'nʌf/"
 	},
 	{
-		"chinese": "存足够的钱",
+		"chinese": "tiết kiệm đủ tiền",
 		"english": "to save enough money",
 		"soundmark": "/tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/"
 	},
 	{
-		"chinese": "买",
+		"chinese": "mua",
 		"english": "to buy",
 		"soundmark": "/tə/ /baɪ/"
 	},
 	{
-		"chinese": "一个房子",
+		"chinese": "một ngôi nhà",
 		"english": "a house",
 		"soundmark": "/ə/ /haʊs/"
 	},
 	{
-		"chinese": "买一个房子",
+		"chinese": "mua một ngôi nhà",
 		"english": "to buy a house",
 		"soundmark": "/tə/ /baɪ/ /ə/ /haʊs/"
 	},
 	{
-		"chinese": "存足够的钱买一个房子",
+		"chinese": "tiết kiệm đủ tiền để mua một ngôi nhà",
 		"english": "to save enough money to buy a house",
 		"soundmark": "/tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /tə/ /baɪ/ /ə/ /haʊs/"
 	},
 	{
-		"chinese": "家庭",
+		"chinese": "gia đình",
 		"english": "family",
 		"soundmark": "/ˈfæməli/"
 	},
 	{
-		"chinese": "他的",
+		"chinese": "của anh ấy",
 		"english": "his",
 		"soundmark": "/hɪz/"
 	},
 	{
-		"chinese": "他的家庭",
+		"chinese": "gia đình của anh ấy",
 		"english": "his family",
 		"soundmark": "/hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "为了",
+		"chinese": "để",
 		"english": "for",
 		"soundmark": "/fɝ/"
 	},
 	{
-		"chinese": "为了他的家庭",
+		"chinese": "cho gia đình của anh ấy",
 		"english": "for his family",
 		"soundmark": "/fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "买一个房子",
+		"chinese": "mua một ngôi nhà",
 		"english": "to buy a house",
 		"soundmark": "/tə/ /baɪ/ /ə/ /haʊs/"
 	},
 	{
-		"chinese": "为了他的家庭买一个房子",
+		"chinese": "mua một ngôi nhà cho gia đình của anh ấy",
 		"english": "to buy a house for his family",
 		"soundmark": "/tə/ /baɪ/ /ə/ /haʊs/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "存足够的钱",
+		"chinese": "tiết kiệm đủ tiền",
 		"english": "to save enough money",
 		"soundmark": "/tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/"
 	},
 	{
-		"chinese": "为了他的家庭存足够的钱买一个房子",
+		"chinese": "tiết kiệm đủ tiền để mua một ngôi nhà cho gia đình của anh ấy",
 		"english": "to save enough money to buy a house for his family",
 		"soundmark": "/tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /tə/ /baɪ/ /ə/ /haʊs/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "尝试",
+		"chinese": "thử",
 		"english": "to try",
 		"soundmark": "/tə/ /traɪ/"
 	},
 	{
-		"chinese": "尝试（ing形式）",
+		"chinese": "đang cố gắng",
 		"english": "trying",
 		"soundmark": "/ˈtraɪɪŋ/"
 	},
 	{
-		"chinese": "正在尝试",
+		"chinese": "đang cố gắng",
 		"english": "be trying",
 		"soundmark": "/bi/ /'traɪɪŋ/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "he",
 		"soundmark": "/hi/"
 	},
 	{
-		"chinese": "他（现在）正在尝试",
+		"chinese": "anh ấy đang cố gắng",
 		"english": "he is trying",
 		"soundmark": "/hi/ /ɪz/ /ˈtraɪɪŋ/"
 	},
 	{
-		"chinese": "他（现在）正在尝试为了他的家庭存足够的钱买一个房子",
+		"chinese": "anh ấy đang cố gắng tiết kiệm đủ tiền để mua một ngôi nhà cho gia đình của anh ấy",
 		"english": "he is trying to save enough money to buy a house for his family",
 		"soundmark": "/hi/ /ɪz/ /ˈtraɪɪŋ/ /tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /tə/ /baɪ/ /ə/ /haʊs/ /fɝ/ /hɪz/ /ˈfæməli/"
 	},
 	{
-		"chinese": "存钱",
+		"chinese": "tiết kiệm tiền",
 		"english": "to save money",
 		"soundmark": "/tə/ /sev/ /ˈmʌni/"
 	},
 	{
-		"chinese": "方法",
+		"chinese": "cách",
 		"english": "way",
 		"soundmark": "/we/"
 	},
 	{
-		"chinese": "好的",
+		"chinese": "tốt",
 		"english": "good",
 		"soundmark": "/ɡʊd/"
 	},
 	{
-		"chinese": "一个好的方法",
+		"chinese": "một cách hay",
 		"english": "a good way",
 		"soundmark": "/ə/ /ɡʊd/ /we/"
 	},
 	{
-		"chinese": "存钱",
+		"chinese": "tiết kiệm tiền",
 		"english": "to save money",
 		"soundmark": "/tə/ /sev/ /ˈmʌni/"
 	},
 	{
-		"chinese": "存钱的一个好的方法",
+		"chinese": "một cách hay để tiết kiệm tiền",
 		"english": "a good way to save money",
 		"soundmark": "/ə/ /ɡʊd/ /we/ /tə/ /sev/ /ˈmʌni/"
 	},
 	{
-		"chinese": "这",
+		"chinese": "đây",
 		"english": "this",
 		"soundmark": "/ðɪs/"
 	},
 	{
-		"chinese": "是",
+		"chinese": "thì, là",
 		"english": "is",
 		"soundmark": "/ɪz/"
 	},
 	{
-		"chinese": "这是",
+		"chinese": "đây là",
 		"english": "this is",
 		"soundmark": "/ðɪs/ /ɪz/"
 	},
 	{
-		"chinese": "这是存钱的一个好的方法",
+		"chinese": "đây là một cách hay để tiết kiệm tiền",
 		"english": "this is a good way to save money",
 		"soundmark": "/ðɪs/ /ɪz/ /ə/ /ɡʊd/ /we/ /tə/ /sev/ /ˈmʌni/"
 	},
 	{
-		"chinese": "存钱的一个好的方法是这个",
+		"chinese": "một cách hay để tiết kiệm tiền là cách này",
 		"english": "a good way to save money is this",
 		"soundmark": "/ə/ /ɡʊd/ /we/ /tə/ /sev/ /ˈmʌni/ /ɪz/ /ðɪs/"
 	},
 	{
-		"chinese": "保存；节省",
+		"chinese": "tiết kiệm",
 		"english": "to save",
 		"soundmark": "/tə/ /sev/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "thời gian",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "节省时间",
+		"chinese": "tiết kiệm thời gian",
 		"english": "to save time",
 		"soundmark": "/tə/ /sev/ /taɪm/"
 	},
 	{
-		"chinese": "钱",
+		"chinese": "tiền",
 		"english": "money",
 		"soundmark": "/ˈmʌni/"
 	},
 	{
-		"chinese": "节省时间和金钱",
+		"chinese": "tiết kiệm thời gian và tiền bạc",
 		"english": "to save time and money",
 		"soundmark": "/tə/ /sev/ /taɪm/ /ənd/ /ˈmʌni/"
 	},
 	{
-		"chinese": "尝试（ing形式）",
+		"chinese": "đang cố gắng",
 		"english": "trying",
 		"soundmark": "/ˈtraɪɪŋ/"
 	},
 	{
-		"chinese": "我（现在）正在尝试",
+		"chinese": "tôi đang cố gắng",
 		"english": "I am trying",
 		"soundmark": "/aɪ/ /æm/ /'traɪɪŋ/"
 	},
 	{
-		"chinese": "我（现在）正在尝试节省时间和金钱",
+		"chinese": "tôi đang cố gắng tiết kiệm thời gian và tiền bạc",
 		"english": "I am trying to save time and money",
 		"soundmark": "/aɪ/ /æm/ /'traɪɪŋ/ /tə/ /sev/ /taɪm/ /ənd/ /ˈmʌni/"
 	},
 	{
-		"chinese": "最好的",
+		"chinese": "tốt nhất",
 		"english": "the best",
 		"soundmark": "/ðə/ /bɛst/"
 	},
 	{
-		"chinese": "方法",
+		"chinese": "cách",
 		"english": "way",
 		"soundmark": "/we/"
 	},
 	{
-		"chinese": "最好的方法",
+		"chinese": "cách tốt nhất",
 		"english": "the best way",
 		"soundmark": "/ðə/ /bɛst/ /we/"
 	},
 	{
-		"chinese": "节省时间和金钱",
+		"chinese": "tiết kiệm thời gian và tiền bạc",
 		"english": "to save time and money",
 		"soundmark": "/tə/ /sev/ /taɪm/ /ənd/ /ˈmʌni/"
 	},
 	{
-		"chinese": "节省时间和金钱最好的方法",
+		"chinese": "cách tốt nhất để tiết kiệm thời gian và tiền bạc",
 		"english": "the best way to save time and money",
 		"soundmark": "/ðə/ /bɛst/ /we/ /tə/ /sev/ /taɪm/ /ənd/ /ˈmʌni/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "计划",
+		"chinese": "kế hoạch",
 		"english": "plan",
 		"soundmark": "/plæn/"
 	},
 	{
-		"chinese": "做一个计划",
+		"chinese": "lập một kế hoạch",
 		"english": "to make a plan",
 		"soundmark": "/tə/ /mek/ /ə/ /plæn/"
 	},
 	{
-		"chinese": "东西；事情",
+		"chinese": "thứ; việc",
 		"english": "thing",
 		"soundmark": "/θɪŋ/"
 	},
 	{
-		"chinese": "任何",
+		"chinese": "bất kỳ",
 		"english": "any",
 		"soundmark": "/'ɛni/"
 	},
 	{
-		"chinese": "任何事情",
+		"chinese": "bất cứ việc gì",
 		"english": "anything",
 		"soundmark": "/'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to do",
 		"soundmark": "/tə/ /du/"
 	},
 	{
-		"chinese": "做任何事情",
+		"chinese": "làm bất cứ việc gì",
 		"english": "to do anything",
 		"soundmark": "/tə/ /du/ /'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "你做任何事情",
+		"chinese": "bạn làm bất cứ việc gì",
 		"english": "you do anything",
 		"soundmark": "/ju/ /du/ /'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在你做任何事情之前",
+		"chinese": "trước khi bạn làm bất cứ việc gì",
 		"english": "before you do anything",
 		"soundmark": "/bɪ'fɔr/ /ju/ /du/ /'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "做一个计划",
+		"chinese": "lập một kế hoạch",
 		"english": "to make a plan",
 		"soundmark": "/tə/ /mek/ /ə/ /plæn/"
 	},
 	{
-		"chinese": "在你做任何事情之前做一个计划",
+		"chinese": "lập một kế hoạch trước khi bạn làm bất cứ việc gì",
 		"english": "to make a plan before you do anything",
 		"soundmark": "/tə/ /mek/ /ə/ /plæn/ /bɪ'fɔr/ /ju/ /du/ /'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "节省时间和金钱最好的方法",
+		"chinese": "cách tốt nhất để tiết kiệm thời gian và tiền bạc",
 		"english": "the best way to save time and money",
 		"soundmark": "/ðə/ /bɛst/ /we/ /tə/ /sev/ /taɪm/ /ənd/ /ˈmʌni/"
 	},
 	{
-		"chinese": "节省时间和金钱最好的方法是你做任何事情之前做一个计划",
+		"chinese": "cách tốt nhất để tiết kiệm thời gian và tiền bạc là lập một kế hoạch trước khi bạn làm bất cứ việc gì",
 		"english": "the best way to save time and money is to make a plan before you do anything",
 		"soundmark": "/ðə/ /bɛst/ /we/ /tə/ /sev/ /taɪm/ /ənd/ /ˈmʌni/ /ɪz/ /tə/ /mek/ /ə/ /plæn/ /bɪ'fɔr/ /ju/ /du/ /'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "保存；节省",
+		"chinese": "tiết kiệm",
 		"english": "to save",
 		"soundmark": "/tə/ /sev/"
 	},
 	{
-		"chinese": "水",
+		"chinese": "nước",
 		"english": "water",
 		"soundmark": "/'wɔtɚ/"
 	},
 	{
-		"chinese": "节约水",
+		"chinese": "tiết kiệm nước",
 		"english": "to save water",
 		"soundmark": "/tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "我们",
+		"chinese": "chúng tôi",
 		"english": "we",
 		"soundmark": "/wi/"
 	},
 	{
-		"chinese": "我们必须节约水",
+		"chinese": "chúng ta phải tiết kiệm nước",
 		"english": "we have to save water",
 		"soundmark": "/wi/ /hæv/ /tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "一个好的方法",
+		"chinese": "một cách hay",
 		"english": "a good way",
 		"soundmark": "/ə/ /ɡʊd/ /we/"
 	},
 	{
-		"chinese": "节约水",
+		"chinese": "tiết kiệm nước",
 		"english": "to save water",
 		"soundmark": "/tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "节约水的一个好的方法",
+		"chinese": "một cách hay để tiết kiệm nước",
 		"english": "a good way to save water",
 		"soundmark": "/ə/ /ɡʊd/ /we/ /tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "这是",
+		"chinese": "đây là",
 		"english": "this is",
 		"soundmark": "/ðɪs/ /ɪz/"
 	},
 	{
-		"chinese": "这是节约水的一个好的方法",
+		"chinese": "đây là một cách hay để tiết kiệm nước",
 		"english": "this is a good way to save water",
 		"soundmark": "/ðɪs/ /ɪz/ /ə/ /ɡʊd/ /we/ /tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "节约水的一个好方法是这个",
+		"chinese": "một cách hay để tiết kiệm nước là cách này",
 		"english": "a good way to save water is this",
 		"soundmark": "/ə/ /ɡʊd/ /we/ /tə/ /sev/ /'wɔtɚ/ /ɪz/ /ðɪs/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "节约水的一个好方法在这里",
+		"chinese": "một cách hay để tiết kiệm nước ở đây",
 		"english": "a good way to save water is here",
 		"soundmark": "/ə/ /ɡʊd/ /we/ /tə/ /sev/ /'wɔtɚ/ /ɪz/ /hɪr/"
 	},
 	{
-		"chinese": "那里",
+		"chinese": "ở đó",
 		"english": "there",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "节约水的一个好方法在那里",
+		"chinese": "một cách hay để tiết kiệm nước ở đằng kia",
 		"english": "a good way to save water is there",
 		"soundmark": "/ə/ /ɡʊd/ /we/ /tə/ /sev/ /'wɔtɚ/ /ɪz/ /ðɛr/"
 	},
 	{
-		"chinese": "在那里有节约水的一个好方法",
+		"chinese": "có một cách hay để tiết kiệm nước",
 		"english": "there is a good way to save water",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /ɡʊd/ /we/ /tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "一本书",
+		"chinese": "một quyển sách",
 		"english": "a book",
 		"soundmark": "/ə/ /bʊk/"
 	},
 	{
-		"chinese": "那里",
+		"chinese": "ở đó",
 		"english": "there",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "一本书在那里",
+		"chinese": "một quyển sách ở đằng kia",
 		"english": "a book is there",
 		"soundmark": "/ə/ /bʊk/ /ɪz/ /ðɛr/"
 	},
 	{
-		"chinese": "在那里有一本书",
+		"chinese": "có một quyển sách",
 		"english": "there is a book",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /bʊk/"
 	},
 	{
-		"chinese": "桌子",
+		"chinese": "cái bàn",
 		"english": "desk",
 		"soundmark": "/dɛsk/"
 	},
 	{
-		"chinese": "在......上",
+		"chinese": "trên",
 		"english": "on",
 		"soundmark": "/ɑn/"
 	},
 	{
-		"chinese": "在桌子上",
+		"chinese": "trên bàn",
 		"english": "on the desk",
 		"soundmark": "/ɑn/ /ðə/ /dɛsk/"
 	},
 	{
-		"chinese": "有一本书在桌子上",
+		"chinese": "có một quyển sách trên bàn",
 		"english": "there is a book on the desk",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /bʊk/ /ɑn/ /ðə/ /dɛsk/"
 	},
 	{
-		"chinese": "有一本书在那里",
+		"chinese": "có một quyển sách ở đằng kia",
 		"english": "there is a book there",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /bʊk/ /ðɛr/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "有一本书在这里",
+		"chinese": "có một quyển sách ở đây",
 		"english": "there is a book here",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /bʊk/ /hɪr/"
 	},
 	{
-		"chinese": "有（单数存在）",
+		"chinese": "có (số ít)",
 		"english": "there is",
 		"soundmark": "/ðɛr/ /ɪz/"
 	},
 	{
-		"chinese": "一把刀",
+		"chinese": "một con dao",
 		"english": "a knife",
 		"soundmark": "/ə/ /naɪf/"
 	},
 	{
-		"chinese": "有一把刀",
+		"chinese": "có một con dao",
 		"english": "there is a knife",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /naɪf/"
 	},
 	{
-		"chinese": "厨房",
+		"chinese": "nhà bếp",
 		"english": "kitchen",
 		"soundmark": "/'kɪtʃɪn/"
 	},
 	{
-		"chinese": "在厨房里",
+		"chinese": "trong nhà bếp",
 		"english": "in the kitchen",
 		"soundmark": "/ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "有一把刀在厨房里",
+		"chinese": "có một con dao trong nhà bếp",
 		"english": "there is a knife in the kitchen",
 		"soundmark": "/ðɛr/ /ɪz/ /ə/ /naɪf/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "鸡蛋",
+		"chinese": "quả trứng",
 		"english": "egg",
 		"soundmark": "/ɛɡ/"
 	},
 	{
-		"chinese": "五个",
+		"chinese": "năm",
 		"english": "five",
 		"soundmark": "/faɪv/"
 	},
 	{
-		"chinese": "五个鸡蛋",
+		"chinese": "năm quả trứng",
 		"english": "five eggs",
 		"soundmark": "/faɪv/ /ɛɡz/"
 	},
 	{
-		"chinese": "有（复数存在）",
+		"chinese": "có (số nhiều)",
 		"english": "there are",
 		"soundmark": "/ðɛr/ /ɚ/"
 	},
 	{
-		"chinese": "有五个鸡蛋",
+		"chinese": "có năm quả trứng",
 		"english": "there are five eggs",
 		"soundmark": "/ðɛr/ /ɚ/ /faɪv/ /ɛɡz/"
 	},
 	{
-		"chinese": "在厨房里",
+		"chinese": "trong nhà bếp",
 		"english": "in the kitchen",
 		"soundmark": "/ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "有五个鸡蛋仔厨房里",
+		"chinese": "có năm quả trứng trong nhà bếp",
 		"english": "there are five eggs in the kitchen",
 		"soundmark": "/ðɛr/ /ɚ/ /faɪv/ /ɛɡz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "保存；节省",
+		"chinese": "tiết kiệm",
 		"english": "to save",
 		"soundmark": "/tə/ /sev/"
 	},
 	{
-		"chinese": "水",
+		"chinese": "nước",
 		"english": "water",
 		"soundmark": "/'wɔtɚ/"
 	},
 	{
-		"chinese": "节约水",
+		"chinese": "tiết kiệm nước",
 		"english": "to save water",
 		"soundmark": "/tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "方法",
+		"chinese": "cách",
 		"english": "way",
 		"soundmark": "/we/"
 	},
 	{
-		"chinese": "许多",
+		"chinese": "nhiều",
 		"english": "many",
 		"soundmark": "/'mɛni/"
 	},
 	{
-		"chinese": "许多方法",
+		"chinese": "nhiều cách",
 		"english": "many ways",
 		"soundmark": "/'mɛni/ /wez/"
 	},
 	{
-		"chinese": "节约水的许多方法",
+		"chinese": "nhiều cách để tiết kiệm nước",
 		"english": "many ways to save water",
 		"soundmark": "/'mɛni/ /wez/ /tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "不同的",
+		"chinese": "khác nhau",
 		"english": "different",
 		"soundmark": "/'dɪfrənt/"
 	},
 	{
-		"chinese": "节约水的许多不同的方法",
+		"chinese": "nhiều cách khác nhau để tiết kiệm nước",
 		"english": "many different ways to save water",
 		"soundmark": "/'mɛni/ /'dɪfrənt/ /wez/ /tə/ /sev/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "有（复数存在）",
+		"chinese": "có (số nhiều)",
 		"english": "there are",
 		"soundmark": "/ðɛr/ /ɚ/"
 	},
 	{
-		"chinese": "存在节约水的许多不同的方法",
+		"chinese": "có nhiều cách khác nhau để tiết kiệm nước",
 		"english": "there are many different ways to save water",
 		"soundmark": "/ðɛr/ /ɚ/ /'mɛni/ /'dɪfrənt/ /wez/ /tə/ /sev/ /'wɔtɚ/"
 	}

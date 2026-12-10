@@ -1,666 +1,666 @@
 [
 	{
-		"chinese": "清洗",
+		"chinese": "rửa",
 		"english": "to wash",
 		"soundmark": "/tə/ /wɑʃ/"
 	},
 	{
-		"chinese": "清洗(ing形式)",
+		"chinese": "đang rửa",
 		"english": "washing",
 		"soundmark": "/'wɑʃɪŋ/"
 	},
 	{
-		"chinese": "正在清洗",
+		"chinese": "đang rửa",
 		"english": "be washing",
 		"soundmark": "/bi/ /'wɑʃɪŋ/"
 	},
 	{
-		"chinese": "我(现在)正在清洗",
+		"chinese": "tôi đang rửa",
 		"english": "I am washing",
 		"soundmark": "/aɪ/ /æm/ /'wɑʃɪŋ/"
 	},
 	{
-		"chinese": "我的车",
+		"chinese": "xe của tôi",
 		"english": "my car",
 		"soundmark": "/maɪ/ /kɑr/"
 	},
 	{
-		"chinese": "我(现在)正在清洗我的车",
+		"chinese": "tôi đang rửa xe của tôi",
 		"english": "I am washing my car",
 		"soundmark": "/aɪ/ /æm/ /'wɑʃɪŋ/ /maɪ/ /kɑr/"
 	},
 	{
-		"chinese": "正在清洗",
+		"chinese": "đang rửa",
 		"english": "be washing",
 		"soundmark": "/bi/ /'wɑʃɪŋ/"
 	},
 	{
-		"chinese": "清洗(过去分词)",
+		"chinese": "đã được rửa",
 		"english": "washed",
 		"soundmark": "/wɑʃt/"
 	},
 	{
-		"chinese": "被清洗了",
+		"chinese": "được rửa",
 		"english": "be washed",
 		"soundmark": "/bi/ /wɑʃt/"
 	},
 	{
-		"chinese": "我的车",
+		"chinese": "xe của tôi",
 		"english": "my car",
 		"soundmark": "/maɪ/ /kɑr/"
 	},
 	{
-		"chinese": "我的车被清洗了",
+		"chinese": "xe của tôi đã được rửa",
 		"english": "my car is washed",
 		"soundmark": "/maɪ/ /kɑr/ /ɪz/ /wɑʃt/"
 	},
 	{
-		"chinese": "我(已经)洗完了我的车",
+		"chinese": "tôi đã rửa xe của tôi rồi",
 		"english": "I have washed my car",
 		"soundmark": "/aɪ/ /hæv/ /wɑʃt/ /maɪ/ /kɑr/"
 	},
 	{
-		"chinese": "手",
+		"chinese": "bàn tay",
 		"english": "hand",
 		"soundmark": "/hænd/"
 	},
 	{
-		"chinese": "我(已经)洗完了我的手",
+		"chinese": "tôi đã rửa tay rồi",
 		"english": "I have washed my hands",
 		"soundmark": "/aɪ/ /hæv/ /wɑʃt/ /maɪ/ /hændz/"
 	},
 	{
-		"chinese": "完成",
+		"chinese": "hoàn thành",
 		"english": "to finish",
 		"soundmark": "/tə/ /'fɪnɪʃ/"
 	},
 	{
-		"chinese": "完成(过去分词)",
+		"chinese": "đã hoàn thành",
 		"english": "finished",
 		"soundmark": "/'fɪnɪʃt/"
 	},
 	{
-		"chinese": "我(已经)完成了",
+		"chinese": "tôi đã hoàn thành rồi",
 		"english": "I have finished",
 		"soundmark": "/aɪ/ /hæv/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "家庭作业",
+		"chinese": "bài tập về nhà",
 		"english": "homework",
 		"soundmark": "/'homwɝk/"
 	},
 	{
-		"chinese": "我的家庭作业",
+		"chinese": "bài tập về nhà của tôi",
 		"english": "my homework",
 		"soundmark": "/maɪ/ /'homwɝk/"
 	},
 	{
-		"chinese": "我(已经)完成了我的家庭作业",
+		"chinese": "tôi đã hoàn thành bài tập về nhà của tôi rồi",
 		"english": "I have finished my homework",
 		"soundmark": "/aɪ/ /hæv/ /'fɪnɪʃt/ /maɪ/ /'homwɝk/"
 	},
 	{
-		"chinese": "我们",
+		"chinese": "chúng tôi",
 		"english": "we",
 		"soundmark": "/wi/"
 	},
 	{
-		"chinese": "我们(已经)完成了",
+		"chinese": "chúng tôi đã hoàn thành rồi",
 		"english": "we have finished",
 		"soundmark": "/wi/ /hæv/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "项目",
+		"chinese": "dự án",
 		"english": "project",
 		"soundmark": "/ˈprɑdʒɛkt/"
 	},
 	{
-		"chinese": "我们的项目",
+		"chinese": "dự án của chúng tôi",
 		"english": "our project",
 		"soundmark": "/'aʊɚ/ /ˈprɑdʒɛkt/"
 	},
 	{
-		"chinese": "我们(已经)完成了我们的项目",
+		"chinese": "chúng tôi đã hoàn thành dự án của chúng tôi rồi",
 		"english": "we have finished our project",
 		"soundmark": "/wi/ /hæv/ /'fɪnɪʃt/ /'aʊɚ/ /ˈprɑdʒɛkt/"
 	},
 	{
-		"chinese": "去",
+		"chinese": "đi",
 		"english": "to go",
 		"soundmark": "/tə/ /ɡo/"
 	},
 	{
-		"chinese": "公园",
+		"chinese": "công viên",
 		"english": "the park",
 		"soundmark": "/ðə/ /pɑrk/"
 	},
 	{
-		"chinese": "去公园",
+		"chinese": "đi đến công viên",
 		"english": "to go to the park",
 		"soundmark": "/tə/ /ɡo/ /tə/ /ðə/ /pɑrk/"
 	},
 	{
-		"chinese": "去(过去分词)",
+		"chinese": "đã đi",
 		"english": "gone",
 		"soundmark": "/ɡɔn/"
 	},
 	{
-		"chinese": "他们(已经)去了",
+		"chinese": "họ đã đi rồi",
 		"english": "they have gone",
 		"soundmark": "/ðe/ /hæv/ /ɡɔn/"
 	},
 	{
-		"chinese": "他们(已经)去了公园",
+		"chinese": "họ đã đi đến công viên rồi",
 		"english": "they have gone to the park",
 		"soundmark": "/ðe/ /hæv/ /ɡɔn/ /tə/ /ðə/ /pɑrk/"
 	},
 	{
-		"chinese": "阅读",
+		"chinese": "đọc sách",
 		"english": "to read",
 		"soundmark": "/tə/ /rid/"
 	},
 	{
-		"chinese": "读(过去分词)",
+		"chinese": "đã đọc",
 		"english": "read",
 		"soundmark": "/rid/"
 	},
 	{
-		"chinese": "我(已经)读过",
+		"chinese": "tôi đã từng đọc",
 		"english": "I have read",
 		"soundmark": "/aɪ/ /hæv/ /rid/"
 	},
 	{
-		"chinese": "那本书",
+		"chinese": "cuốn sách đó",
 		"english": "that book",
 		"soundmark": "/ðæt/ /bʊk/"
 	},
 	{
-		"chinese": "我(已经)读过那本书",
+		"chinese": "tôi đã từng đọc cuốn sách đó",
 		"english": "I have read that book",
 		"soundmark": "/aɪ/ /hæv/ /rid/ /ðæt/ /bʊk/"
 	},
 	{
-		"chinese": "次",
+		"chinese": "lần",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "两次",
+		"chinese": "hai lần",
 		"english": "two times",
 		"soundmark": "/tu/ /taɪmz/"
 	},
 	{
-		"chinese": "两次",
+		"chinese": "hai lần",
 		"english": "twice",
 		"soundmark": "/twaɪs/"
 	},
 	{
-		"chinese": "我(已经)读过那本书两次了",
+		"chinese": "tôi đã đọc cuốn sách đó hai lần rồi",
 		"english": "I have read that book twice",
 		"soundmark": "/aɪ/ /hæv/ /rid/ /ðæt/ /bʊk/ /twaɪs/"
 	},
 	{
-		"chinese": "学到",
+		"chinese": "học",
 		"english": "to learn",
 		"soundmark": "/tə/ /lɝn/"
 	},
 	{
-		"chinese": "学到(过去分词)",
+		"chinese": "đã học",
 		"english": "learned",
 		"soundmark": "/lɝnd/"
 	},
 	{
-		"chinese": "我(已经)学到了",
+		"chinese": "tôi đã học được",
 		"english": "I have learned",
 		"soundmark": "/aɪ/ /hæv/ /lɝnd/"
 	},
 	{
-		"chinese": "大量的",
+		"chinese": "nhiều",
 		"english": "lot",
 		"soundmark": "/lɑt/"
 	},
 	{
-		"chinese": "很多",
+		"chinese": "rất nhiều",
 		"english": "a lot",
 		"soundmark": "/ə/ /lɑt/"
 	},
 	{
-		"chinese": "我(已经)学到了很多",
+		"chinese": "tôi đã học được rất nhiều",
 		"english": "I have learned a lot",
 		"soundmark": "/aɪ/ /hæv/ /lɝnd/ /ə/ /lɑt/"
 	},
 	{
-		"chinese": "课程",
+		"chinese": "khóa học",
 		"english": "course",
 		"soundmark": "/kɔrs/"
 	},
 	{
-		"chinese": "这个课程",
+		"chinese": "khóa học này",
 		"english": "this course",
 		"soundmark": "/ðɪs/ /kɔrs/"
 	},
 	{
-		"chinese": "从",
+		"chinese": "từ",
 		"english": "from",
 		"soundmark": "/frʌm/"
 	},
 	{
-		"chinese": "从这个课程",
+		"chinese": "từ khóa học này",
 		"english": "from this course",
 		"soundmark": "/frʌm/ /ðɪs/ /kɔrs/"
 	},
 	{
-		"chinese": "我从这个课程(已经)学到了很多",
+		"chinese": "tôi đã học được rất nhiều từ khóa học này",
 		"english": "I have learned a lot from this course",
 		"soundmark": "/aɪ/ /hæv/ /lɝnd/ /ə/ /lɑt/ /frʌm/ /ðɪs/ /kɔrs/"
 	},
 	{
-		"chinese": "提高",
+		"chinese": "cải thiện",
 		"english": "to improve",
 		"soundmark": "/tə/ /ɪmˈpruv/"
 	},
 	{
-		"chinese": "提高(过去分词)",
+		"chinese": "đã cải thiện",
 		"english": "improved",
 		"soundmark": "/ɪmˈpruvd/"
 	},
 	{
-		"chinese": "你(已经)提高了",
+		"chinese": "bạn đã cải thiện",
 		"english": "you have improved",
 		"soundmark": "/ju/ /hæv/ /ɪmˈpruvd/"
 	},
 	{
-		"chinese": "英文",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "你的英文",
+		"chinese": "tiếng Anh của bạn",
 		"english": "your English",
 		"soundmark": "/jʊr/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "你(已经)提高了你的英文",
+		"chinese": "bạn đã cải thiện tiếng Anh của bạn",
 		"english": "you have improved your English",
 		"soundmark": "/ju/ /hæv/ /ɪmˈpruvd/ /jʊr/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "大量的",
+		"chinese": "nhiều",
 		"english": "lot",
 		"soundmark": "/lɑt/"
 	},
 	{
-		"chinese": "很多",
+		"chinese": "rất nhiều",
 		"english": "a lot",
 		"soundmark": "/ə/ /lɑt/"
 	},
 	{
-		"chinese": "你(已经)提高了你的英文很多",
+		"chinese": "bạn đã cải thiện tiếng Anh của bạn rất nhiều",
 		"english": "you have improved your English a lot",
 		"soundmark": "/ju/ /hæv/ /ɪmˈpruvd/ /jʊr/ /ˈɪŋɡlɪʃ/ /ə/ /lɑt/"
 	},
 	{
-		"chinese": "参观",
+		"chinese": "tham quan",
 		"english": "to visit",
 		"soundmark": "/tə/ /'vɪzɪt/"
 	},
 	{
-		"chinese": "参观(过去分词)",
+		"chinese": "đã tham quan",
 		"english": "visited",
 		"soundmark": "/'vɪzɪtɪd/"
 	},
 	{
-		"chinese": "我(已经)参观过",
+		"chinese": "tôi đã từng tham quan",
 		"english": "I have visited",
 		"soundmark": "/aɪ/ /hæv/ /'vɪzɪtɪd/"
 	},
 	{
-		"chinese": "墙",
+		"chinese": "bức tường",
 		"english": "wall",
 		"soundmark": "/wɔl/"
 	},
 	{
-		"chinese": "伟大的",
+		"chinese": "vĩ đại",
 		"english": "great",
 		"soundmark": "/ɡret/"
 	},
 	{
-		"chinese": "长城",
+		"chinese": "Vạn Lý Trường Thành",
 		"english": "The Great Wall",
 		"soundmark": "/ðə/ /ɡret/ /wɔl/"
 	},
 	{
-		"chinese": "我(已经)参观过长城",
+		"chinese": "tôi đã từng tham quan Vạn Lý Trường Thành",
 		"english": "I have visited The Great Wall",
 		"soundmark": "/aɪ/ /hæv/ /'vɪzɪtɪd/ /ðə/ /ɡret/ /wɔl/"
 	},
 	{
-		"chinese": "两次",
+		"chinese": "hai lần",
 		"english": "twice",
 		"soundmark": "/twaɪs/"
 	},
 	{
-		"chinese": "我(已经)参观过长城两次了",
+		"chinese": "tôi đã tham quan Vạn Lý Trường Thành hai lần rồi",
 		"english": "I have visited the Great Wall twice",
 		"soundmark": "/aɪ/ /hæv/ /'vɪzɪtɪd/ /ðə/ /ɡret/ /wɔl/ /twaɪs/"
 	},
 	{
-		"chinese": "写",
+		"chinese": "viết",
 		"english": "to write",
 		"soundmark": "/raɪt/"
 	},
 	{
-		"chinese": "写(过去分词)",
+		"chinese": "đã viết",
 		"english": "written",
 		"soundmark": "/'rɪtn/"
 	},
 	{
-		"chinese": "我(已经)写了",
+		"chinese": "tôi đã viết",
 		"english": "I have written",
 		"soundmark": "/aɪ/ /hæv/ /'rɪtn/"
 	},
 	{
-		"chinese": "书",
+		"chinese": "sách",
 		"english": "book",
 		"soundmark": "/bʊk/"
 	},
 	{
-		"chinese": "三本书",
+		"chinese": "ba cuốn sách",
 		"english": "three books",
 		"soundmark": "/θri/ /bʊks/"
 	},
 	{
-		"chinese": "我(已经)写了三本书",
+		"chinese": "tôi đã viết ba cuốn sách",
 		"english": "I have written three books",
 		"soundmark": "/aɪ/ /hæv/ /'rɪtn/ /θri/ /bʊks/"
 	},
 	{
-		"chinese": "职业生涯",
+		"chinese": "sự nghiệp",
 		"english": "career",
 		"soundmark": "/kəˈrɪr/"
 	},
 	{
-		"chinese": "我的职业生涯",
+		"chinese": "sự nghiệp của tôi",
 		"english": "my career",
 		"soundmark": "/maɪ/ /kəˈrɪr/"
 	},
 	{
-		"chinese": "在我的职业生涯里",
+		"chinese": "trong sự nghiệp của tôi",
 		"english": "in my career",
 		"soundmark": "/ɪn/ /maɪ/ /kəˈrɪr/"
 	},
 	{
-		"chinese": "我在我的职业生涯里(已经)写了三本书",
+		"chinese": "tôi đã viết ba cuốn sách trong sự nghiệp của tôi",
 		"english": "I have written three books in my career",
 		"soundmark": "/aɪ/ /hæv/ /'rɪtn/ /θri/ /bʊks/ /ɪn/ /maɪ/ /kəˈrɪr/"
 	},
 	{
-		"chinese": "教",
+		"chinese": "dạy",
 		"english": "to teach",
 		"soundmark": "/tə/ /titʃ/"
 	},
 	{
-		"chinese": "教(过去分词)",
+		"chinese": "được dạy",
 		"english": "taught",
 		"soundmark": "/tɔt/"
 	},
 	{
-		"chinese": "我(已经)教了",
+		"chinese": "tôi đã dạy",
 		"english": "I have taught",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/"
 	},
 	{
-		"chinese": "我(已经)教了你",
+		"chinese": "tôi đã dạy bạn",
 		"english": "I have taught you",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/ /ju/"
 	},
 	{
-		"chinese": "每一个",
+		"chinese": "mỗi",
 		"english": "every",
 		"soundmark": "/'ɛvri/"
 	},
 	{
-		"chinese": "东西",
+		"chinese": "thứ; đồ vật",
 		"english": "thing",
 		"soundmark": "/θɪŋ/"
 	},
 	{
-		"chinese": "一切",
+		"chinese": "mọi thứ",
 		"english": "everything",
 		"soundmark": "/'ɛvriθɪŋ/"
 	},
 	{
-		"chinese": "我知道",
+		"chinese": "Tôi biết",
 		"english": "I know",
 		"soundmark": "/aɪ/ /no/"
 	},
 	{
-		"chinese": "我知道的一切",
+		"chinese": "mọi thứ tôi biết",
 		"english": "everything I know",
 		"soundmark": "/'ɛvriθɪŋ/ /aɪ/ /no/"
 	},
 	{
-		"chinese": "我(已经)教了你我知道的一切",
+		"chinese": "tôi đã dạy bạn mọi thứ tôi biết",
 		"english": "I have taught you everything I know",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/ /ju/ /'ɛvriθɪŋ/ /aɪ/ /no/"
 	},
 	{
-		"chinese": "我(已经)教了",
+		"chinese": "tôi đã dạy",
 		"english": "I have taught",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/"
 	},
 	{
-		"chinese": "我自己",
+		"chinese": "bản thân tôi",
 		"english": "myself",
 		"soundmark": "/maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我(已经)教了我自己",
+		"chinese": "tôi đã tự dạy bản thân",
 		"english": "I have taught myself",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "玩",
+		"chinese": "chơi",
 		"english": "to play",
 		"soundmark": "/tə/ /ple/"
 	},
 	{
-		"chinese": "钢琴",
+		"chinese": "đàn piano",
 		"english": "the piano",
 		"soundmark": "/ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "弹钢琴",
+		"chinese": "chơi đàn piano",
 		"english": "to play the piano",
 		"soundmark": "/tə/ /ple/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "如何弹钢琴",
+		"chinese": "cách chơi đàn piano",
 		"english": "how to play the piano",
 		"soundmark": "/haʊ/ /tə/ /ple/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "我(已经)自学了",
+		"chinese": "tôi đã tự học",
 		"english": "I have taught myself",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我(已经)自学了如何弹钢琴",
+		"chinese": "tôi đã tự học cách chơi đàn piano",
 		"english": "I have taught myself how to play the piano",
 		"soundmark": "/aɪ/ /hæv/ /tɔt/ /maɪ'sɛlf/ /haʊ/ /tə/ /ple/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "居住",
+		"chinese": "sống",
 		"english": "to live",
 		"soundmark": "/tə/ /lɪv/"
 	},
 	{
-		"chinese": "居住(过去分词)",
+		"chinese": "đã sống",
 		"english": "lived",
 		"soundmark": "/lɪvd/"
 	},
 	{
-		"chinese": "我(已经)居住了",
+		"chinese": "tôi đã sống",
 		"english": "I have lived",
 		"soundmark": "/aɪ/ /hæv/ /lɪvd/"
 	},
 	{
-		"chinese": "城市",
+		"chinese": "thành phố",
 		"english": "city",
 		"soundmark": "/'sɪti/"
 	},
 	{
-		"chinese": "这个城市",
+		"chinese": "thành phố này",
 		"english": "this city",
 		"soundmark": "/ðɪs/ /'sɪti/"
 	},
 	{
-		"chinese": "在这个城市里",
+		"chinese": "ở thành phố này",
 		"english": "in this city",
 		"soundmark": "/ɪn/ /ðɪs/ /'sɪti/"
 	},
 	{
-		"chinese": "我(已经)在这个城市里居住了",
+		"chinese": "tôi đã sống ở thành phố này",
 		"english": "I have lived in this city",
 		"soundmark": "/aɪ/ /hæv/ /lɪvd/ /ɪn/ /ðɪs/ /'sɪti/"
 	},
 	{
-		"chinese": "年",
+		"chinese": "năm",
 		"english": "year",
 		"soundmark": "/jɪr/"
 	},
 	{
-		"chinese": "五年",
+		"chinese": "năm năm",
 		"english": "five years",
 		"soundmark": "/faɪv/ /jɪrz/"
 	},
 	{
-		"chinese": "我(已经)在这个城市里居住了五年了",
+		"chinese": "tôi đã sống ở thành phố này được năm năm rồi",
 		"english": "I have lived in this city for five years",
 		"soundmark": "/aɪ/ /hæv/ /lɪvd/ /ɪn/ /ðɪs/ /'sɪti/ /fɚ/ /faɪv/ /jɪrz/"
 	},
 	{
-		"chinese": "工作",
+		"chinese": "làm việc",
 		"english": "to work",
 		"soundmark": "/tə/ /wɝk/"
 	},
 	{
-		"chinese": "工作(过去分词)",
+		"chinese": "làm việc (quá khứ phân từ)",
 		"english": "worked",
 		"soundmark": "/wɝkt/"
 	},
 	{
-		"chinese": "我(已经)工作了",
+		"chinese": "tôi đã làm việc",
 		"english": "I have worked",
 		"soundmark": "/aɪ/ /hæv/ /wɝkt/"
 	},
 	{
-		"chinese": "公司",
+		"chinese": "công ty",
 		"english": "company",
 		"soundmark": "/ˈkʌmpəni/"
 	},
 	{
-		"chinese": "那个公司",
+		"chinese": "công ty đó",
 		"english": "that company",
 		"soundmark": "/ðæt/ /ˈkʌmpəni/"
 	},
 	{
-		"chinese": "在那个公司",
+		"chinese": "ở công ty đó",
 		"english": "at that company",
 		"soundmark": "/ət/ /ðæt/ /ˈkʌmpəni/"
 	},
 	{
-		"chinese": "我(已经)在那个公司工作了",
+		"chinese": "tôi đã làm việc ở công ty đó",
 		"english": "I have worked at that company",
 		"soundmark": "/aɪ/ /hæv/ /wɝkt/ /ət/ /ðæt/ /ˈkʌmpəni/"
 	},
 	{
-		"chinese": "年",
+		"chinese": "năm",
 		"english": "year",
 		"soundmark": "/jɪr/"
 	},
 	{
-		"chinese": "三年",
+		"chinese": "ba năm",
 		"english": "three years",
 		"soundmark": "/θri/ /jɪrz/"
 	},
 	{
-		"chinese": "我(已经)在那个公司工作了三年了",
+		"chinese": "tôi đã làm việc ở công ty đó được ba năm rồi",
 		"english": "I have worked at that company for three years",
 		"soundmark": "/aɪ/ /hæv/ /wɝkt/ /ət/ /ðæt/ /ˈkʌmpəni/ /fɚ/ /θri/ /jɪrz/"
 	},
 	{
-		"chinese": "自从......以来",
+		"chinese": "kể từ",
 		"english": "since",
 		"soundmark": "/sɪns/ /twenty twenty/ /'twɛnti/ /'twɛnti/"
 	},
 	{
-		"chinese": "自从2020年以来",
+		"chinese": "kể từ năm 2020",
 		"english": "since 2020",
 		"soundmark": "/sɪns/ /'twɛnti/ /'twɛnti/"
 	},
 	{
-		"chinese": "我自从2020年以来(已经)在那个公司工作了",
+		"chinese": "tôi đã làm việc ở công ty đó kể từ năm 2020",
 		"english": "I have worked at that company since 2020",
 		"soundmark": "/aɪ/ /hæv/ /wɝkt/ /ət/ /ðæt/ /ˈkʌmpəni/ /sɪns/ /'twɛnti/ /'twɛnti/"
 	},
 	{
-		"chinese": "学习",
+		"chinese": "học",
 		"english": "to study",
 		"soundmark": "/tə/ /'stʌdi/"
 	},
 	{
-		"chinese": "学习(过去分词)",
+		"chinese": "học (quá khứ phân từ)",
 		"english": "studied",
 		"soundmark": "/ˈstʌdid/"
 	},
 	{
-		"chinese": "我们(已经)学习了",
+		"chinese": "chúng tôi đã học",
 		"english": "we have studied",
 		"soundmark": "/wi/ /hæv/ /ˈstʌdid/"
 	},
 	{
-		"chinese": "英文",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "我们(已经)学习了英文",
+		"chinese": "chúng tôi đã học tiếng Anh",
 		"english": "we have studied English",
 		"soundmark": "/wi/ /hæv/ /ˈstʌdid/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "年",
+		"chinese": "năm",
 		"english": "year",
 		"soundmark": "/jɪr/"
 	},
 	{
-		"chinese": "三年",
+		"chinese": "ba năm",
 		"english": "three years",
 		"soundmark": "/θri/ /jɪrz/"
 	},
 	{
-		"chinese": "我们(已经)学习了英文三年了",
+		"chinese": "chúng tôi đã học tiếng Anh được ba năm rồi",
 		"english": "we have studied English for three years",
 		"soundmark": "/wi/ /hæv/ /ˈstʌdid/ /ˈɪŋɡlɪʃ/ /fɚ/ /θri/ /jɪrz/"
 	},
 	{
-		"chinese": "自从......以来",
+		"chinese": "kể từ",
 		"english": "since",
 		"soundmark": "/sɪns/ /twenty twenty/ /'twɛnti/ /'twɛnti/"
 	},
 	{
-		"chinese": "自从2020年以来",
+		"chinese": "kể từ năm 2020",
 		"english": "since 2020",
 		"soundmark": "/sɪns/ /'twɛnti/ /'twɛnti/"
 	},
 	{
-		"chinese": "我们自从2020年以来(已经)学习英文了",
+		"chinese": "chúng tôi đã học tiếng Anh kể từ năm 2020",
 		"english": "we have studied English since 2020",
 		"soundmark": "/wi/ /hæv/ /ˈstʌdid/ /ˈɪŋɡlɪʃ/ /sɪns/ /'twɛnti/ /'twɛnti/"
 	}

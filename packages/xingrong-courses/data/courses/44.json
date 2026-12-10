@@ -1,886 +1,886 @@
 [
 	{
-		"chinese": "问",
+		"chinese": "hỏi",
 		"english": "to ask",
 		"soundmark": "/tə/ /æsk/"
 	},
 	{
-		"chinese": "问题",
+		"chinese": "câu hỏi",
 		"english": "questions",
 		"soundmark": "/'kwɛstʃənz/"
 	},
 	{
-		"chinese": "问问题",
+		"chinese": "đặt câu hỏi",
 		"english": "to ask questions",
 		"soundmark": "/tə/ /æsk/ /'kwɛstʃənz/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "thời gian",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "任何",
+		"chinese": "bất kỳ",
 		"english": "any",
 		"soundmark": "/'ɛni/"
 	},
 	{
-		"chinese": "任何时间",
+		"chinese": "bất cứ lúc nào",
 		"english": "any time",
 		"soundmark": "/'ɛni/ /taɪm/"
 	},
 	{
-		"chinese": "在任何时间",
+		"chinese": "vào bất cứ lúc nào",
 		"english": "at any time",
 		"soundmark": "/ət/ /'ɛni/ /taɪm/"
 	},
 	{
-		"chinese": "随时提问",
+		"chinese": "đặt câu hỏi bất cứ lúc nào",
 		"english": "to ask questions at any time",
 		"soundmark": "/tə/ /æsk/ /'kwɛstʃənz/ /ət/ /'ɛni/ /taɪm/"
 	},
 	{
-		"chinese": "随时提问(ing形式)",
+		"chinese": "việc đặt câu hỏi bất cứ lúc nào",
 		"english": "asking questions at any time",
 		"soundmark": "/ˈæskɪŋ/ /'kwɛstʃənz/ /ət/ /'ɛni/ /taɪm/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "老师",
+		"chinese": "giáo viên",
 		"english": "the teacher",
 		"soundmark": "/ðə/ /'titʃɚ/"
 	},
 	{
-		"chinese": "老师允许",
+		"chinese": "giáo viên cho phép",
 		"english": "the teacher permits",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "老师允许随时提问",
+		"chinese": "giáo viên cho phép đặt câu hỏi bất cứ lúc nào",
 		"english": "the teacher permits asking questions at any time",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /ˈæskɪŋ/ /'kwɛstʃənz/ /ət/ /'ɛni/ /taɪm/"
 	},
 	{
-		"chinese": "家",
+		"chinese": "nhà",
 		"english": "home",
 		"soundmark": "/hom/"
 	},
 	{
-		"chinese": "从",
+		"chinese": "từ",
 		"english": "from",
 		"soundmark": "/frʌm/"
 	},
 	{
-		"chinese": "从家里",
+		"chinese": "tại nhà",
 		"english": "from home",
 		"soundmark": "/frʌm/ /hom/"
 	},
 	{
-		"chinese": "工作",
+		"chinese": "làm việc",
 		"english": "to work",
 		"soundmark": "/tə/ /wɝk/"
 	},
 	{
-		"chinese": "从家里工作",
+		"chinese": "làm việc tại nhà",
 		"english": "to work from home",
 		"soundmark": "/tə/ /wɝk/ /frʌm/ /hom/"
 	},
 	{
-		"chinese": "周五",
+		"chinese": "thứ Sáu",
 		"english": "Friday",
 		"soundmark": "/ˈfraɪde/"
 	},
 	{
-		"chinese": "在周五",
+		"chinese": "vào thứ Sáu",
 		"english": "on Friday",
 		"soundmark": "/ɑn/ /ˈfraɪde/"
 	},
 	{
-		"chinese": "在周五居家办公",
+		"chinese": "làm việc tại nhà vào các ngày thứ Sáu",
 		"english": "to work from home on Fridays",
 		"soundmark": "/tə/ /wɝk/ /frʌm/ /hom/ /ɑn/ /ˈfraɪdez/"
 	},
 	{
-		"chinese": "在周五居家办公(ing形式)",
+		"chinese": "việc làm việc tại nhà vào các ngày thứ Sáu",
 		"english": "working from home on Fridays",
 		"soundmark": "/ˈwɝkɪŋ/ /frʌm/ /hom/ /ɑn/ /ˈfraɪdez/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "公司",
+		"chinese": "công ty",
 		"english": "the company",
 		"soundmark": "/ðə/ /ˈkʌmpəni/"
 	},
 	{
-		"chinese": "公司允许",
+		"chinese": "công ty cho phép",
 		"english": "the company permits",
 		"soundmark": "/ðə/ /ˈkʌmpəni/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "公司允许在周五居家办公",
+		"chinese": "công ty cho phép làm việc tại nhà vào các ngày thứ Sáu",
 		"english": "the company permits working from home on Fridays",
 		"soundmark": "/ðə/ /ˈkʌmpəni/ /pɚˈmɪts/ /ˈwɝkɪŋ/ /frʌm/ /hom/ /ɑn/ /ˈfraɪdez/"
 	},
 	{
-		"chinese": "音乐",
+		"chinese": "âm nhạc",
 		"english": "music",
 		"soundmark": "/'mjuzɪk/"
 	},
 	{
-		"chinese": "听",
+		"chinese": "lắng nghe",
 		"english": "to listen",
 		"soundmark": "/tə/ /'lɪsn/"
 	},
 	{
-		"chinese": "听音乐",
+		"chinese": "nghe nhạc",
 		"english": "to listen to music",
 		"soundmark": "/tə/ /'lɪsn/ /tə/ /'mjuzɪk/"
 	},
 	{
-		"chinese": "打破",
+		"chinese": "làm vỡ",
 		"english": "to break",
 		"soundmark": "/tə/ /brek/"
 	},
 	{
-		"chinese": "休息",
+		"chinese": "giờ nghỉ",
 		"english": "break",
 		"soundmark": "/brek/"
 	},
 	{
-		"chinese": "在......期间",
+		"chinese": "trong lúc",
 		"english": "during",
 		"soundmark": "/'dʊrɪŋ/"
 	},
 	{
-		"chinese": "在休息期间",
+		"chinese": "trong giờ nghỉ",
 		"english": "during the break",
 		"soundmark": "/'dʊrɪŋ/ /ðə/ /brek/"
 	},
 	{
-		"chinese": "在休息期间听音乐",
+		"chinese": "nghe nhạc trong giờ nghỉ",
 		"english": "to listen to music during the break",
 		"soundmark": "/tə/ /'lɪsn/ /tə/ /'mjuzɪk/ /'dʊrɪŋ/ /ðə/ /brek/"
 	},
 	{
-		"chinese": "在休息期间听音乐(ing形式)",
+		"chinese": "việc nghe nhạc trong giờ nghỉ",
 		"english": "listening to music during the break",
 		"soundmark": "/'lɪsnɪŋ/ /tə/ /'mjuzɪk/ /'dʊrɪŋ/ /ðə/ /brek/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "老师",
+		"chinese": "giáo viên",
 		"english": "the teacher",
 		"soundmark": "/ðə/ /'titʃɚ/"
 	},
 	{
-		"chinese": "老师允许",
+		"chinese": "giáo viên cho phép",
 		"english": "the teacher permits",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "老师允许在休息期间听音乐",
+		"chinese": "giáo viên cho phép nghe nhạc trong giờ nghỉ",
 		"english": "the teacher permits listening to music during the break",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /'lɪsnɪŋ/ /tə/ /'mjuzɪk/ /'dʊrɪŋ/ /ðə/ /brek/"
 	},
 	{
-		"chinese": "玩",
+		"chinese": "chơi",
 		"english": "to play",
 		"soundmark": "/tə/ /ple/"
 	},
 	{
-		"chinese": "游戏",
+		"chinese": "trò chơi",
 		"english": "games",
 		"soundmark": "/ɡemz/"
 	},
 	{
-		"chinese": "玩游戏",
+		"chinese": "chơi trò chơi",
 		"english": "to play games",
 		"soundmark": "/tə/ /ple/ /ɡemz/"
 	},
 	{
-		"chinese": "玩游戏(ing形式)",
+		"chinese": "việc chơi trò chơi",
 		"english": "playing games",
 		"soundmark": "/ˈpleɪŋ/ /ɡemz/"
 	},
 	{
-		"chinese": "听音乐(ing形式)",
+		"chinese": "việc nghe nhạc",
 		"english": "listening to music",
 		"soundmark": "/'lɪsnɪŋ/ /tə/ /'mjuzɪk/"
 	},
 	{
-		"chinese": "或者",
+		"chinese": "hoặc",
 		"english": "or",
 		"soundmark": "/ɔr/"
 	},
 	{
-		"chinese": "听音乐或者玩游戏(ing形式)",
+		"chinese": "việc nghe nhạc hoặc chơi trò chơi",
 		"english": "listening to music or playing games",
 		"soundmark": "/'lɪsnɪŋ/ /tə/ /'mjuzɪk/ /ɔr/ /ˈpleɪŋ/ /ɡemz/"
 	},
 	{
-		"chinese": "老师允许在休息期间听音乐或者玩游戏",
+		"chinese": "giáo viên cho phép nghe nhạc hoặc chơi trò chơi trong giờ nghỉ",
 		"english": "the teacher permits listening to music or playing games during the break",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /'lɪsnɪŋ/ /tə/ /'mjuzɪk/ /ɔr/ /ˈpleɪŋ/ /ɡemz/ /'dʊrɪŋ/ /ðə/ /brek/"
 	},
 	{
-		"chinese": "在......期间",
+		"chinese": "trong lúc",
 		"english": "during",
 		"soundmark": "/'dʊrɪŋ/"
 	},
 	{
-		"chinese": "测验",
+		"chinese": "bài kiểm tra",
 		"english": "test",
 		"soundmark": "/tɛst/"
 	},
 	{
-		"chinese": "在这个测验期间",
+		"chinese": "trong lúc làm bài kiểm tra",
 		"english": "during the test",
 		"soundmark": "/'dʊrɪŋ/ /ðə/ /tɛst/"
 	},
 	{
-		"chinese": "使用",
+		"chinese": "sử dụng",
 		"english": "to use",
 		"soundmark": "/tə/ /juz/"
 	},
 	{
-		"chinese": "计算器",
+		"chinese": "máy tính bỏ túi",
 		"english": "calculator",
 		"soundmark": "/ˈkælkjuletɚ/"
 	},
 	{
-		"chinese": "使用计算器",
+		"chinese": "sử dụng máy tính bỏ túi",
 		"english": "to use calculators",
 		"soundmark": "/tə/ /juz/ /ˈkælkjuletɚz/"
 	},
 	{
-		"chinese": "使用计算器(ing形式)",
+		"chinese": "việc sử dụng máy tính bỏ túi",
 		"english": "using calculators",
 		"soundmark": "/'juzɪŋ/ /ˈkælkjuletɚz/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "老师允许",
+		"chinese": "giáo viên cho phép",
 		"english": "the teacher permits",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "老师允许使用计算器",
+		"chinese": "giáo viên cho phép sử dụng máy tính bỏ túi",
 		"english": "the teacher permits using calculators",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /'juzɪŋ/ /ˈkælkjuletɚz/"
 	},
 	{
-		"chinese": "在这个测验期间",
+		"chinese": "trong lúc làm bài kiểm tra",
 		"english": "during the test",
 		"soundmark": "/'dʊrɪŋ/ /ðə/ /tɛst/"
 	},
 	{
-		"chinese": "老师允许在这个测验期间使用计算器",
+		"chinese": "giáo viên cho phép sử dụng máy tính bỏ túi trong lúc làm bài kiểm tra",
 		"english": "the teacher permits using calculators during the test",
 		"soundmark": "/ðə/ /'titʃɚ/ /pɚˈmɪts/ /'juzɪŋ/ /ˈkælkjuletɚz/ /'dʊrɪŋ/ /ðə/ /tɛst/"
 	},
 	{
-		"chinese": "喝",
+		"chinese": "uống",
 		"english": "to drink",
 		"soundmark": "/tə/ /drɪŋk/"
 	},
 	{
-		"chinese": "水",
+		"chinese": "nước",
 		"english": "water",
 		"soundmark": "/'wɔtɚ/"
 	},
 	{
-		"chinese": "喝水",
+		"chinese": "uống nước",
 		"english": "to drink water",
 		"soundmark": "/tə/ /drɪŋk/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "测试",
+		"chinese": "xét nghiệm",
 		"english": "test",
 		"soundmark": "/tɛst/"
 	},
 	{
-		"chinese": "血液",
+		"chinese": "máu",
 		"english": "blood",
 		"soundmark": "/blʌd/"
 	},
 	{
-		"chinese": "血液测试",
+		"chinese": "xét nghiệm máu",
 		"english": "the blood test",
 		"soundmark": "/ðə/ /blʌd/ /tɛst/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在血液测试之前",
+		"chinese": "trước khi xét nghiệm máu",
 		"english": "before the blood test",
 		"soundmark": "/bɪ'fɔr/ /ðə/ /blʌd/ /tɛst/"
 	},
 	{
-		"chinese": "在血液测试之前喝水",
+		"chinese": "uống nước trước khi xét nghiệm máu",
 		"english": "to drink water before the blood test",
 		"soundmark": "/tə/ /drɪŋk/ /'wɔtɚ/ /bɪ'fɔr/ /ðə/ /blʌd/ /tɛst/"
 	},
 	{
-		"chinese": "在血液测试之前喝水(ing形式)",
+		"chinese": "việc uống nước trước khi xét nghiệm máu",
 		"english": "drinking water before the blood test",
 		"soundmark": "/'drɪŋkɪŋ/ /'wɔtɚ/ /bɪ'fɔr/ /ðə/ /blʌd/ /tɛst/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "医生",
+		"chinese": "bác sĩ",
 		"english": "the doctor",
 		"soundmark": "/ðə/ /'dɑktɚ/"
 	},
 	{
-		"chinese": "医生允许",
+		"chinese": "bác sĩ cho phép",
 		"english": "the doctor permits",
 		"soundmark": "/ðə/ /'dɑktɚ/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "医生允许喝水",
+		"chinese": "bác sĩ cho phép uống nước",
 		"english": "the doctor permits drinking water",
 		"soundmark": "/ðə/ /'dɑktɚ/ /pɚˈmɪts/ /'drɪŋkɪŋ/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "医生允许在血液测试之前喝水",
+		"chinese": "bác sĩ cho phép uống nước trước khi xét nghiệm máu",
 		"english": "the doctor permits drinking water before the blood test",
 		"soundmark": "/ðə/ /'dɑktɚ/ /pɚˈmɪts/ /'drɪŋkɪŋ/ /'wɔtɚ/ /bɪ'fɔr/ /ðə/ /blʌd/ /tɛst/"
 	},
 	{
-		"chinese": "驾驶",
+		"chinese": "lái xe",
 		"english": "to drive",
 		"soundmark": "/draɪv/"
 	},
 	{
-		"chinese": "驾驶(ing形式)",
+		"chinese": "việc lái xe",
 		"english": "driving",
 		"soundmark": "/'draɪvɪŋ/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "政策",
+		"chinese": "chính sách",
 		"english": "policy",
 		"soundmark": "/ˈpɑləsi/"
 	},
 	{
-		"chinese": "政策允许",
+		"chinese": "chính sách cho phép",
 		"english": "the policy permits",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "政策允许驾驶",
+		"chinese": "chính sách cho phép lái xe",
 		"english": "the policy permits driving",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'draɪvɪŋ/"
 	},
 	{
-		"chinese": "执照",
+		"chinese": "giấy phép",
 		"english": "license",
 		"soundmark": "/ˈlaɪsns/"
 	},
 	{
-		"chinese": "有效的",
+		"chinese": "hợp lệ",
 		"english": "valid",
 		"soundmark": "/ˈvælɪd/"
 	},
 	{
-		"chinese": "一个有效的执照",
+		"chinese": "một giấy phép hợp lệ",
 		"english": "a valid license",
 		"soundmark": "/ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "拥有",
+		"chinese": "có",
 		"english": "have",
 		"soundmark": "/hæv/"
 	},
 	{
-		"chinese": "你拥有",
+		"chinese": "bạn có",
 		"english": "you have",
 		"soundmark": "/ju/ /hæv/"
 	},
 	{
-		"chinese": "你拥有一个有效的执照",
+		"chinese": "bạn có một giấy phép hợp lệ",
 		"english": "you have a valid license",
 		"soundmark": "/ju/ /hæv/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "如果",
+		"chinese": "nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "如果你拥有一个有效的执照",
+		"chinese": "nếu bạn có một giấy phép hợp lệ",
 		"english": "if you have a valid license",
 		"soundmark": "/ɪf/ /ju/ /hæv/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "政策允许驾驶",
+		"chinese": "chính sách cho phép lái xe",
 		"english": "the policy permits driving",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'draɪvɪŋ/"
 	},
 	{
-		"chinese": "政策允许开车如果你拥有一个有效的执照",
+		"chinese": "chính sách cho phép lái xe nếu bạn có một giấy phép hợp lệ",
 		"english": "the policy permits driving if you have a valid license",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'draɪvɪŋ/ /ɪf/ /ju/ /hæv/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "旅行",
+		"chinese": "đi du lịch",
 		"english": "to travel",
 		"soundmark": "/tə/ /'trævl/"
 	},
 	{
-		"chinese": "出国",
+		"chinese": "ở nước ngoài",
 		"english": "abroad",
 		"soundmark": "/ə'brɔd/"
 	},
 	{
-		"chinese": "出国旅行",
+		"chinese": "du lịch nước ngoài",
 		"english": "to travel abroad",
 		"soundmark": "/tə/ /'trævl/ /ə'brɔd/"
 	},
 	{
-		"chinese": "出国旅行(ing形式)",
+		"chinese": "việc du lịch nước ngoài",
 		"english": "traveling abroad",
 		"soundmark": "/'trævlɪŋ/ /ə'brɔd/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "政策",
+		"chinese": "chính sách",
 		"english": "policy",
 		"soundmark": "/ˈpɑləsi/"
 	},
 	{
-		"chinese": "政策允许",
+		"chinese": "chính sách cho phép",
 		"english": "the policy permits",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/"
 	},
 	{
-		"chinese": "政策允许出国旅行",
+		"chinese": "chính sách cho phép du lịch nước ngoài",
 		"english": "the policy permits traveling abroad",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'trævlɪŋ/ /ə'brɔd/"
 	},
 	{
-		"chinese": "护照",
+		"chinese": "hộ chiếu",
 		"english": "passport",
 		"soundmark": "/'pæspɔrt/"
 	},
 	{
-		"chinese": "有效的",
+		"chinese": "hợp lệ",
 		"english": "valid",
 		"soundmark": "/ˈvælɪd/"
 	},
 	{
-		"chinese": "一个有效的护照",
+		"chinese": "một hộ chiếu hợp lệ",
 		"english": "a valid passport",
 		"soundmark": "/ə/ /ˈvælɪd/ /'pæspɔrt/"
 	},
 	{
-		"chinese": "你拥有",
+		"chinese": "bạn có",
 		"english": "you have",
 		"soundmark": "/ju/ /hæv/"
 	},
 	{
-		"chinese": "你拥有一个有效的护照",
+		"chinese": "bạn có một hộ chiếu hợp lệ",
 		"english": "you have a valid passport",
 		"soundmark": "/ju/ /hæv/ /ə/ /ˈvælɪd/ /'pæspɔrt/"
 	},
 	{
-		"chinese": "如果你拥有一个有效的护照",
+		"chinese": "nếu bạn có một hộ chiếu hợp lệ",
 		"english": "if you have a valid passport",
 		"soundmark": "/ɪf/ /ju/ /hæv/ /ə/ /ˈvælɪd/ /'pæspɔrt/"
 	},
 	{
-		"chinese": "政策允许出国旅行",
+		"chinese": "chính sách cho phép du lịch nước ngoài",
 		"english": "the policy permits traveling abroad",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'trævlɪŋ/ /ə'brɔd/"
 	},
 	{
-		"chinese": "政策允许出国旅行如果你拥有一个有效的护照",
+		"chinese": "chính sách cho phép du lịch nước ngoài nếu bạn có một hộ chiếu hợp lệ",
 		"english": "the policy permits traveling abroad if you have a valid passport",
 		"soundmark": "/ðə/ /ˈpɑləsi/ /pɚˈmɪts/ /'trævlɪŋ/ /ə'brɔd/ /ɪf/ /ju/ /hæv/ /ə/ /ˈvælɪd/ /'pæspɔrt/"
 	},
 	{
-		"chinese": "抽烟",
+		"chinese": "hút thuốc",
 		"english": "to smoke",
 		"soundmark": "/tə/ /smok/"
 	},
 	{
-		"chinese": "抽烟(ing形式)",
+		"chinese": "việc hút thuốc",
 		"english": "smoking",
 		"soundmark": "/ˈsmokɪŋ/"
 	},
 	{
-		"chinese": "允许",
+		"chinese": "cho phép",
 		"english": "to permit",
 		"soundmark": "/tə/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "我们允许",
+		"chinese": "chúng tôi cho phép",
 		"english": "we permit",
 		"soundmark": "/wi/ /pɚˈmɪt/"
 	},
 	{
-		"chinese": "我们允许抽烟",
+		"chinese": "chúng tôi cho phép hút thuốc",
 		"english": "we permit smoking",
 		"soundmark": "/wi/ /pɚˈmɪt/ /ˈsmokɪŋ/"
 	},
 	{
-		"chinese": "我们不允许抽烟",
+		"chinese": "chúng tôi không cho phép hút thuốc",
 		"english": "we don't permit smoking",
 		"soundmark": "/wi/ /dont/ /pɚˈmɪt/ /ˈsmokɪŋ/"
 	},
 	{
-		"chinese": "办公室",
+		"chinese": "văn phòng",
 		"english": "office",
 		"soundmark": "/'ɑfɪs/"
 	},
 	{
-		"chinese": "在办公室里",
+		"chinese": "trong văn phòng",
 		"english": "in the office",
 		"soundmark": "/ɪn/ /ði/ /'ɑfɪs/"
 	},
 	{
-		"chinese": "我们不允许在办公室里抽烟",
+		"chinese": "chúng tôi không cho phép hút thuốc trong văn phòng",
 		"english": "we don't permit smoking in the office",
 		"soundmark": "/wi/ /dont/ /pɚˈmɪt/ /ˈsmokɪŋ/ /ɪn/ /ði/ /'ɑfɪs/"
 	},
 	{
-		"chinese": "禁止",
+		"chinese": "cấm",
 		"english": "to prohibit",
 		"soundmark": "/tə/ /prəˈhɪbɪt/"
 	},
 	{
-		"chinese": "我们禁止",
+		"chinese": "chúng tôi cấm",
 		"english": "we prohibit",
 		"soundmark": "/wi/ /prəˈhɪbɪt/"
 	},
 	{
-		"chinese": "在办公室里抽烟(ing形式)",
+		"chinese": "việc hút thuốc trong văn phòng",
 		"english": "smoking in the office",
 		"soundmark": "/ˈsmokɪŋ/ /ɪn/ /ði/ /'ɑfɪs/"
 	},
 	{
-		"chinese": "我们禁止在办公室里抽烟",
+		"chinese": "chúng tôi cấm hút thuốc trong văn phòng",
 		"english": "we prohibit smoking in the office",
 		"soundmark": "/wi/ /prəˈhɪbɪt/ /ˈsmokɪŋ/ /ɪn/ /ði/ /'ɑfɪs/"
 	},
 	{
-		"chinese": "公共场所",
+		"chinese": "công cộng",
 		"english": "public",
 		"soundmark": "/ˈpʌblɪk/"
 	},
 	{
-		"chinese": "在公共场所",
+		"chinese": "ở nơi công cộng",
 		"english": "in public",
 		"soundmark": "/ɪn/ /ˈpʌblɪk/"
 	},
 	{
-		"chinese": "我们禁止在公共场所抽烟",
+		"chinese": "chúng tôi cấm hút thuốc ở nơi công cộng",
 		"english": "we prohibit smoking in public",
 		"soundmark": "/wi/ /prəˈhɪbɪt/ /ˈsmokɪŋ/ /ɪn/ /ˈpʌblɪk/"
 	},
 	{
-		"chinese": "禁止",
+		"chinese": "cấm",
 		"english": "to prohibit",
 		"soundmark": "/tə/ /prəˈhɪbɪt/"
 	},
 	{
-		"chinese": "法律",
+		"chinese": "luật pháp",
 		"english": "the law",
 		"soundmark": "/ðə/ /lɔ/"
 	},
 	{
-		"chinese": "法律禁止",
+		"chinese": "luật pháp cấm",
 		"english": "the law prohibits",
 		"soundmark": "/ðə/ /lɔ/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "执照",
+		"chinese": "giấy phép",
 		"english": "license",
 		"soundmark": "/ˈlaɪsns/"
 	},
 	{
-		"chinese": "有效的",
+		"chinese": "hợp lệ",
 		"english": "valid",
 		"soundmark": "/ˈvælɪd/"
 	},
 	{
-		"chinese": "一个有效的执照",
+		"chinese": "một giấy phép hợp lệ",
 		"english": "a valid license",
 		"soundmark": "/ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "驾驶",
+		"chinese": "lái xe",
 		"english": "to drive",
 		"soundmark": "/tə/ /draɪv/"
 	},
 	{
-		"chinese": "和......一起",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和一个有效的执照一起驾驶",
+		"chinese": "lái xe có bằng lái hợp lệ",
 		"english": "to drive with a valid license",
 		"soundmark": "/tə/ /draɪv/ /wɪð/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "不和......一起",
+		"chinese": "không có, không cùng",
 		"english": "without",
 		"soundmark": "/wɪð'aʊt/"
 	},
 	{
-		"chinese": "无证驾驶",
+		"chinese": "lái xe không có bằng lái hợp lệ",
 		"english": "to drive without a valid license",
 		"soundmark": "/tə/ /draɪv/ /wɪð'aʊt/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "无证驾驶(ing形式)",
+		"chinese": "việc lái xe không có bằng lái hợp lệ",
 		"english": "driving without a valid license",
 		"soundmark": "/'draɪvɪŋ/ /wɪð'aʊt/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "禁止",
+		"chinese": "cấm",
 		"english": "to prohibit",
 		"soundmark": "/tə/ /prəˈhɪbɪt/"
 	},
 	{
-		"chinese": "法律",
+		"chinese": "luật pháp",
 		"english": "the law",
 		"soundmark": "/ðə/ /lɔ/"
 	},
 	{
-		"chinese": "法律禁止",
+		"chinese": "luật pháp cấm",
 		"english": "the law prohibits",
 		"soundmark": "/ðə/ /lɔ/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "法律禁止无证驾驶",
+		"chinese": "Luật pháp cấm lái xe không có bằng lái hợp lệ",
 		"english": "the law prohibits driving without a valid license",
 		"soundmark": "/ðə/ /lɔ/ /prəˈhɪbɪts/ /'draɪvɪŋ/ /wɪð'aʊt/ /ə/ /ˈvælɪd/ /ˈlaɪsns/"
 	},
 	{
-		"chinese": "禁止",
+		"chinese": "cấm",
 		"english": "to prohibit",
 		"soundmark": "/tə/ /prəˈhɪbɪt/"
 	},
 	{
-		"chinese": "老师",
+		"chinese": "giáo viên",
 		"english": "the teacher",
 		"soundmark": "/ðə/ /'titʃɚ/"
 	},
 	{
-		"chinese": "老师禁止",
+		"chinese": "giáo viên cấm",
 		"english": "the teacher prohibits",
 		"soundmark": "/ðə/ /'titʃɚ/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "家庭作业",
+		"chinese": "bài tập về nhà",
 		"english": "homework",
 		"soundmark": "/'homwɝk/"
 	},
 	{
-		"chinese": "复制",
+		"chinese": "sao chép",
 		"english": "to copy",
 		"soundmark": "/tə/ /ˈkɑpɪ/"
 	},
 	{
-		"chinese": "抄作业",
+		"chinese": "chép bài tập về nhà",
 		"english": "to copy homework",
 		"soundmark": "/tə/ /ˈkɑpɪ/ /'homwɝk/"
 	},
 	{
-		"chinese": "其他人",
+		"chinese": "những người khác",
 		"english": "others",
 		"soundmark": "/'ʌðɚz/"
 	},
 	{
-		"chinese": "从......那里",
+		"chinese": "từ",
 		"english": "from",
 		"soundmark": "/frʌm/"
 	},
 	{
-		"chinese": "从其他人那里",
+		"chinese": "từ những người khác",
 		"english": "from others",
 		"soundmark": "/frʌm/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "从其他人那里抄作业",
+		"chinese": "chép bài tập về nhà của người khác",
 		"english": "to copy homework from others",
 		"soundmark": "/tə/ /ˈkɑpɪ/ /'homwɝk/ /frʌm/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "从其他人那里抄作业(ing形式)",
+		"chinese": "việc chép bài tập về nhà của người khác",
 		"english": "copying homework from others",
 		"soundmark": "/ˈkɑpɪɪŋ/ /'homwɝk/ /frʌm/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "老师禁止",
+		"chinese": "giáo viên cấm",
 		"english": "the teacher prohibits",
 		"soundmark": "/ðə/ /'titʃɚ/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "老师禁止从其他人那里抄作业",
+		"chinese": "Giáo viên cấm chép bài tập về nhà của người khác",
 		"english": "the teacher prohibits copying homework from others",
 		"soundmark": "/ðə/ /'titʃɚ/ /prəˈhɪbɪts/ /ˈkɑpɪɪŋ/ /'homwɝk/ /frʌm/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "老师禁止",
+		"chinese": "giáo viên cấm",
 		"english": "the teacher prohibits",
 		"soundmark": "/ðə/ /'titʃɚ/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "说话",
+		"chinese": "nói chuyện",
 		"english": "to talk",
 		"soundmark": "/tə/ /tɔk/"
 	},
 	{
-		"chinese": "笑",
+		"chinese": "cười",
 		"english": "to laugh",
 		"soundmark": "/tə/ /læf/"
 	},
 	{
-		"chinese": "或者",
+		"chinese": "hoặc",
 		"english": "or",
 		"soundmark": "/ɔr/"
 	},
 	{
-		"chinese": "说话或者笑",
+		"chinese": "nói chuyện hoặc cười",
 		"english": "to talk or to laugh",
 		"soundmark": "/tə/ /tɔk/ /ɔr/ /tə/ /læf/"
 	},
 	{
-		"chinese": "说笑(ing形式)",
+		"chinese": "việc nói chuyện hoặc cười đùa",
 		"english": "talking or laughing",
 		"soundmark": "/'tɔkɪŋ/ /ɔr/ /'læfɪŋ/"
 	},
 	{
-		"chinese": "测验",
+		"chinese": "bài kiểm tra",
 		"english": "test",
 		"soundmark": "/tɛst/"
 	},
 	{
-		"chinese": "在......期间",
+		"chinese": "trong lúc",
 		"english": "during",
 		"soundmark": "/'dʊrɪŋ/"
 	},
 	{
-		"chinese": "在这个测验期间",
+		"chinese": "trong lúc làm bài kiểm tra",
 		"english": "during the test",
 		"soundmark": "/'dʊrɪŋ/ /ðə/ /tɛst/"
 	},
 	{
-		"chinese": "在这个测验期间说笑(ing形式)",
+		"chinese": "việc nói chuyện hoặc cười đùa trong giờ kiểm tra",
 		"english": "talking or laughing during the test",
 		"soundmark": "/'tɔkɪŋ/ /ɔr/ /'læfɪŋ/ /'dʊrɪŋ/ /ðə/ /tɛst/"
 	},
 	{
-		"chinese": "老师禁止",
+		"chinese": "giáo viên cấm",
 		"english": "the teacher prohibits",
 		"soundmark": "/ðə/ /'titʃɚ/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "老师禁止在这个测验期间说笑",
+		"chinese": "Giáo viên cấm nói chuyện hoặc cười đùa trong giờ kiểm tra",
 		"english": "the teacher prohibits talking or laughing during the test",
 		"soundmark": "/ðə/ /'titʃɚ/ /prəˈhɪbɪts/ /'tɔkɪŋ/ /ɔr/ /'læfɪŋ/ /'dʊrɪŋ/ /ðə/ /tɛst/"
 	},
 	{
-		"chinese": "禁止",
+		"chinese": "cấm",
 		"english": "to prohibit",
 		"soundmark": "/tə/ /prəˈhɪbɪt/"
 	},
 	{
-		"chinese": "学校",
+		"chinese": "nhà trường",
 		"english": "the school",
 		"soundmark": "/ðə/ /skul/"
 	},
 	{
-		"chinese": "学校禁止",
+		"chinese": "nhà trường cấm",
 		"english": "the school prohibits",
 		"soundmark": "/ðə/ /skul/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "吃",
+		"chinese": "ăn",
 		"english": "to eat",
 		"soundmark": "/tə/ /it/"
 	},
 	{
-		"chinese": "喝",
+		"chinese": "uống",
 		"english": "to drink",
 		"soundmark": "/tə/ /drɪŋk/"
 	},
 	{
-		"chinese": "吃或者喝",
+		"chinese": "ăn hoặc uống",
 		"english": "to eat or to drink",
 		"soundmark": "/tə/ /it/ /ɔr/ /tə/ /drɪŋk/"
 	},
 	{
-		"chinese": "吃喝(ing形式)",
+		"chinese": "việc ăn uống",
 		"english": "eating or drinking",
 		"soundmark": "/'itɪŋ/ /ɔr/ /'drɪŋkɪŋ/"
 	},
 	{
-		"chinese": "课程",
+		"chinese": "lớp học",
 		"english": "class",
 		"soundmark": "/klæs/"
 	},
 	{
-		"chinese": "房间",
+		"chinese": "căn phòng",
 		"english": "room",
 		"soundmark": "/rum/"
 	},
 	{
-		"chinese": "教室",
+		"chinese": "phòng học",
 		"english": "classroom",
 		"soundmark": "/'klæsrum/"
 	},
 	{
-		"chinese": "在教室里",
+		"chinese": "trong phòng học",
 		"english": "in the classroom",
 		"soundmark": "/ɪn/ /ðə/ /'klæsrum/"
 	},
 	{
-		"chinese": "在教室里吃喝(ing形式)",
+		"chinese": "việc ăn uống trong phòng học",
 		"english": "eating or drinking in the classroom",
 		"soundmark": "/'itɪŋ/ /ɔr/ /'drɪŋkɪŋ/ /ɪn/ /ðə/ /'klæsrum/"
 	},
 	{
-		"chinese": "学校禁止",
+		"chinese": "nhà trường cấm",
 		"english": "the school prohibits",
 		"soundmark": "/ðə/ /skul/ /prəˈhɪbɪts/"
 	},
 	{
-		"chinese": "学校禁止在教室里吃喝",
+		"chinese": "Nhà trường cấm ăn uống trong phòng học",
 		"english": "the school prohibits eating or drinking in the classroom",
 		"soundmark": "/ðə/ /skul/ /prəˈhɪbɪts/ /'itɪŋ/ /ɔr/ /'drɪŋkɪŋ/ /ɪn/ /ðə/ /'klæsrum/"
 	}

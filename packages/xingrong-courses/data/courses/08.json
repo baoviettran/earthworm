@@ -1,1101 +1,1101 @@
 [
 	{
-		"chinese": "我想要",
+		"chinese": "tôi muốn",
 		"english": "I want",
 		"soundmark": "/aɪ/ /wɑnt/"
 	},
 	{
-		"chinese": "待着；留下",
+		"chinese": "ở lại",
 		"english": "to stay",
 		"soundmark": "/tə/ /ste/"
 	},
 	{
-		"chinese": "我想要待着",
+		"chinese": "tôi muốn ở lại",
 		"english": "I want to stay",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /ste/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "我想要待在这里",
+		"chinese": "tôi muốn ở lại đây",
 		"english": "I want to stay here",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我想要和你一起待在这里",
+		"chinese": "tôi muốn ở lại đây với bạn",
 		"english": "I want to stay here with you",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "我不想和你一起待在这里",
+		"chinese": "tôi không muốn ở lại đây với bạn",
 		"english": "I don't want to stay here with you",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "计划；打算",
+		"chinese": "dự định",
 		"english": "plan",
 		"soundmark": "/plæn/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "我打算待在这里",
+		"chinese": "tôi dự định ở lại đây",
 		"english": "I plan to stay here",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我打算和你一起待在这里",
+		"chinese": "tôi dự định ở lại đây với bạn",
 		"english": "I plan to stay here with you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "我不打算和你一起待在这里",
+		"chinese": "tôi không dự định ở lại đây với bạn",
 		"english": "I don't plan to stay here with you",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "想要知道",
+		"chinese": "muốn biết",
 		"english": "want to know",
 		"soundmark": "/wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "他们想要知道",
+		"chinese": "họ muốn biết",
 		"english": "they want to know",
 		"soundmark": "/ðe/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "只是；仅仅",
+		"chinese": "chỉ",
 		"english": "just",
 		"soundmark": "/dʒʌst/"
 	},
 	{
-		"chinese": "他们只是想要知道",
+		"chinese": "họ chỉ muốn biết",
 		"english": "they just want to know",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "他们只是想要知道是否我打算和你一起待在这里",
+		"chinese": "họ chỉ muốn biết liệu tôi có dự định ở lại đây với bạn không",
 		"english": "they just want to know if I plan to stay here with you",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ɪf/ /aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "原因",
+		"chinese": "lý do",
 		"english": "the reason",
 		"soundmark": "/ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "他们只是想要知道原因",
+		"chinese": "họ chỉ muốn biết lý do",
 		"english": "they just want to know the reason",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "他们只是想要知道原因为什么我不打算和你一起待在这里",
+		"chinese": "họ chỉ muốn biết lý do tại sao tôi không dự định ở lại đây với bạn",
 		"english": "they just want to know the reason why I don't plan to stay here with you",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ðə/ /ˈrizən/ /waɪ/ /aɪ/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "你打算",
+		"chinese": "bạn dự định",
 		"english": "you plan",
 		"soundmark": "/ju/ /plæn/"
 	},
 	{
-		"chinese": "你打算待在这里",
+		"chinese": "bạn dự định ở lại đây",
 		"english": "you plan to stay here",
 		"soundmark": "/ju/ /plæn/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和我一起",
+		"chinese": "với tôi",
 		"english": "with me",
 		"soundmark": "/wɪð/ /mi/"
 	},
 	{
-		"chinese": "你打算和我一起待在这里",
+		"chinese": "bạn dự định ở lại đây với tôi",
 		"english": "you plan to stay here with me",
 		"soundmark": "/ju/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /mi/"
 	},
 	{
-		"chinese": "你不打算和我一起待在这里",
+		"chinese": "bạn không dự định ở lại đây với tôi",
 		"english": "you don't plan to stay here with me",
 		"soundmark": "/ju/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /mi/"
 	},
 	{
-		"chinese": "和他一起",
+		"chinese": "với anh ấy",
 		"english": "with him",
 		"soundmark": "/wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "你打算和他一起待在这里",
+		"chinese": "bạn dự định ở lại đây với anh ấy",
 		"english": "you plan to stay here with him",
 		"soundmark": "/ju/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "你不打算和他一起待在这里",
+		"chinese": "bạn không dự định ở lại đây với anh ấy",
 		"english": "you don't plan to stay here with him",
 		"soundmark": "/ju/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "我们",
+		"chinese": "chúng tôi",
 		"english": "we",
 		"soundmark": "/wi/"
 	},
 	{
-		"chinese": "我们打算和他一起待在这里",
+		"chinese": "chúng tôi dự định ở lại đây với anh ấy",
 		"english": "we plan to stay here with him",
 		"soundmark": "/wi/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "我们不打算和他一起待在这里",
+		"chinese": "chúng tôi không dự định ở lại đây với anh ấy",
 		"english": "we don't plan to stay here with him",
 		"soundmark": "/wi/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "他们打算和他一起待在这里",
+		"chinese": "họ dự định ở lại đây với anh ấy",
 		"english": "they plan to stay here with him",
 		"soundmark": "/ðe/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "他们不打算和他一起待在这里",
+		"chinese": "họ không dự định ở lại đây với anh ấy",
 		"english": "they don't plan to stay here with him",
 		"soundmark": "/ðe/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/ /him/"
 	},
 	{
-		"chinese": "和我们一起",
+		"chinese": "với chúng tôi",
 		"english": "with us",
 		"soundmark": "/wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "他们打算和我们一起待在这里",
+		"chinese": "họ dự định ở lại đây với chúng tôi",
 		"english": "they plan to stay here with us",
 		"soundmark": "/ðe/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "他们不打算和我们一起待在这里",
+		"chinese": "họ không dự định ở lại đây với chúng tôi",
 		"english": "they don't plan to stay here with us",
 		"soundmark": "/ðe/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "他打算",
+		"chinese": "anh ấy dự định",
 		"english": "he plans",
 		"soundmark": "/hi/ /plænz/"
 	},
 	{
-		"chinese": "他打算和我们一起待在这里",
+		"chinese": "anh ấy dự định ở lại đây với chúng tôi",
 		"english": "he plans to stay here with us",
 		"soundmark": "/hi/ /plænz/ /tə/ /ste/ /hɪr/ /wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "他不打算和我们一起待在这里",
+		"chinese": "anh ấy không dự định ở lại đây với chúng tôi",
 		"english": "he doesn't plan to stay here with us",
 		"soundmark": "/hi/ /ˈdʌznt/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "和他们一起",
+		"chinese": "với họ",
 		"english": "with them",
 		"soundmark": "/wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "他打算和他们一起待在这里",
+		"chinese": "anh ấy dự định ở lại đây với họ",
 		"english": "he plans to stay here with them",
 		"soundmark": "/hi/ /plænz/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "他不打算和他们一起待在这里",
+		"chinese": "anh ấy không dự định ở lại đây với họ",
 		"english": "he doesn't plan to stay here with them",
 		"soundmark": "/hi/ /ˈdʌznt/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "她打算",
+		"chinese": "cô ấy dự định",
 		"english": "she plans",
 		"soundmark": "/ʃi/ /plænz/"
 	},
 	{
-		"chinese": "她打算和他们一起待在这里",
+		"chinese": "cô ấy dự định ở lại đây với họ",
 		"english": "she plans to stay here with them",
 		"soundmark": "/ʃi/ /plænz/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "她不打算和他们一起待在这里",
+		"chinese": "cô ấy không dự định ở lại đây với họ",
 		"english": "she doesn't plan to stay here with them",
 		"soundmark": "/ʃi/ /ˈdʌznt/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "星荣打算",
+		"chinese": "Xingrong dự định",
 		"english": "Xingrong plans",
 		"soundmark": "/plænz/"
 	},
 	{
-		"chinese": "星荣打算和小月亮待在这里",
+		"chinese": "Xingrong dự định ở lại đây với Xiaoyueliang",
 		"english": "Xingrong plans to stay here with Xiaoyueliang",
 		"soundmark": "/plænz/ /tə/ /ste/ /hɪr/ /wɪð/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "我想要离开",
+		"chinese": "tôi muốn rời đi",
 		"english": "I want to leave",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /liv/"
 	},
 	{
-		"chinese": "我不想离开",
+		"chinese": "tôi không muốn rời đi",
 		"english": "I don't want to leave",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /tə/ /liv/"
 	},
 	{
-		"chinese": "打算；计划",
+		"chinese": "dự định",
 		"english": "plan",
 		"soundmark": "/plæn/"
 	},
 	{
-		"chinese": "我打算离开",
+		"chinese": "tôi dự định rời đi",
 		"english": "I plan to leave",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /liv/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "我打算离开这里",
+		"chinese": "tôi dự định rời khỏi đây",
 		"english": "I plan to leave here",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /liv/ /hɪr/"
 	},
 	{
-		"chinese": "明天",
+		"chinese": "ngày mai",
 		"english": "tomorrow",
 		"soundmark": "/tə'mɔro/"
 	},
 	{
-		"chinese": "我打算明天离开这里",
+		"chinese": "tôi dự định rời khỏi đây vào ngày mai",
 		"english": "I plan to leave here tomorrow",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /liv/ /hɪr/ /tə'mɔro/"
 	},
 	{
-		"chinese": "晚上",
+		"chinese": "buổi tối",
 		"english": "night",
 		"soundmark": "/naɪt/"
 	},
 	{
-		"chinese": "我打算明天晚上离开这里",
+		"chinese": "tôi dự định rời khỏi đây vào tối mai",
 		"english": "I plan to leave here tomorrow night",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /liv/ /hɪr/ /tə'mɔro/ /naɪt/"
 	},
 	{
-		"chinese": "我不打算明天晚上离开这里",
+		"chinese": "tôi không dự định rời khỏi đây vào tối mai",
 		"english": "I don't plan to leave here tomorrow night",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /liv/ /hɪr/ /tə'mɔro/ /naɪt/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "这座城市",
+		"chinese": "thành phố này",
 		"english": "the city",
 		"soundmark": "/ðə/ /'sɪti/"
 	},
 	{
-		"chinese": "离开这座城市",
+		"chinese": "rời khỏi thành phố này",
 		"english": "to leave the city",
 		"soundmark": "/tə/ /liv/ /ðə/ /'sɪti/"
 	},
 	{
-		"chinese": "你打算",
+		"chinese": "bạn dự định",
 		"english": "you plan",
 		"soundmark": "/ju/ /plæn/"
 	},
 	{
-		"chinese": "你打算离开这座城市",
+		"chinese": "bạn dự định rời khỏi thành phố này",
 		"english": "you plan to leave the city",
 		"soundmark": "/ju/ /plæn/ /tə/ /liv/ /ðə/ /'sɪti/"
 	},
 	{
-		"chinese": "下一个",
+		"chinese": "tới",
 		"english": "next",
 		"soundmark": "/nɛkst/"
 	},
 	{
-		"chinese": "周；星期",
+		"chinese": "tuần",
 		"english": "week",
 		"soundmark": "/wik/"
 	},
 	{
-		"chinese": "下周",
+		"chinese": "tuần sau",
 		"english": "next week",
 		"soundmark": "/nɛkst/ /wik/"
 	},
 	{
-		"chinese": "你打算下周离开这座城市",
+		"chinese": "bạn dự định rời khỏi thành phố này vào tuần tới",
 		"english": "you plan to leave the city next week",
 		"soundmark": "/ju/ /plæn/ /tə/ /liv/ /ðə/ /'sɪti/ /nɛkst/ /wik/"
 	},
 	{
-		"chinese": "你不打算下周离开这座城市",
+		"chinese": "bạn không dự định rời khỏi thành phố này vào tuần tới",
 		"english": "you don't plan to leave the city next week",
 		"soundmark": "/ju/ /dont/ /plæn/ /tə/ /liv/ /ðə/ /'sɪti/ /nɛkst/ /wik/"
 	},
 	{
-		"chinese": "她打算",
+		"chinese": "cô ấy dự định",
 		"english": "she plans",
 		"soundmark": "/ʃi/ /plænz/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "这个国家",
+		"chinese": "đất nước này",
 		"english": "the country",
 		"soundmark": "/ðə/ /'kʌntri/"
 	},
 	{
-		"chinese": "离开这个国家",
+		"chinese": "rời khỏi đất nước này",
 		"english": "to leave the country",
 		"soundmark": "/tə/ /liv/ /ðə/ /'kʌntri/"
 	},
 	{
-		"chinese": "她打算离开这个国家",
+		"chinese": "cô ấy dự định rời khỏi đất nước này",
 		"english": "she plans to leave the country",
 		"soundmark": "/ʃi/ /plænz/ /tə/ /liv/ /ðə/ /'kʌntri/"
 	},
 	{
-		"chinese": "下一个",
+		"chinese": "tới",
 		"english": "next",
 		"soundmark": "/nɛkst/"
 	},
 	{
-		"chinese": "月",
+		"chinese": "tháng",
 		"english": "month",
 		"soundmark": "/mʌnθ/"
 	},
 	{
-		"chinese": "下个月",
+		"chinese": "tháng tới",
 		"english": "next month",
 		"soundmark": "/nɛkst/ /mʌnθ/"
 	},
 	{
-		"chinese": "她打算下个月离开这个国家",
+		"chinese": "cô ấy dự định rời khỏi đất nước này vào tháng tới",
 		"english": "she plans to leave the country next month",
 		"soundmark": "/ʃi/ /plænz/ /tə/ /liv/ /ðə/ /'kʌntri/ /nɛkst/ /mʌnθ/"
 	},
 	{
-		"chinese": "她不打算下个月离开这个国家",
+		"chinese": "cô ấy không dự định rời khỏi đất nước này vào tháng tới",
 		"english": "she doesn't plan to leave the country next month",
 		"soundmark": "/ʃi/ /ˈdʌznt/ /plæn/ /tə/ /liv/ /ðə/ /'kʌntri/ /nɛkst/ /mʌnθ/"
 	},
 	{
-		"chinese": "我们打算",
+		"chinese": "chúng tôi dự định",
 		"english": "we plan",
 		"soundmark": "/wi/ /plæn/"
 	},
 	{
-		"chinese": "离开这里",
+		"chinese": "rời khỏi đây",
 		"english": "to leave here",
 		"soundmark": "/tə/ /liv/ /hɪr/"
 	},
 	{
-		"chinese": "我们打算离开这里",
+		"chinese": "chúng tôi dự định rời khỏi đây",
 		"english": "we plan to leave here",
 		"soundmark": "/wi/ /plæn/ /tə/ /liv/ /hɪr/"
 	},
 	{
-		"chinese": "我们不打算离开这里",
+		"chinese": "chúng tôi không dự định rời khỏi đây",
 		"english": "we don't plan to leave here",
 		"soundmark": "/wi/ /dont/ /plæn/ /tə/ /liv/ /hɪr/"
 	},
 	{
-		"chinese": "早点",
+		"chinese": "sớm",
 		"english": "early",
 		"soundmark": "/ˈɚli/"
 	},
 	{
-		"chinese": "我们打算早点离开这里",
+		"chinese": "chúng tôi dự định rời khỏi đây sớm",
 		"english": "we plan to leave here early",
 		"soundmark": "/wi/ /plæn/ /tə/ /liv/ /hɪr/ /ˈɚli/"
 	},
 	{
-		"chinese": "可能",
+		"chinese": "có thể",
 		"english": "possible",
 		"soundmark": "/'pɑsəbl/"
 	},
 	{
-		"chinese": "尽早；尽可能地早",
+		"chinese": "càng sớm càng tốt",
 		"english": "as early as possible",
 		"soundmark": "/əz/ /ˈɚli/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "我们打算尽早离开这里",
+		"chinese": "chúng tôi dự định rời khỏi đây càng sớm càng tốt",
 		"english": "we plan to leave here as early as possible",
 		"soundmark": "/wi/ /plæn/ /tə/ /liv/ /hɪr/ /əz/ /ˈɚli/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "支付",
+		"chinese": "trả tiền",
 		"english": "to pay",
 		"soundmark": "/tə/ /pe/"
 	},
 	{
-		"chinese": "账单",
+		"chinese": "hóa đơn",
 		"english": "the bill",
 		"soundmark": "/ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付账单",
+		"chinese": "thanh toán hóa đơn",
 		"english": "to pay the bill",
 		"soundmark": "/tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "我需要支付账单",
+		"chinese": "tôi cần thanh toán hóa đơn",
 		"english": "I need to pay the bill",
 		"soundmark": "/aɪ/ /nid/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我不需要支付账单",
+		"chinese": "tôi không cần thanh toán hóa đơn",
 		"english": "I don't need to pay the bill",
 		"soundmark": "/aɪ/ /dont/ /nid/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "我打算支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn",
 		"english": "I plan to pay the bill",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为你",
+		"chinese": "cho bạn",
 		"english": "for you",
 		"soundmark": "/fɝ/ /ju/"
 	},
 	{
-		"chinese": "我打算为你支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn cho bạn",
 		"english": "I plan to pay the bill for you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ju/"
 	},
 	{
-		"chinese": "我不打算为你支付账单",
+		"chinese": "tôi không dự định thanh toán hóa đơn cho bạn",
 		"english": "I don't plan to pay the bill for you",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ju/"
 	},
 	{
-		"chinese": "你打算支付账单",
+		"chinese": "bạn dự định thanh toán hóa đơn",
 		"english": "you plan to pay the bill",
 		"soundmark": "/ju/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为我",
+		"chinese": "cho tôi",
 		"english": "for me",
 		"soundmark": "/fɝ/ /mi/"
 	},
 	{
-		"chinese": "你打算为我支付账单",
+		"chinese": "bạn dự định thanh toán hóa đơn cho tôi",
 		"english": "you plan to pay the bill for me",
 		"soundmark": "/ju/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "你不打算为我支付账单",
+		"chinese": "bạn không dự định thanh toán hóa đơn cho tôi",
 		"english": "you don't plan to pay the bill for me",
 		"soundmark": "/ju/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "我想要",
+		"chinese": "tôi muốn",
 		"english": "I want",
 		"soundmark": "/aɪ/ /wɑnt/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我想要知道",
+		"chinese": "Tôi muốn biết",
 		"english": "I want to know",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我想要知道是否你打算为我支付账单",
+		"chinese": "tôi muốn biết liệu bạn có dự định thanh toán hóa đơn cho tôi không",
 		"english": "I want to know if you plan to pay the bill for me",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /ɪf/ /ju/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "他打算",
+		"chinese": "anh ấy dự định",
 		"english": "he plans",
 		"soundmark": "/hi/ /plænz/"
 	},
 	{
-		"chinese": "他打算为我支付账单",
+		"chinese": "anh ấy dự định thanh toán hóa đơn cho tôi",
 		"english": "he plans to pay the bill for me",
 		"soundmark": "/hi/ /plænz/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "他不打算为我支付账单",
+		"chinese": "anh ấy không dự định thanh toán hóa đơn cho tôi",
 		"english": "he doesn't plan to pay the bill for me",
 		"soundmark": "/hi/ /ˈdʌznt/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "为他",
+		"chinese": "cho anh ấy",
 		"english": "for him",
 		"soundmark": "/fɝ/ /hɪm/"
 	},
 	{
-		"chinese": "我打算为他支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn cho anh ấy",
 		"english": "I plan to pay the bill for him",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/"
 	},
 	{
-		"chinese": "我不打算为他支付账单",
+		"chinese": "tôi không dự định thanh toán hóa đơn cho anh ấy",
 		"english": "I don't plan to pay the bill for him",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "这件事是重要的",
+		"chinese": "điều đó quan trọng",
 		"english": "it is important",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "这件事是非常重要的",
+		"chinese": "điều đó rất quan trọng",
 		"english": "it is very important",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "因为这件事是非常重要的",
+		"chinese": "vì điều đó rất quan trọng",
 		"english": "because it is very important",
 		"soundmark": "/bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我打算为他支付账单因为这件事是非常重要的",
+		"chinese": "tôi dự định thanh toán hóa đơn cho anh ấy vì điều đó rất quan trọng",
 		"english": "I plan to pay the bill for him because it is very important",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我需要做这件事",
+		"chinese": "tôi cần làm việc này",
 		"english": "I need to do it",
 		"soundmark": "/aɪ/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "而且",
+		"chinese": "và",
 		"english": "and",
 		"soundmark": "/ənd/"
 	},
 	{
-		"chinese": "而且我需要做这件事",
+		"chinese": "và tôi cần làm việc đó",
 		"english": "and I need to do it",
 		"soundmark": "/ənd/ /aɪ/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我打算为他支付账单因为这件事是非常重要的而且我需要做这件事",
+		"chinese": "tôi dự định thanh toán hóa đơn cho anh ấy vì điều đó rất quan trọng và tôi cần làm việc đó",
 		"english": "I plan to pay the bill for him because it is very important and I need to do it",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /ənd/ /aɪ/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "为她",
+		"chinese": "cho cô ấy",
 		"english": "for her",
 		"soundmark": "/fɝ/ /hɚ/"
 	},
 	{
-		"chinese": "他打算为她支付账单",
+		"chinese": "anh ấy dự định thanh toán hóa đơn cho cô ấy",
 		"english": "he plans to pay the bill for her",
 		"soundmark": "/hi/ /plænz/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɚ/"
 	},
 	{
-		"chinese": "他不打算为她支付账单",
+		"chinese": "anh ấy không dự định thanh toán hóa đơn cho cô ấy",
 		"english": "he doesn't plan to pay the bill for her",
 		"soundmark": "/hi/ /ˈdʌznt/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɚ/"
 	},
 	{
-		"chinese": "我们打算",
+		"chinese": "chúng tôi dự định",
 		"english": "we plan",
 		"soundmark": "/wi/ /plæn/"
 	},
 	{
-		"chinese": "我们打算为她支付账单",
+		"chinese": "chúng tôi dự định thanh toán hóa đơn cho cô ấy",
 		"english": "we plan to pay the bill for her",
 		"soundmark": "/wi/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɚ/"
 	},
 	{
-		"chinese": "我们不打算为她支付账单",
+		"chinese": "chúng tôi không dự định thanh toán hóa đơn cho cô ấy",
 		"english": "we don't plan to pay the bill for her",
 		"soundmark": "/wi/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɚ/"
 	},
 	{
-		"chinese": "为他们",
+		"chinese": "cho họ",
 		"english": "for them",
 		"soundmark": "/fɝ/ /ðəm/"
 	},
 	{
-		"chinese": "我们打算为他们支付账单",
+		"chinese": "chúng tôi dự định thanh toán hóa đơn cho họ",
 		"english": "we plan to pay the bill for them",
 		"soundmark": "/wi/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ðəm/"
 	},
 	{
-		"chinese": "我们不打算为他们支付账单",
+		"chinese": "chúng tôi không dự định thanh toán hóa đơn cho họ",
 		"english": "we don't plan to pay the bill for them",
 		"soundmark": "/wi/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ðəm/"
 	},
 	{
-		"chinese": "旅行",
+		"chinese": "đi du lịch",
 		"english": "to travel",
 		"soundmark": "/tə/ /'trævl/"
 	},
 	{
-		"chinese": "世界",
+		"chinese": "thế giới",
 		"english": "the world",
 		"soundmark": "/ðə/ /wɝld/"
 	},
 	{
-		"chinese": "周游世界",
+		"chinese": "du lịch vòng quanh thế giới",
 		"english": "to travel the world",
 		"soundmark": "/tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "我打算周游世界",
+		"chinese": "tôi dự định du lịch vòng quanh thế giới",
 		"english": "I plan to travel the world",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我打算和你一起周游世界",
+		"chinese": "tôi dự định du lịch vòng quanh thế giới cùng bạn",
 		"english": "I plan to travel the world with you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "下一个",
+		"chinese": "tới",
 		"english": "next",
 		"soundmark": "/nɛkst/"
 	},
 	{
-		"chinese": "年",
+		"chinese": "năm",
 		"english": "year",
 		"soundmark": "/jɪr/"
 	},
 	{
-		"chinese": "明年",
+		"chinese": "năm tới",
 		"english": "next year",
 		"soundmark": "/nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "我打算明年和你一起周游世界",
+		"chinese": "tôi dự định du lịch vòng quanh thế giới cùng bạn vào năm tới",
 		"english": "I plan to travel the world with you next year",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /ju/ /nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "我不打算明年和你一起周游世界",
+		"chinese": "tôi không dự định du lịch vòng quanh thế giới cùng bạn vào năm tới",
 		"english": "I don't plan to travel the world with you next year",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /ju/ /nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "和我一起",
+		"chinese": "với tôi",
 		"english": "with me",
 		"soundmark": "/wɪð/ /mi/"
 	},
 	{
-		"chinese": "你打算明年和我一起周游世界",
+		"chinese": "bạn dự định du lịch vòng quanh thế giới cùng tôi vào năm tới",
 		"english": "you plan to travel the world with me next year",
 		"soundmark": "/ju/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /mi/ /nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "你不打算明年和我一起周游世界",
+		"chinese": "bạn không dự định du lịch vòng quanh thế giới cùng tôi vào năm tới",
 		"english": "you don't plan to travel the world with me next year",
 		"soundmark": "/ju/ /dont/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /mi/ /nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "他打算",
+		"chinese": "anh ấy dự định",
 		"english": "he plans",
 		"soundmark": "/hi/ /plænz/"
 	},
 	{
-		"chinese": "和她一起",
+		"chinese": "cùng cô ấy",
 		"english": "with her",
 		"soundmark": "/wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "他打算明年和她一起周游世界",
+		"chinese": "anh ấy dự định du lịch vòng quanh thế giới cùng cô ấy vào năm tới",
 		"english": "he plans to travel the world with her next year",
 		"soundmark": "/hi/ /plænz/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/ /nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "他不打算明年和她一起周游世界",
+		"chinese": "anh ấy không dự định du lịch vòng quanh thế giới cùng cô ấy vào năm tới",
 		"english": "he doesn't plan to travel the world with her next year",
 		"soundmark": "/hi/ /ˈdʌznt/ /plæn/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/ /nɛkst/ /jɪr/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "愿意；委婉地想要",
+		"chinese": "muốn (lịch sự)",
 		"english": "would like",
 		"soundmark": "/wʊd/ /laɪk/"
 	},
 	{
-		"chinese": "待着；留下",
+		"chinese": "ở lại",
 		"english": "to stay",
 		"soundmark": "/tə/ /ste/"
 	},
 	{
-		"chinese": "待在这里",
+		"chinese": "ở lại đây",
 		"english": "to stay here",
 		"soundmark": "/tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "我愿意待在这里",
+		"chinese": "tôi muốn ở lại đây",
 		"english": "I would like to stay here",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我愿意和你一起待在这里",
+		"chinese": "tôi muốn ở lại đây cùng bạn",
 		"english": "I would like to stay here with you",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "我不愿意和你一起待在这里",
+		"chinese": "tôi không muốn ở lại đây cùng bạn",
 		"english": "I would not like to stay here with you",
 		"soundmark": "/aɪ/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "和我一起",
+		"chinese": "với tôi",
 		"english": "with me",
 		"soundmark": "/wɪð/ /mi/"
 	},
 	{
-		"chinese": "你愿意和我一起待在这里",
+		"chinese": "bạn muốn ở lại đây cùng tôi",
 		"english": "you would like to stay here with me",
 		"soundmark": "/ju/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /mi/"
 	},
 	{
-		"chinese": "你不愿意和我一起待在这里",
+		"chinese": "bạn không muốn ở lại đây cùng tôi",
 		"english": "you would not like to stay here with me",
 		"soundmark": "/ju/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /mi/"
 	},
 	{
-		"chinese": "和他一起",
+		"chinese": "với anh ấy",
 		"english": "with him",
 		"soundmark": "/wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "你愿意和他一起待在这里",
+		"chinese": "bạn muốn ở lại đây cùng anh ấy",
 		"english": "you would like to stay here with him",
 		"soundmark": "/ju/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "你不愿意和他一起待在这里",
+		"chinese": "bạn không muốn ở lại đây cùng anh ấy",
 		"english": "you would not like to stay here with him",
 		"soundmark": "/ju/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "我们愿意和他一起待在这里",
+		"chinese": "chúng tôi muốn ở lại đây cùng anh ấy",
 		"english": "we would like to stay here with him",
 		"soundmark": "/wi/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "我们不愿意和他一起待在这里",
+		"chinese": "chúng tôi không muốn ở lại đây cùng anh ấy",
 		"english": "we would not like to stay here with him",
 		"soundmark": "/wi/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "和她一起",
+		"chinese": "cùng cô ấy",
 		"english": "with her",
 		"soundmark": "/wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我们愿意和她一起待在这里",
+		"chinese": "chúng tôi muốn ở lại đây cùng cô ấy",
 		"english": "we would like to stay here with her",
 		"soundmark": "/wi/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我们不愿意和她一起待在这里",
+		"chinese": "chúng tôi không muốn ở lại đây cùng cô ấy",
 		"english": "we would not like to stay here with her",
 		"soundmark": "/wi/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "和他们一起",
+		"chinese": "với họ",
 		"english": "with them",
 		"soundmark": "/wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "我们愿意和他们一起待在这里",
+		"chinese": "chúng tôi muốn ở lại đây cùng họ",
 		"english": "we would like to stay here with them",
 		"soundmark": "/wi/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "我们不愿意和他们一起待在这里",
+		"chinese": "chúng tôi không muốn ở lại đây cùng họ",
 		"english": "we would not like to stay here with them",
 		"soundmark": "/wi/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
 	},
 	{
-		"chinese": "他们愿意和她一起待在这里",
+		"chinese": "họ muốn ở lại đây cùng cô ấy",
 		"english": "they would like to stay here with her",
 		"soundmark": "/ðe/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "他们不愿意和她一起待在这里",
+		"chinese": "họ không muốn ở lại đây cùng cô ấy",
 		"english": "they would not like to stay here with her",
 		"soundmark": "/ðe/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "和我们一起",
+		"chinese": "với chúng tôi",
 		"english": "with us",
 		"soundmark": "/wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "他们愿意和我们一起待在这里",
+		"chinese": "họ muốn ở lại đây cùng chúng tôi",
 		"english": "they would like to stay here with us",
 		"soundmark": "/ðe/ /wʊd/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "他们不愿意和我们一起待在这里",
+		"chinese": "họ không muốn ở lại đây cùng chúng tôi",
 		"english": "they would not like to stay here with us",
 		"soundmark": "/ðe/ /wʊd/ /nɑt/ /laɪk/ /tə/ /ste/ /hɪr/ /wɪð/ /ʌs/"
 	},
 	{
-		"chinese": "旅行",
+		"chinese": "đi du lịch",
 		"english": "to travel",
 		"soundmark": "/tə/ /'trævl/"
 	},
 	{
-		"chinese": "世界",
+		"chinese": "thế giới",
 		"english": "the world",
 		"soundmark": "/ðə/ /wɝld/"
 	},
 	{
-		"chinese": "环游世界",
+		"chinese": "đi vòng quanh thế giới",
 		"english": "to travel the world",
 		"soundmark": "/tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "我愿意环游世界",
+		"chinese": "tôi muốn đi vòng quanh thế giới",
 		"english": "I would like to travel the world",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "和她一起",
+		"chinese": "cùng cô ấy",
 		"english": "with her",
 		"soundmark": "/wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我愿意和她一起环游世界",
+		"chinese": "tôi muốn đi vòng quanh thế giới cùng cô ấy",
 		"english": "I would like to travel the world with her",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我不愿意和她一起环游世界",
+		"chinese": "tôi không muốn đi vòng quanh thế giới cùng cô ấy",
 		"english": "I would not like to travel the world with her",
 		"soundmark": "/aɪ/ /wʊd/ /nɑt/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "我打算待在这里",
+		"chinese": "tôi dự định ở lại đây",
 		"english": "I plan to stay here",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我打算和你一起待在这里",
+		"chinese": "tôi dự định ở lại đây với bạn",
 		"english": "I plan to stay here with you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "因为我打算和你一起待在这里",
+		"chinese": "vì tôi dự định ở lại đây cùng bạn",
 		"english": "because I plan to stay here with you",
 		"soundmark": "/bɪ'kɔz/ /aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "我不愿意和她一起环游世界因为我打算和你一起待在这里",
+		"chinese": "tôi không muốn đi vòng quanh thế giới cùng cô ấy vì tôi dự định ở lại đây cùng bạn",
 		"english": "I would not like to travel the world with her because I plan to stay here with you",
 		"soundmark": "/aɪ/ /wʊd/ /nɑt/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/ /bɪ'kɔz/ /aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "she",
 		"soundmark": "/ʃi/"
 	},
 	{
-		"chinese": "她愿意环游世界",
+		"chinese": "cô ấy muốn đi vòng quanh thế giới",
 		"english": "she would like to travel the world",
 		"soundmark": "/ʃi/ /wʊd/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "和他一起",
+		"chinese": "với anh ấy",
 		"english": "with him",
 		"soundmark": "/wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "她愿意和他一起环游世界",
+		"chinese": "cô ấy muốn đi vòng quanh thế giới cùng anh ấy",
 		"english": "she would like to travel the world with him",
 		"soundmark": "/ʃi/ /wʊd/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "她不愿意和他一起环游世界",
+		"chinese": "cô ấy không muốn đi vòng quanh thế giới cùng anh ấy",
 		"english": "she would not like to travel the world with him",
 		"soundmark": "/ʃi/ /wʊd/ /nɑt/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɪm/"
 	},
 	{
-		"chinese": "支付",
+		"chinese": "trả tiền",
 		"english": "to pay",
 		"soundmark": "/tə/ /pe/"
 	},
 	{
-		"chinese": "账单",
+		"chinese": "hóa đơn",
 		"english": "the bill",
 		"soundmark": "/ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付账单",
+		"chinese": "thanh toán hóa đơn",
 		"english": "to pay the bill",
 		"soundmark": "/tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我愿意支付账单",
+		"chinese": "tôi muốn thanh toán hóa đơn",
 		"english": "I would like to pay the bill",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为他们",
+		"chinese": "cho họ",
 		"english": "for them",
 		"soundmark": "/fɝ/ /ðəm/"
 	},
 	{
-		"chinese": "我愿意为他们支付账单",
+		"chinese": "tôi muốn thanh toán hóa đơn cho họ",
 		"english": "I would like to pay the bill for them",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ðəm/"
 	},
 	{
-		"chinese": "我不愿意为他们支付账单",
+		"chinese": "tôi không muốn thanh toán hóa đơn cho họ",
 		"english": "I would not like to pay the bill for them",
 		"soundmark": "/aɪ/ /wʊd/ /nɑt/ /laɪk/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ðəm/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "he",
 		"soundmark": "/hi/"
 	},
 	{
-		"chinese": "他愿意支付账单",
+		"chinese": "anh ấy muốn thanh toán hóa đơn",
 		"english": "he would like to pay the bill",
 		"soundmark": "/hi/ /wʊd/ /laɪk/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为我们",
+		"chinese": "cho chúng tôi",
 		"english": "for us",
 		"soundmark": "/fɝ/ /ʌs/"
 	},
 	{
-		"chinese": "他愿意为我们支付账单",
+		"chinese": "anh ấy muốn thanh toán hóa đơn cho chúng tôi",
 		"english": "he would like to pay the bill for us",
 		"soundmark": "/hi/ /wʊd/ /laɪk/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ʌs/"
 	},
 	{
-		"chinese": "他不愿意为我们支付账单",
+		"chinese": "anh ấy không muốn thanh toán hóa đơn cho chúng tôi",
 		"english": "he would not like to pay the bill for us",
 		"soundmark": "/hi/ /wʊd/ /nɑt/ /laɪk/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ʌs/"
 	}

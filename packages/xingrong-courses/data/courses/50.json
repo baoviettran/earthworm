@@ -1,781 +1,781 @@
 [
 	{
-		"chinese": "支付",
+		"chinese": "trả tiền",
 		"english": "to pay",
 		"soundmark": "/tə/ /pe/"
 	},
 	{
-		"chinese": "账单",
+		"chinese": "hóa đơn",
 		"english": "the bill",
 		"soundmark": "/ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付账单",
+		"chinese": "thanh toán hóa đơn",
 		"english": "to pay the bill",
 		"soundmark": "/tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我支付账单",
+		"chinese": "tôi thanh toán hóa đơn",
 		"english": "I pay the bill",
 		"soundmark": "/aɪ/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付(过去分词)",
+		"chinese": "thanh toán (quá khứ phân từ)",
 		"english": "paid",
 		"soundmark": "/ped/"
 	},
 	{
-		"chinese": "我(已经)支付了账单",
+		"chinese": "tôi đã thanh toán hóa đơn rồi",
 		"english": "I have paid the bill",
 		"soundmark": "/aɪ/ /hæv/ /ped/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "老师",
+		"chinese": "giáo viên",
 		"english": "teacher",
 		"soundmark": "/'titʃɚ/"
 	},
 	{
-		"chinese": "我是一名老师",
+		"chinese": "tôi là một giáo viên",
 		"english": "I am a teacher",
 		"soundmark": "/aɪ/ /æm/ /ə/ /'titʃɚ/"
 	},
 	{
-		"chinese": "我(已经)是一名老师了",
+		"chinese": "tôi đã làm giáo viên",
 		"english": "I have been a teacher",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /ə/ /'titʃɚ/"
 	},
 	{
-		"chinese": "年",
+		"chinese": "năm",
 		"english": "year",
 		"soundmark": "/jɪr/"
 	},
 	{
-		"chinese": "五年",
+		"chinese": "năm năm",
 		"english": "five years",
 		"soundmark": "/faɪv/ /jɪrz/"
 	},
 	{
-		"chinese": "我(已经)是一名老师五年了",
+		"chinese": "tôi đã làm giáo viên được năm năm rồi",
 		"english": "I have been a teacher for five years",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /ə/ /'titʃɚ/ /fɚ/ /faɪv/ /jɪrz/"
 	},
 	{
-		"chinese": "自从......以来",
+		"chinese": "kể từ",
 		"english": "since",
 		"soundmark": "/sɪns/"
 	},
 	{
-		"chinese": "我自从2019年(已经)是一名老师了",
+		"chinese": "tôi đã làm giáo viên kể từ năm 2019",
 		"english": "I have been a teacher since 2019",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /ə/ /'titʃɚ/ /sɪns/ /'twɛnti/ /ˌnaɪn'tin/"
 	},
 	{
-		"chinese": "医生",
+		"chinese": "bác sĩ",
 		"english": "doctor",
 		"soundmark": "/'dɑktɚ/"
 	},
 	{
-		"chinese": "他是一名医生",
+		"chinese": "anh ấy là bác sĩ",
 		"english": "he is a doctor",
 		"soundmark": "/hi/ /ɪz/ /ə/ /'dɑktɚ/"
 	},
 	{
-		"chinese": "他(已经)是一名医生了",
+		"chinese": "anh ấy đã làm bác sĩ",
 		"english": "he has been a doctor",
 		"soundmark": "/hi/ /hæz/ /bɪn/ /ə/ /'dɑktɚ/"
 	},
 	{
-		"chinese": "他(已经)是一名医生15年了",
+		"chinese": "anh ấy đã làm bác sĩ được mười lăm năm rồi",
 		"english": "he has been a doctor for fifteen years",
 		"soundmark": "/hi/ /hæz/ /bɪn/ /ə/ /'dɑktɚ/ /fɚ/ /ˌfɪfˈtin/ /jɪrz/"
 	},
 	{
-		"chinese": "生病的",
+		"chinese": "ốm",
 		"english": "sick",
 		"soundmark": "/sɪk/"
 	},
 	{
-		"chinese": "他是生病的",
+		"chinese": "anh ấy bị ốm",
 		"english": "he is sick",
 		"soundmark": "/hi/ /ɪz/ /sɪk/"
 	},
 	{
-		"chinese": "他(已经)生病了",
+		"chinese": "anh ấy đã bị ốm",
 		"english": "he has been sick",
 		"soundmark": "/hi/ /hæz/ /bɪn/ /sɪk/"
 	},
 	{
-		"chinese": "一星期",
+		"chinese": "một tuần",
 		"english": "a week",
 		"soundmark": "/ə/ /wik/"
 	},
 	{
-		"chinese": "他(已经)生病一星期了",
+		"chinese": "anh ấy đã bị ốm được một tuần rồi",
 		"english": "he has been sick for a week",
 		"soundmark": "/hi/ /hæz/ /bɪn/ /sɪk/ /fɚ/ /ə/ /wik/"
 	},
 	{
-		"chinese": "结婚",
+		"chinese": "kết hôn",
 		"english": "to marry",
 		"soundmark": "/tə/ /'mæri/"
 	},
 	{
-		"chinese": "结婚的",
+		"chinese": "đã kết hôn",
 		"english": "married",
 		"soundmark": "/ˈmærid/"
 	},
 	{
-		"chinese": "他们是结婚的",
+		"chinese": "họ đã kết hôn",
 		"english": "they are married",
 		"soundmark": "/ðe/ /ɚ/ /ˈmærid/"
 	},
 	{
-		"chinese": "他们(已经)结婚了",
+		"chinese": "họ đã kết hôn",
 		"english": "they have been married",
 		"soundmark": "/ðe/ /hæv/ /bɪn/ /ˈmærid/"
 	},
 	{
-		"chinese": "十年",
+		"chinese": "mười năm",
 		"english": "ten years",
 		"soundmark": "/tɛn/ /jɪrz/"
 	},
 	{
-		"chinese": "他们(已经)结婚十年了",
+		"chinese": "họ đã kết hôn được mười năm",
 		"english": "they have been married for ten years",
 		"soundmark": "/ðe/ /hæv/ /bɪn/ /ˈmærid/ /fɚ/ /tɛn/ /jɪrz/"
 	},
 	{
-		"chinese": "朋友",
+		"chinese": "bạn bè",
 		"english": "friend",
 		"soundmark": "/frɛnd/"
 	},
 	{
-		"chinese": "他们是朋友",
+		"chinese": "họ là bạn bè",
 		"english": "they are friends",
 		"soundmark": "/ðe/ /ɚ/ /frɛndz/"
 	},
 	{
-		"chinese": "他们(已经)是朋友了",
+		"chinese": "họ đã là bạn bè",
 		"english": "they have been friends",
 		"soundmark": "/ðe/ /hæv/ /bɪn/ /frɛndz/"
 	},
 	{
-		"chinese": "自从......以来",
+		"chinese": "kể từ",
 		"english": "since",
 		"soundmark": "/sɪns/"
 	},
 	{
-		"chinese": "幼儿园",
+		"chinese": "mẫu giáo",
 		"english": "kindergarten",
 		"soundmark": "/ˈkɪndɚɡɑrtn/"
 	},
 	{
-		"chinese": "自从幼儿园",
+		"chinese": "từ hồi mẫu giáo",
 		"english": "since kindergarten",
 		"soundmark": "/sɪns/ /ˈkɪndɚɡɑrtn/"
 	},
 	{
-		"chinese": "他们自从幼儿园(已经)是朋友了",
+		"chinese": "họ đã là bạn bè từ hồi mẫu giáo",
 		"english": "they have been friends since kindergarten",
 		"soundmark": "/ðe/ /hæv/ /bɪn/ /frɛndz/ /sɪns/ /ˈkɪndɚɡɑrtn/"
 	},
 	{
-		"chinese": "我们是朋友",
+		"chinese": "chúng tôi là bạn",
 		"english": "we are friends",
 		"soundmark": "/wi/ /ɚ/ /frɛndz/"
 	},
 	{
-		"chinese": "我们(已经)是朋友了",
+		"chinese": "chúng tôi đã là bạn bè",
 		"english": "we have been friends",
 		"soundmark": "/wi/ /hæv/ /bɪn/ /frɛndz/"
 	},
 	{
-		"chinese": "孩子",
+		"chinese": "đứa trẻ",
 		"english": "child",
 		"soundmark": "/tʃaɪld/"
 	},
 	{
-		"chinese": "童年",
+		"chinese": "thời thơ ấu",
 		"english": "childhood",
 		"soundmark": "/ˈtʃaɪldhʊd/"
 	},
 	{
-		"chinese": "自从......以来",
+		"chinese": "kể từ",
 		"english": "since",
 		"soundmark": "/sɪns/"
 	},
 	{
-		"chinese": "自从童年",
+		"chinese": "từ thời thơ ấu",
 		"english": "since childhood",
 		"soundmark": "/sɪns/ /ˈtʃaɪldhʊd/"
 	},
 	{
-		"chinese": "我们自从童年(已经)是朋友了",
+		"chinese": "chúng tôi đã là bạn bè từ thời thơ ấu",
 		"english": "we have been friends since childhood",
 		"soundmark": "/wi/ /hæv/ /bɪn/ /frɛndz/ /sɪns/ /ˈtʃaɪldhʊd/"
 	},
 	{
-		"chinese": "邻居",
+		"chinese": "hàng xóm",
 		"english": "neighbor",
 		"soundmark": "/ˈnebɚ/"
 	},
 	{
-		"chinese": "我们是邻居",
+		"chinese": "chúng tôi là hàng xóm",
 		"english": "we are neighbors",
 		"soundmark": "/wi/ /ɚ/ /ˈnebɚz/"
 	},
 	{
-		"chinese": "我们(已经)是邻居了",
+		"chinese": "chúng tôi đã là hàng xóm",
 		"english": "we have been neighbors",
 		"soundmark": "/wi/ /hæv/ /bɪn/ /ˈnebɚz/"
 	},
 	{
-		"chinese": "邻居",
+		"chinese": "hàng xóm",
 		"english": "neighbor",
 		"soundmark": "/ˈnebɚ/"
 	},
 	{
-		"chinese": "街区",
+		"chinese": "khu phố",
 		"english": "neighborhood",
 		"soundmark": "/ˈnebɚˌhʊd/"
 	},
 	{
-		"chinese": "这个街区",
+		"chinese": "khu phố này",
 		"english": "this neighborhood",
 		"soundmark": "/ðɪs/ /ˈnebɚˌhʊd/"
 	},
 	{
-		"chinese": "搬家",
+		"chinese": "chuyển nhà",
 		"english": "to move",
 		"soundmark": "/tə/ /muv/"
 	},
 	{
-		"chinese": "搬家(过去式)",
+		"chinese": "đã chuyển nhà",
 		"english": "moved",
 		"soundmark": "/muvd/"
 	},
 	{
-		"chinese": "我们搬家(过去式)",
+		"chinese": "chúng tôi đã chuyển nhà",
 		"english": "we moved",
 		"soundmark": "/wi/ /muvd/"
 	},
 	{
-		"chinese": "我们搬家到这个街区",
+		"chinese": "chúng tôi đã chuyển đến khu phố này",
 		"english": "we moved to this neighborhood",
 		"soundmark": "/wi/ /muvd/ /tə/ /ðɪs/ /ˈnebɚˌhʊd/"
 	},
 	{
-		"chinese": "自从......以来",
+		"chinese": "kể từ",
 		"english": "since",
 		"soundmark": "/sɪns/"
 	},
 	{
-		"chinese": "自从我们搬家到这个街区",
+		"chinese": "từ khi chúng tôi chuyển đến khu phố này",
 		"english": "since we moved to this neighborhood",
 		"soundmark": "/sɪns/ /wi/ /muvd/ /tə/ /ðɪs/ /ˈnebɚˌhʊd/"
 	},
 	{
-		"chinese": "两个都",
+		"chinese": "cả hai",
 		"english": "both",
 		"soundmark": "/boθ/"
 	},
 	{
-		"chinese": "自从我们两个都搬家到这个街区",
+		"chinese": "từ khi cả hai chúng tôi chuyển đến khu phố này",
 		"english": "since we both moved to this neighborhood",
 		"soundmark": "/sɪns/ /wi/ /boθ/ /muvd/ /tə/ /ðɪs/ /ˈnebɚˌhʊd/"
 	},
 	{
-		"chinese": "我们(已经)是邻居了",
+		"chinese": "chúng tôi đã là hàng xóm",
 		"english": "we have been neighbors",
 		"soundmark": "/wi/ /hæv/ /bɪn/ /ˈnebɚz/"
 	},
 	{
-		"chinese": "我们(已经)是邻居了自从我们两个都搬家到这个街区",
+		"chinese": "chúng tôi đã là hàng xóm từ khi cả hai chuyển đến khu phố này",
 		"english": "we have been neighbors since we both moved to this neighborhood",
 		"soundmark": "/wi/ /hæv/ /bɪn/ /ˈnebɚz/ /sɪns/ /wi/ /boθ/ /muvd/ /tə/ /ðɪs/ /ˈnebɚˌhʊd/"
 	},
 	{
-		"chinese": "在这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "我在这里",
+		"chinese": "Tôi ở đây",
 		"english": "I am here",
 		"soundmark": "/aɪ/ /æm/ /hɪr/"
 	},
 	{
-		"chinese": "我(已经)在这里过了",
+		"chinese": "tôi đã từng ở đây",
 		"english": "I have been here",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /hɪr/"
 	},
 	{
-		"chinese": "在那里",
+		"chinese": "ở đó",
 		"english": "there",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "我在那里",
+		"chinese": "tôi ở đó",
 		"english": "I am there",
 		"soundmark": "/aɪ/ /æm/ /ðɛr/"
 	},
 	{
-		"chinese": "我(已经)去过那里了",
+		"chinese": "tôi đã từng đến đó",
 		"english": "I have been there",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /ðɛr/"
 	},
 	{
-		"chinese": "在国外",
+		"chinese": "ở nước ngoài",
 		"english": "abroad",
 		"soundmark": "/ə'brɔd/"
 	},
 	{
-		"chinese": "我在国外",
+		"chinese": "tôi đang ở nước ngoài",
 		"english": "I am abroad",
 		"soundmark": "/aɪ/ /æm/ /ə'brɔd/"
 	},
 	{
-		"chinese": "我(已经)去过国外",
+		"chinese": "tôi đã từng ra nước ngoài",
 		"english": "I have been abroad",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /ə'brɔd/"
 	},
 	{
-		"chinese": "地方",
+		"chinese": "nơi",
 		"english": "place",
 		"soundmark": "/ples/"
 	},
 	{
-		"chinese": "那个地方",
+		"chinese": "nơi đó",
 		"english": "that place",
 		"soundmark": "/ðæt/ /ples/"
 	},
 	{
-		"chinese": "我(已经)去过那个地方",
+		"chinese": "tôi đã từng đến nơi đó",
 		"english": "I have been to that place",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /ðæt/ /ples/"
 	},
 	{
-		"chinese": "还没有",
+		"chinese": "chưa",
 		"english": "haven't",
 		"soundmark": "/ˈhævnt/"
 	},
 	{
-		"chinese": "我(还没有)去过那个地方",
+		"chinese": "tôi chưa đến nơi đó",
 		"english": "I haven't been to that place",
 		"soundmark": "/aɪ/ /ˈhævnt/ /bɪn/ /tə/ /ðæt/ /ples/"
 	},
 	{
-		"chinese": "从来没有",
+		"chinese": "chưa bao giờ",
 		"english": "never",
 		"soundmark": "/'nɛvɚ/"
 	},
 	{
-		"chinese": "我从来没有去过那个地方",
+		"chinese": "tôi chưa bao giờ đến nơi đó",
 		"english": "I have never been to that place",
 		"soundmark": "/aɪ/ /hæv/ /'nɛvɚ/ /bɪn/ /tə/ /ðæt/ /ples/"
 	},
 	{
-		"chinese": "墙",
+		"chinese": "bức tường",
 		"english": "wall",
 		"soundmark": "/wɔl/"
 	},
 	{
-		"chinese": "伟大的",
+		"chinese": "vĩ đại",
 		"english": "great",
 		"soundmark": "/ɡret/"
 	},
 	{
-		"chinese": "长城",
+		"chinese": "Vạn Lý Trường Thành",
 		"english": "The Great Wall",
 		"soundmark": "/ðə/ /ɡret/ /wɔl/"
 	},
 	{
-		"chinese": "中国",
+		"chinese": "Trung Quốc",
 		"english": "China",
 		"soundmark": "/ˈtʃaɪnə/"
 	},
 	{
-		"chinese": "中国的长城",
+		"chinese": "Vạn Lý Trường Thành của Trung Quốc",
 		"english": "The Great Wall of China",
 		"soundmark": "/ðə/ /ɡret/ /wɔl/ /əv/ /ˈtʃaɪnə/"
 	},
 	{
-		"chinese": "我(已经)去过那个地方",
+		"chinese": "tôi đã từng đến nơi đó",
 		"english": "I have been to that place",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /ðæt/ /ples/"
 	},
 	{
-		"chinese": "我(已经)去过中国的长城",
+		"chinese": "tôi đã từng đến Vạn Lý Trường Thành của Trung Quốc",
 		"english": "I have been to the Great Wall of China",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /ðə/ /ɡret/ /wɔl/ /əv/ /ˈtʃaɪnə/"
 	},
 	{
-		"chinese": "从来没有",
+		"chinese": "chưa bao giờ",
 		"english": "never",
 		"soundmark": "/'nɛvɚ/"
 	},
 	{
-		"chinese": "我从来没有去过中国的长城",
+		"chinese": "tôi chưa bao giờ đến Vạn Lý Trường Thành của Trung Quốc",
 		"english": "I have never been to the Great Wall of China",
 		"soundmark": "/aɪ/ /hæv/ /'nɛvɚ/ /bɪn/ /tə/ /ðə/ /ɡret/ /wɔl/ /əv/ /ˈtʃaɪnə/"
 	},
 	{
-		"chinese": "迪士尼乐园",
+		"chinese": "Disneyland",
 		"english": "Disneyland",
 		"soundmark": "/'diznilænd/"
 	},
 	{
-		"chinese": "我(已经)去过迪士尼乐园",
+		"chinese": "tôi đã từng đến Disneyland",
 		"english": "I have been to Disneyland",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /'diznilænd/"
 	},
 	{
-		"chinese": "加州",
+		"chinese": "California",
 		"english": "California",
 		"soundmark": "/ˌkælɪˈfɔrnjə/"
 	},
 	{
-		"chinese": "在加州的迪士尼乐园",
+		"chinese": "Disneyland ở California",
 		"english": "Disneyland in California",
 		"soundmark": "/'diznilænd/ /ɪn/ /ˌkælɪˈfɔrnjə/"
 	},
 	{
-		"chinese": "我(已经)去过在加州的迪士尼乐园",
+		"chinese": "tôi đã từng đến Disneyland ở California",
 		"english": "I have been to Disneyland in California",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /'diznilænd/ /ɪn/ /ˌkælɪˈfɔrnjə/"
 	},
 	{
-		"chinese": "从来没有",
+		"chinese": "chưa bao giờ",
 		"english": "never",
 		"soundmark": "/'nɛvɚ/"
 	},
 	{
-		"chinese": "我从来没有去过在加州的迪士尼乐园",
+		"chinese": "tôi chưa bao giờ đến Disneyland ở California",
 		"english": "I have never been to Disneyland in California",
 		"soundmark": "/aɪ/ /hæv/ /'nɛvɚ/ /bɪn/ /tə/ /'diznilænd/ /ɪn/ /ˌkælɪˈfɔrnjə/"
 	},
 	{
-		"chinese": "日本",
+		"chinese": "Nhật Bản",
 		"english": "Japan",
 		"soundmark": "/dʒəˈpæn/"
 	},
 	{
-		"chinese": "我(已经)去过日本",
+		"chinese": "tôi đã từng đến Nhật Bản",
 		"english": "I have been to Japan",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /dʒəˈpæn/"
 	},
 	{
-		"chinese": "两次",
+		"chinese": "hai lần",
 		"english": "twice",
 		"soundmark": "/twaɪs/"
 	},
 	{
-		"chinese": "我(已经)去过日本两次",
+		"chinese": "tôi đã đến Nhật Bản hai lần",
 		"english": "I have been to Japan twice",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /dʒəˈpæn/ /twaɪs/"
 	},
 	{
-		"chinese": "从来没有",
+		"chinese": "chưa bao giờ",
 		"english": "never",
 		"soundmark": "/'nɛvɚ/"
 	},
 	{
-		"chinese": "我从来没有去过日本",
+		"chinese": "tôi chưa bao giờ đến Nhật Bản",
 		"english": "I have never been to Japan",
 		"soundmark": "/aɪ/ /hæv/ /'nɛvɚ/ /bɪn/ /tə/ /dʒəˈpæn/"
 	},
 	{
-		"chinese": "加拿大",
+		"chinese": "Canada",
 		"english": "Canada",
 		"soundmark": "/ˈkænədə/"
 	},
 	{
-		"chinese": "我从来没有去过加拿大",
+		"chinese": "tôi chưa bao giờ đến Canada",
 		"english": "I have never been to Canada",
 		"soundmark": "/aɪ/ /hæv/ /'nɛvɚ/ /bɪn/ /tə/ /ˈkænədə/"
 	},
 	{
-		"chinese": "你从来没有去过加拿大",
+		"chinese": "bạn chưa bao giờ đến Canada",
 		"english": "you have never been to Canada",
 		"soundmark": "/ju/ /hæv/ /'nɛvɚ/ /bɪn/ /tə/ /ˈkænədə/"
 	},
 	{
-		"chinese": "你从来没有去过加拿大吗？",
+		"chinese": "bạn chưa bao giờ đến Canada à",
 		"english": "have you never been to Canada",
 		"soundmark": "/hæv/ /ju/ /'nɛvɚ/ /bɪn/ /tə/ /ˈkænədə/"
 	},
 	{
-		"chinese": "以前",
+		"chinese": "trước đây",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "你以前从来没有去过加拿大吗",
+		"chinese": "trước đây bạn chưa bao giờ đến Canada à",
 		"english": "have you never been to Canada before",
 		"soundmark": "/hæv/ /ju/ /'nɛvɚ/ /bɪn/ /tə/ /ˈkænədə/ /bɪ'fɔr/"
 	},
 	{
-		"chinese": "曾经",
+		"chinese": "từng",
 		"english": "ever",
 		"soundmark": "/'ɛvɚ/"
 	},
 	{
-		"chinese": "你以前曾经去过加拿大吗",
+		"chinese": "trước đây bạn đã từng đến Canada chưa",
 		"english": "have you ever been to Canada before",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /tə/ /ˈkænədə/ /bɪ'fɔr/"
 	},
 	{
-		"chinese": "你曾经去过加拿大吗",
+		"chinese": "bạn đã từng đến Canada chưa",
 		"english": "have you ever been to Canada",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /tə/ /ˈkænədə/"
 	},
 	{
-		"chinese": "你曾经......吗",
+		"chinese": "bạn đã từng ... chưa",
 		"english": "have you ever been",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "你曾经来过这里吗？",
+		"chinese": "bạn đã từng đến đây chưa",
 		"english": "have you ever been here",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /hɪr/"
 	},
 	{
-		"chinese": "商店",
+		"chinese": "cửa hàng",
 		"english": "store",
 		"soundmark": "/stɔr/"
 	},
 	{
-		"chinese": "那个商店",
+		"chinese": "cửa hàng đó",
 		"english": "that store",
 		"soundmark": "/ðæt/ /stɔr/"
 	},
 	{
-		"chinese": "你曾去过那个商店吗？",
+		"chinese": "bạn đã từng đến cửa hàng đó chưa",
 		"english": "have you ever been to that store",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /tə/ /ðæt/ /stɔr/"
 	},
 	{
-		"chinese": "餐厅",
+		"chinese": "nhà hàng",
 		"english": "restaurant",
 		"soundmark": "/'rɛstrɑnt/"
 	},
 	{
-		"chinese": "那个餐厅",
+		"chinese": "nhà hàng đó",
 		"english": "that restaurant",
 		"soundmark": "/ðæt/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "你曾经去过那家餐厅吗？",
+		"chinese": "bạn đã từng đến nhà hàng đó chưa",
 		"english": "have you ever been to that restaurant",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /tə/ /ðæt/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "结婚",
+		"chinese": "kết hôn",
 		"english": "to marry",
 		"soundmark": "/tə/ /'mæri/"
 	},
 	{
-		"chinese": "结婚的",
+		"chinese": "đã kết hôn",
 		"english": "married",
 		"soundmark": "/ˈmærid/"
 	},
 	{
-		"chinese": "你曾经结过婚吗？",
+		"chinese": "bạn đã từng kết hôn chưa",
 		"english": "have you ever been married",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /ˈmærid/"
 	},
 	{
-		"chinese": "吃",
+		"chinese": "ăn",
 		"english": "to eat",
 		"soundmark": "/tə/ /it/"
 	},
 	{
-		"chinese": "吃(过去分词)",
+		"chinese": "đã ăn",
 		"english": "eaten",
 		"soundmark": "/ˈitn/"
 	},
 	{
-		"chinese": "你曾经吃过",
+		"chinese": "bạn đã từng ăn",
 		"english": "have you ever eaten",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /ˈitn/"
 	},
 	{
-		"chinese": "榴莲",
+		"chinese": "sầu riêng",
 		"english": "durian",
 		"soundmark": "/ˈdʊriən/"
 	},
 	{
-		"chinese": "你曾经吃过榴莲吗？",
+		"chinese": "bạn đã từng ăn sầu riêng chưa",
 		"english": "have you ever eaten durian",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /ˈitn/ /ˈdʊriən/"
 	},
 	{
-		"chinese": "参加",
+		"chinese": "tham gia",
 		"english": "to attend",
 		"soundmark": "/tə/ /əˈtɛnd/"
 	},
 	{
-		"chinese": "参加(过去分词)",
+		"chinese": "tham gia (quá khứ phân từ)",
 		"english": "attended",
 		"soundmark": "/əˈtɛndɪd/"
 	},
 	{
-		"chinese": "你曾经参加过",
+		"chinese": "bạn đã từng tham dự",
 		"english": "have you ever attended",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /əˈtɛndɪd/"
 	},
 	{
-		"chinese": "音乐会",
+		"chinese": "buổi hòa nhạc",
 		"english": "concert",
 		"soundmark": "/'kɑnsɚt/"
 	},
 	{
-		"chinese": "现场的",
+		"chinese": "trực tiếp",
 		"english": "live",
 		"soundmark": "/laɪv/"
 	},
 	{
-		"chinese": "一个现场的音乐会",
+		"chinese": "một buổi hòa nhạc trực tiếp",
 		"english": "a live concert",
 		"soundmark": "/ə/ /laɪv/ /'kɑnsɚt/"
 	},
 	{
-		"chinese": "你曾经参加过",
+		"chinese": "bạn đã từng tham dự",
 		"english": "have you ever attended",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /əˈtɛndɪd/"
 	},
 	{
-		"chinese": "你曾经参加过一个现场的音乐会吗？",
+		"chinese": "bạn đã từng tham dự một buổi hòa nhạc trực tiếp chưa",
 		"english": "have you ever attended a live concert",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /əˈtɛndɪd/ /ə/ /laɪv/ /'kɑnsɚt/"
 	},
 	{
-		"chinese": "丢掉",
+		"chinese": "đánh mất",
 		"english": "to lose",
 		"soundmark": "/tə/ /luz/"
 	},
 	{
-		"chinese": "丢掉(过去分词)",
+		"chinese": "đã đánh mất",
 		"english": "lost",
 		"soundmark": "/lɔst/"
 	},
 	{
-		"chinese": "你曾经丢过",
+		"chinese": "bạn đã từng đánh mất",
 		"english": "have you ever lost",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /lɔst/"
 	},
 	{
-		"chinese": "钱包",
+		"chinese": "ví tiền",
 		"english": "wallet",
 		"soundmark": "/'wɑlɪt/"
 	},
 	{
-		"chinese": "你的钱包",
+		"chinese": "ví tiền của bạn",
 		"english": "your wallet",
 		"soundmark": "/jʊr/ /'wɑlɪt/"
 	},
 	{
-		"chinese": "你曾经丢过你的钱包吗？",
+		"chinese": "bạn đã từng đánh mất ví tiền chưa",
 		"english": "have you ever lost your wallet",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /lɔst/ /jʊr/ /'wɑlɪt/"
 	},
 	{
-		"chinese": "看",
+		"chinese": "nhìn thấy",
 		"english": "to see",
 		"soundmark": "/tə/ /si/"
 	},
 	{
-		"chinese": "看(过去分词)",
+		"chinese": "đã nhìn thấy",
 		"english": "seen",
 		"soundmark": "/sin/"
 	},
 	{
-		"chinese": "你曾经看过",
+		"chinese": "bạn đã từng nhìn thấy",
 		"english": "have you ever seen",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /sin/"
 	},
 	{
-		"chinese": "彩虹",
+		"chinese": "cầu vồng",
 		"english": "rainbow",
 		"soundmark": "/ˈrenbo/"
 	},
 	{
-		"chinese": "你曾经见过一个彩虹吗？",
+		"chinese": "bạn đã từng nhìn thấy cầu vồng chưa",
 		"english": "have you ever seen a rainbow",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /sin/ /ə/ /ˈrenbo/"
 	},
 	{
-		"chinese": "学习",
+		"chinese": "học",
 		"english": "to study",
 		"soundmark": "/tə/ /'stʌdi/"
 	},
 	{
-		"chinese": "学习(过去分词)",
+		"chinese": "học (quá khứ phân từ)",
 		"english": "studied",
 		"soundmark": "/ˈstʌdid/"
 	},
 	{
-		"chinese": "在国外",
+		"chinese": "ở nước ngoài",
 		"english": "abroad",
 		"soundmark": "/ə'brɔd/"
 	},
 	{
-		"chinese": "留学",
+		"chinese": "đã du học",
 		"english": "studied abroad",
 		"soundmark": "/ˈstʌdid/ /ə'brɔd/"
 	},
 	{
-		"chinese": "你曾经",
+		"chinese": "bạn đã từng",
 		"english": "have you ever",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/"
 	},
 	{
-		"chinese": "你曾经留过学吗？",
+		"chinese": "bạn đã từng du học chưa",
 		"english": "have you ever studied abroad",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /ˈstʌdid/ /ə'brɔd/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "做(过去分词)",
+		"chinese": "đã làm",
 		"english": "made",
 		"soundmark": "/med/"
 	},
 	{
-		"chinese": "你曾经做过",
+		"chinese": "bạn đã từng làm",
 		"english": "have you ever made",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /med/"
 	},
 	{
-		"chinese": "雪",
+		"chinese": "tuyết",
 		"english": "snow",
 		"soundmark": "/sno/"
 	},
 	{
-		"chinese": "雪人",
+		"chinese": "người tuyết",
 		"english": "snowman",
 		"soundmark": "/'snomæn/"
 	},
 	{
-		"chinese": "你曾经堆过雪人吗？",
+		"chinese": "bạn đã từng đắp người tuyết chưa",
 		"english": "have you ever made a snowman",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /med/ /ə/ /'snomæn/"
 	},
 	{
-		"chinese": "你曾经去过加拿大吗？",
+		"chinese": "bạn đã từng đến Canada chưa",
 		"english": "have you ever been to Canada",
 		"soundmark": "/hæv/ /ju/ /'ɛvɚ/ /bɪn/ /tə/ /ˈkænədə/"
 	},
 	{
-		"chinese": "我(已经)去过加拿大",
+		"chinese": "tôi đã từng đến Canada",
 		"english": "I have been to Canada",
 		"soundmark": "/aɪ/ /hæv/ /bɪn/ /tə/ /ˈkænədə/"
 	}

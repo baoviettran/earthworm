@@ -1,776 +1,776 @@
 [
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "他需要",
+		"chinese": "anh ấy cần",
 		"english": "he needs",
 		"soundmark": "/hi/ /nidz/"
 	},
 	{
-		"chinese": "他需要保持",
+		"chinese": "anh ấy cần tiếp tục",
 		"english": "he needs to keep",
 		"soundmark": "/hi/ /nidz/ /tə/ /kip/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "练习(ing形式)",
+		"chinese": "việc luyện tập",
 		"english": "practicing",
 		"soundmark": "/ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "他需要保持练习",
+		"chinese": "anh ấy cần tiếp tục luyện tập",
 		"english": "he needs to keep practicing",
 		"soundmark": "/hi/ /nidz/ /tə/ /kip/ /ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "技术",
+		"chinese": "kỹ năng",
 		"english": "skills",
 		"soundmark": "/'skɪlz/"
 	},
 	{
-		"chinese": "他的技术",
+		"chinese": "kỹ năng của anh ấy",
 		"english": "his skills",
 		"soundmark": "/hɪz/ /'skɪlz/"
 	},
 	{
-		"chinese": "提升",
+		"chinese": "nâng cao",
 		"english": "to improve",
 		"soundmark": "/tə/ /ɪmˈpruv/"
 	},
 	{
-		"chinese": "提升他的技术",
+		"chinese": "nâng cao kỹ năng của anh ấy",
 		"english": "to improve his skills",
 		"soundmark": "/tə/ /ɪmˈpruv/ /hɪz/ /'skɪlz/"
 	},
 	{
-		"chinese": "他需要保持练习",
+		"chinese": "anh ấy cần tiếp tục luyện tập",
 		"english": "he needs to keep practicing",
 		"soundmark": "/hi/ /nidz/ /tə/ /kip/ /ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "他需要保持练习来提升他的技术",
+		"chinese": "anh ấy cần tiếp tục luyện tập để nâng cao kỹ năng",
 		"english": "he needs to keep practicing to improve his skills",
 		"soundmark": "/hi/ /nidz/ /tə/ /kip/ /ˈpræktɪsɪŋ/ /tə/ /ɪmˈpruv/ /hɪz/ /'skɪlz/"
 	},
 	{
-		"chinese": "掌握",
+		"chinese": "thành thạo",
 		"english": "to master",
 		"soundmark": "/'mæstɚ/"
 	},
 	{
-		"chinese": "你将会",
+		"chinese": "bạn sẽ",
 		"english": "you will",
 		"soundmark": "/ju/ /wɪl/"
 	},
 	{
-		"chinese": "你将会掌握",
+		"chinese": "bạn sẽ thành thạo",
 		"english": "you will master",
 		"soundmark": "/ju/ /wɪl/ /'mæstɚ/"
 	},
 	{
-		"chinese": "那个技术",
+		"chinese": "kỹ năng đó",
 		"english": "the skill",
 		"soundmark": "/ðə/ /'skɪl/"
 	},
 	{
-		"chinese": "你将会掌握那个技术",
+		"chinese": "bạn sẽ thành thạo kỹ năng đó",
 		"english": "you will master the skill",
 		"soundmark": "/ju/ /wɪl/ /'mæstɚ/ /ðə/ /'skɪl/"
 	},
 	{
-		"chinese": "你保持",
+		"chinese": "bạn tiếp tục",
 		"english": "you keep",
 		"soundmark": "/ju/ /kip/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "练习(ing形式)",
+		"chinese": "việc luyện tập",
 		"english": "practicing",
 		"soundmark": "/ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "你保持练习",
+		"chinese": "bạn tiếp tục luyện tập",
 		"english": "you keep practicing",
 		"soundmark": "/ju/ /kip/ /ˈpræktɪsɪŋ/"
 	},
 	{
-		"chinese": "你保持练习那么你将会掌握那个技术",
+		"chinese": "bạn cứ tiếp tục luyện tập thì bạn sẽ thành thạo kỹ năng đó",
 		"english": "you keep practicing and you will master the skill",
 		"soundmark": "/ju/ /kip/ /ˈpræktɪsɪŋ/ /ənd/ /ju/ /wɪl/ /'mæstɚ/ /ðə/ /'skɪl/"
 	},
 	{
-		"chinese": "保持练习那么你将会掌握那个技术",
+		"chinese": "hãy tiếp tục luyện tập thì bạn sẽ thành thạo kỹ năng đó",
 		"english": "keep practicing and you will master the skill",
 		"soundmark": "/kip/ /ˈpræktɪsɪŋ/ /ənd/ /ju/ /wɪl/ /'mæstɚ/ /ðə/ /'skɪl/"
 	},
 	{
-		"chinese": "新的",
+		"chinese": "mới",
 		"english": "new",
 		"soundmark": "/nu/"
 	},
 	{
-		"chinese": "新的技术",
+		"chinese": "kỹ năng mới",
 		"english": "new skills",
 		"soundmark": "/nu/ /'skɪlz/"
 	},
 	{
-		"chinese": "学习",
+		"chinese": "học",
 		"english": "to learn",
 		"soundmark": "/tə/ /lɝn/"
 	},
 	{
-		"chinese": "学习新的技术",
+		"chinese": "học kỹ năng mới",
 		"english": "to learn new skills",
 		"soundmark": "/tə/ /lɝn/ /nu/ /'skɪlz/"
 	},
 	{
-		"chinese": "学习新的技术(ing形式)",
+		"chinese": "việc học kỹ năng mới",
 		"english": "learning new skills",
 		"soundmark": "/'lɝnɪŋ/ /nu/ /'skɪlz/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "她保持",
+		"chinese": "cô ấy cứ tiếp tục",
 		"english": "she keeps",
 		"soundmark": "/ʃi/ /kips/"
 	},
 	{
-		"chinese": "她一直学习新的技术",
+		"chinese": "cô ấy không ngừng học kỹ năng mới",
 		"english": "she keeps learning new skills",
 		"soundmark": "/ʃi/ /kips/ /'lɝnɪŋ/ /nu/ /'skɪlz/"
 	},
 	{
-		"chinese": "提升",
+		"chinese": "nâng cao",
 		"english": "to improve",
 		"soundmark": "/tə/ /ɪmˈpruv/"
 	},
 	{
-		"chinese": "她自己",
+		"chinese": "chính cô ấy",
 		"english": "herself",
 		"soundmark": "/hɝ'sɛlf/"
 	},
 	{
-		"chinese": "提升她自己",
+		"chinese": "hoàn thiện bản thân cô ấy",
 		"english": "to improve herself",
 		"soundmark": "/tə/ /ɪmˈpruv/ /hɝ'sɛlf/"
 	},
 	{
-		"chinese": "她一直学习新的技术来提升她自己",
+		"chinese": "cô ấy không ngừng học kỹ năng mới để hoàn thiện bản thân",
 		"english": "she keeps learning new skills to improve herself",
 		"soundmark": "/ʃi/ /kips/ /'lɝnɪŋ/ /nu/ /'skɪlz/ /tə/ /ɪmˈpruv/ /hɝ'sɛlf/"
 	},
 	{
-		"chinese": "锁",
+		"chinese": "khóa",
 		"english": "to lock",
 		"soundmark": "/tə/ /lɑk/"
 	},
 	{
-		"chinese": "门",
+		"chinese": "cánh cửa",
 		"english": "the door",
 		"soundmark": "/ðə/ /dɔr/"
 	},
 	{
-		"chinese": "锁门",
+		"chinese": "khóa cửa",
 		"english": "to lock the door",
 		"soundmark": "/tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "忘记",
+		"chinese": "quên",
 		"english": "to forget",
 		"soundmark": "/tə/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "忘记锁门",
+		"chinese": "quên khóa cửa",
 		"english": "to forget to lock the door",
 		"soundmark": "/tə/ /fɚ'ɡɛt/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "忘记锁门(ing形式)",
+		"chinese": "việc quên khóa cửa",
 		"english": "forgetting to lock the door",
 		"soundmark": "/fɚ'ɡɛtɪŋ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "她保持",
+		"chinese": "cô ấy cứ tiếp tục",
 		"english": "she keeps",
 		"soundmark": "/ʃi/ /kips/"
 	},
 	{
-		"chinese": "她总是忘记锁门",
+		"chinese": "cô ấy cứ quên khóa cửa",
 		"english": "she keeps forgetting to lock the door",
 		"soundmark": "/ʃi/ /kips/ /fɚ'ɡɛtɪŋ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "她离开",
+		"chinese": "cô ấy rời đi",
 		"english": "she leaves",
 		"soundmark": "/ʃi/ /livz/"
 	},
 	{
-		"chinese": "当......的时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当她离开的时候",
+		"chinese": "khi cô ấy rời đi",
 		"english": "when she leaves",
 		"soundmark": "/wɛn/ /ʃi/ /livz/"
 	},
 	{
-		"chinese": "她总是忘记锁门",
+		"chinese": "cô ấy cứ quên khóa cửa",
 		"english": "she keeps forgetting to lock the door",
 		"soundmark": "/ʃi/ /kips/ /fɚ'ɡɛtɪŋ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "她总是忘记锁门当她离开的时候",
+		"chinese": "cô ấy cứ quên khóa cửa khi rời đi",
 		"english": "she keeps forgetting to lock the door when she leaves",
 		"soundmark": "/ʃi/ /kips/ /fɚ'ɡɛtɪŋ/ /tə/ /lɑk/ /ðə/ /dɔr/ /wɛn/ /ʃi/ /livz/"
 	},
 	{
-		"chinese": "钥匙",
+		"chinese": "chìa khóa",
 		"english": "keys",
 		"soundmark": "/kiz/"
 	},
 	{
-		"chinese": "他的钥匙",
+		"chinese": "chìa khóa của anh ấy",
 		"english": "his keys",
 		"soundmark": "/hɪz/ /kiz/"
 	},
 	{
-		"chinese": "忘记",
+		"chinese": "quên",
 		"english": "to forget",
 		"soundmark": "/tə/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "忘记他的钥匙",
+		"chinese": "quên chìa khóa của anh ấy",
 		"english": "to forget his keys",
 		"soundmark": "/tə/ /fɚ'ɡɛt/ /hɪz/ /kiz/"
 	},
 	{
-		"chinese": "家",
+		"chinese": "nhà",
 		"english": "home",
 		"soundmark": "/hom/"
 	},
 	{
-		"chinese": "在家",
+		"chinese": "ở nhà",
 		"english": "at home",
 		"soundmark": "/ət/ /hom/"
 	},
 	{
-		"chinese": "忘记他的钥匙在家里",
+		"chinese": "để quên chìa khóa ở nhà",
 		"english": "to forget his keys at home",
 		"soundmark": "/tə/ /fɚ'ɡɛt/ /hɪz/ /kiz/ /ət/ /hom/"
 	},
 	{
-		"chinese": "忘记他的钥匙在家里(ing形式)",
+		"chinese": "việc để quên chìa khóa ở nhà",
 		"english": "forgetting his keys at home",
 		"soundmark": "/fɚ'ɡɛtɪŋ/ /hɪz/ /kiz/ /ət/ /hom/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "他保持",
+		"chinese": "anh ấy cứ",
 		"english": "he keeps",
 		"soundmark": "/hi/ /kips/"
 	},
 	{
-		"chinese": "他总是忘记他的钥匙在家里",
+		"chinese": "anh ấy cứ để quên chìa khóa ở nhà",
 		"english": "he keeps forgetting his keys at home",
 		"soundmark": "/hi/ /kips/ /fɚ'ɡɛtɪŋ/ /hɪz/ /kiz/ /ət/ /hom/"
 	},
 	{
-		"chinese": "想法",
+		"chinese": "suy nghĩ",
 		"english": "mind",
 		"soundmark": "/maɪnd/"
 	},
 	{
-		"chinese": "他的想法",
+		"chinese": "suy nghĩ của anh ấy",
 		"english": "his mind",
 		"soundmark": "/hɪz/ /maɪnd/"
 	},
 	{
-		"chinese": "改变",
+		"chinese": "thay đổi",
 		"english": "to change",
 		"soundmark": "/tə/ /tʃendʒ/"
 	},
 	{
-		"chinese": "改变他的想法",
+		"chinese": "thay đổi ý định",
 		"english": "to change his mind",
 		"soundmark": "/tə/ /tʃendʒ/ /hɪz/ /maɪnd/"
 	},
 	{
-		"chinese": "改变他的想法(ing形式)",
+		"chinese": "việc thay đổi ý định",
 		"english": "changing his mind",
 		"soundmark": "/'tʃendʒɪŋ/ /hɪz/ /maɪnd/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "他保持",
+		"chinese": "anh ấy cứ",
 		"english": "he keeps",
 		"soundmark": "/hi/ /kips/"
 	},
 	{
-		"chinese": "他总是改变他的想法",
+		"chinese": "anh ấy cứ thay đổi ý định",
 		"english": "he keeps changing his mind",
 		"soundmark": "/hi/ /kips/ /'tʃendʒɪŋ/ /hɪz/ /maɪnd/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "thời gian",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "所有的时间",
+		"chinese": "lúc nào cũng",
 		"english": "all the time",
 		"soundmark": "/ɔl/ /ðə/ /taɪm/"
 	},
 	{
-		"chinese": "他(一直)总是改变他的想法",
+		"chinese": "anh ấy lúc nào cũng thay đổi ý định",
 		"english": "he keeps changing his mind all the time",
 		"soundmark": "/hi/ /kips/ /'tʃendʒɪŋ/ /hɪz/ /maɪnd/ /ɔl/ /ðə/ /taɪm/"
 	},
 	{
-		"chinese": "想法",
+		"chinese": "suy nghĩ",
 		"english": "mind",
 		"soundmark": "/maɪnd/"
 	},
 	{
-		"chinese": "介意",
+		"chinese": "phiền",
 		"english": "to mind",
 		"soundmark": "/tə/ /maɪnd/"
 	},
 	{
-		"chinese": "我介意",
+		"chinese": "tôi phiền",
 		"english": "I mind",
 		"soundmark": "/aɪ/ /maɪnd/"
 	},
 	{
-		"chinese": "打开",
+		"chinese": "mở",
 		"english": "to open",
 		"soundmark": "/tə/ /'opən/"
 	},
 	{
-		"chinese": "这个窗户",
+		"chinese": "cửa sổ",
 		"english": "the window",
 		"soundmark": "/ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "打开这个窗户",
+		"chinese": "mở cửa sổ",
 		"english": "to open the window",
 		"soundmark": "/tə/ /'opən/ /ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "打开这个窗户(ing形式)",
+		"chinese": "việc mở cửa sổ",
 		"english": "opening the window",
 		"soundmark": "/'opənɪŋ/ /ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "我介意打开这个窗户",
+		"chinese": "tôi ngại mở cửa sổ",
 		"english": "I mind opening the window",
 		"soundmark": "/aɪ/ /maɪnd/ /'opənɪŋ/ /ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "我不介意打开这个窗户",
+		"chinese": "tôi không ngại mở cửa sổ",
 		"english": "I don't mind opening the window",
 		"soundmark": "/aɪ/ /dont/ /maɪnd/ /'opənɪŋ/ /ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "支付",
+		"chinese": "trả tiền",
 		"english": "to pay",
 		"soundmark": "/tə/ /pe/"
 	},
 	{
-		"chinese": "账单",
+		"chinese": "hóa đơn",
 		"english": "the bill",
 		"soundmark": "/ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付账单",
+		"chinese": "thanh toán hóa đơn",
 		"english": "to pay the bill",
 		"soundmark": "/tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付账单(ing形式)",
+		"chinese": "việc trả tiền hóa đơn",
 		"english": "paying the bill",
 		"soundmark": "/'peɪŋ/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "介意",
+		"chinese": "phiền",
 		"english": "to mind",
 		"soundmark": "/tə/ /maɪnd/"
 	},
 	{
-		"chinese": "他介意",
+		"chinese": "anh ấy ngại",
 		"english": "he minds",
 		"soundmark": "/hi/ /maɪndz/"
 	},
 	{
-		"chinese": "他介意支付账单",
+		"chinese": "anh ấy ngại trả tiền hóa đơn",
 		"english": "he minds paying the bill",
 		"soundmark": "/hi/ /maɪndz/ /'peɪŋ/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "他不介意支付账单",
+		"chinese": "anh ấy không ngại trả tiền hóa đơn",
 		"english": "he doesn't mind paying the bill",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/ /'peɪŋ/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "玩具",
+		"chinese": "đồ chơi",
 		"english": "toy",
 		"soundmark": "/tɔɪ/"
 	},
 	{
-		"chinese": "他的玩具",
+		"chinese": "đồ chơi của anh ấy",
 		"english": "his toys",
 		"soundmark": "/hɪz/ /tɔɪz/"
 	},
 	{
-		"chinese": "分享",
+		"chinese": "chia sẻ",
 		"english": "to share",
 		"soundmark": "/tə/ /ʃɛr/"
 	},
 	{
-		"chinese": "分享他的玩具",
+		"chinese": "chia sẻ đồ chơi của anh ấy",
 		"english": "to share his toys",
 		"soundmark": "/tə/ /ʃɛr/ /hɪz/ /tɔɪz/"
 	},
 	{
-		"chinese": "朋友",
+		"chinese": "bạn bè",
 		"english": "friend",
 		"soundmark": "/frɛnd/"
 	},
 	{
-		"chinese": "他的朋友们",
+		"chinese": "bạn bè của anh ấy",
 		"english": "his friends",
 		"soundmark": "/hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "和",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和他的朋友们",
+		"chinese": "với bạn bè của anh ấy",
 		"english": "with his friends",
 		"soundmark": "/wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "和他的朋友们分享他的玩具",
+		"chinese": "chia sẻ đồ chơi với bạn bè của anh ấy",
 		"english": "to share his toys with his friends",
 		"soundmark": "/tə/ /ʃɛr/ /hɪz/ /tɔɪz/ /wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "和他的朋友们分享他的玩具（ing 形式）",
+		"chinese": "việc chia sẻ đồ chơi với bạn bè của anh ấy",
 		"english": "sharing his toys with his friends",
 		"soundmark": "/'ʃɛriŋ/ /hɪz/ /tɔɪz/ /wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "他介意",
+		"chinese": "anh ấy ngại",
 		"english": "he minds",
 		"soundmark": "/hi/ /maɪndz/"
 	},
 	{
-		"chinese": "他介意和他的朋友们分享他的玩具",
+		"chinese": "anh ấy ngại chia sẻ đồ chơi với bạn bè",
 		"english": "he minds sharing his toys with his friends",
 		"soundmark": "/hi/ /maɪndz/ /'ʃɛəriŋ/ /hɪz/ /tɔɪz/ /wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "他不介意和他的朋友们分享他的玩具",
+		"chinese": "anh ấy không ngại chia sẻ đồ chơi với bạn bè",
 		"english": "he doesn't mind sharing his toys with his friends",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/ /'ʃɛəriŋ/ /hɪz/ /tɔɪz/ /wɪð/ /hɪz/ /frɛndz/"
 	},
 	{
-		"chinese": "他不介意",
+		"chinese": "anh ấy không ngại",
 		"english": "he doesn't mind",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/"
 	},
 	{
-		"chinese": "他的食物",
+		"chinese": "đồ ăn của anh ấy",
 		"english": "his food",
 		"soundmark": "/hɪz/ /fud/"
 	},
 	{
-		"chinese": "分享",
+		"chinese": "chia sẻ",
 		"english": "to share",
 		"soundmark": "/tə/ /ʃɛr/"
 	},
 	{
-		"chinese": "分享他的食物",
+		"chinese": "chia sẻ đồ ăn của anh ấy",
 		"english": "to share his food",
 		"soundmark": "/tə/ /ʃɛr/ /hɪz/ /fud/"
 	},
 	{
-		"chinese": "别人",
+		"chinese": "người khác",
 		"english": "others",
 		"soundmark": "/'ʌðɚz/"
 	},
 	{
-		"chinese": "和",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和别人",
+		"chinese": "với người khác",
 		"english": "with others",
 		"soundmark": "/wɪð/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "和别人分享他的食物",
+		"chinese": "chia sẻ đồ ăn của anh ấy với người khác",
 		"english": "to share his food with others",
 		"soundmark": "/tə/ /ʃɛr/ /hɪz/ /fud/ /wɪð/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "和别人分享他的食物(ing形式)",
+		"chinese": "việc chia sẻ đồ ăn của anh ấy với người khác",
 		"english": "sharing his food with others",
 		"soundmark": "/'ʃɛriŋ/ /hɪz/ /fud/ /wɪð/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "介意",
+		"chinese": "phiền",
 		"english": "to mind",
 		"soundmark": "/tə/ /maɪnd/"
 	},
 	{
-		"chinese": "他介意",
+		"chinese": "anh ấy ngại",
 		"english": "he minds",
 		"soundmark": "/hi/ /maɪndz/"
 	},
 	{
-		"chinese": "他不介意",
+		"chinese": "anh ấy không ngại",
 		"english": "he doesn't mind",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/"
 	},
 	{
-		"chinese": "他不介意和别人分享他的食物",
+		"chinese": "anh ấy không ngại chia sẻ đồ ăn với người khác",
 		"english": "he doesn't mind sharing his food with others",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/ /'ʃɛriŋ/ /hɪz/ /fud/ /wɪð/ /'ʌðɚz/"
 	},
 	{
-		"chinese": "等",
+		"chinese": "đợi",
 		"english": "to wait",
 		"soundmark": "/tə/ /wet/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "her",
 		"soundmark": "/hɚ/"
 	},
 	{
-		"chinese": "等她",
+		"chinese": "đợi cô ấy",
 		"english": "to wait for her",
 		"soundmark": "/tə/ /wet/ /fɚ/ /hɚ/"
 	},
 	{
-		"chinese": "机场",
+		"chinese": "sân bay",
 		"english": "airport",
 		"soundmark": "/'ɛrpɔrt/"
 	},
 	{
-		"chinese": "在机场",
+		"chinese": "ở sân bay",
 		"english": "at the airport",
 		"soundmark": "/ət/ /ði/ /'ɛrpɔrt/"
 	},
 	{
-		"chinese": "在机场等她",
+		"chinese": "đợi cô ấy ở sân bay",
 		"english": "to wait for her at the airport",
 		"soundmark": "/tə/ /wet/ /fɚ/ /hɚ/ /ət/ /ði/ /'ɛrpɔrt/"
 	},
 	{
-		"chinese": "在机场等她(ing形式)",
+		"chinese": "việc đợi cô ấy ở sân bay",
 		"english": "waiting for her at the airport",
 		"soundmark": "/'wetɪŋ/ /fɚ/ /hɚ/ /ət/ /ði/ /'ɛrpɔrt/"
 	},
 	{
-		"chinese": "他不介意",
+		"chinese": "anh ấy không ngại",
 		"english": "he doesn't mind",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/"
 	},
 	{
-		"chinese": "他不介意在机场等她",
+		"chinese": "anh ấy không ngại đợi cô ấy ở sân bay",
 		"english": "he doesn't mind waiting for her at the airport",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/ /'wetɪŋ/ /fɚ/ /hɚ/ /ət/ /ði/ /'ɛrpɔrt/"
 	},
 	{
-		"chinese": "介意",
+		"chinese": "phiền",
 		"english": "to mind",
 		"soundmark": "/tə/ /maɪnd/"
 	},
 	{
-		"chinese": "他们介意",
+		"chinese": "họ ngại",
 		"english": "they mind",
 		"soundmark": "/ðe/ /maɪnd/"
 	},
 	{
-		"chinese": "秘密",
+		"chinese": "bí mật",
 		"english": "secret",
 		"soundmark": "/'sikrət/"
 	},
 	{
-		"chinese": "他们的秘密",
+		"chinese": "bí mật của họ",
 		"english": "their secrets",
 		"soundmark": "/ðɛr/ /'sikrəts/"
 	},
 	{
-		"chinese": "分享",
+		"chinese": "chia sẻ",
 		"english": "to share",
 		"soundmark": "/tə/ /ʃɛr/"
 	},
 	{
-		"chinese": "分享他们的秘密",
+		"chinese": "chia sẻ bí mật của họ",
 		"english": "to share their secrets",
 		"soundmark": "/tə/ /ʃɛr/ /ðɛr/ /'sikrəts/"
 	},
 	{
-		"chinese": "任何人",
+		"chinese": "bất kỳ ai",
 		"english": "anyone",
 		"soundmark": "/'ɛnɪwʌn/"
 	},
 	{
-		"chinese": "和",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和任何人",
+		"chinese": "với bất kỳ ai",
 		"english": "with anyone",
 		"soundmark": "/wɪð/ /'ɛnɪwʌn/"
 	},
 	{
-		"chinese": "和任何人分享他们的秘密",
+		"chinese": "chia sẻ bí mật của họ với bất kỳ ai",
 		"english": "to share their secrets with anyone",
 		"soundmark": "/tə/ /ʃɛr/ /ðɛr/ /'sikrəts/ /wɪð/ /'ɛnɪwʌn/"
 	},
 	{
-		"chinese": "和任何人分享他们的秘密(ing形式)",
+		"chinese": "việc chia sẻ bí mật của họ với bất kỳ ai",
 		"english": "sharing their secrets with anyone",
 		"soundmark": "/'ʃɛriŋ/ /ðɛr/ /'sikrəts/ /wɪð/ /'ɛnɪwʌn/"
 	},
 	{
-		"chinese": "他们介意",
+		"chinese": "họ ngại",
 		"english": "they mind",
 		"soundmark": "/ðe/ /maɪnd/"
 	},
 	{
-		"chinese": "他们不介意",
+		"chinese": "họ không ngại",
 		"english": "they don't mind",
 		"soundmark": "/ðe/ /dont/ /maɪnd/"
 	},
 	{
-		"chinese": "他们不介意和任何人分享他们的秘密",
+		"chinese": "họ không ngại chia sẻ bí mật của họ với bất kỳ ai",
 		"english": "they don't mind sharing their secrets with anyone",
 		"soundmark": "/ðe/ /dont/ /maɪnd/ /'ʃɛriŋ/ /ðɛr/ /'sikrəts/ /wɪð/ /'ɛnɪwʌn/"
 	},
 	{
-		"chinese": "他介意",
+		"chinese": "anh ấy ngại",
 		"english": "he minds",
 		"soundmark": "/hi/ /maɪndz/"
 	},
 	{
-		"chinese": "建议",
+		"chinese": "lời khuyên",
 		"english": "advice",
 		"soundmark": "/əd'vaɪs/"
 	},
 	{
-		"chinese": "一些",
+		"chinese": "một vài",
 		"english": "some",
 		"soundmark": "/səm/"
 	},
 	{
-		"chinese": "一些建议",
+		"chinese": "một vài lời khuyên",
 		"english": "some advice",
 		"soundmark": "/səm/ /əd'vaɪs/"
 	},
 	{
-		"chinese": "问题",
+		"chinese": "vấn đề",
 		"english": "problem",
 		"soundmark": "/'prɑbləm/"
 	},
 	{
-		"chinese": "这个问题",
+		"chinese": "vấn đề này",
 		"english": "this problem",
 		"soundmark": "/ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "关于",
+		"chinese": "về",
 		"english": "about",
 		"soundmark": "/ə'baʊt/"
 	},
 	{
-		"chinese": "关于这个问题",
+		"chinese": "về vấn đề này",
 		"english": "about this problem",
 		"soundmark": "/ə'baʊt/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "关于这个问题的一些建议",
+		"chinese": "vài lời khuyên về vấn đề này",
 		"english": "some advice about this problem",
 		"soundmark": "/səm/ /əd'vaɪs/ /ə'baʊt/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "给",
+		"chinese": "đưa",
 		"english": "to give",
 		"soundmark": "/tə/ /ɡɪv/"
 	},
 	{
-		"chinese": "给我",
+		"chinese": "đưa cho tôi",
 		"english": "to give me",
 		"soundmark": "/tə/ /ɡɪv/ /mi/"
 	},
 	{
-		"chinese": "给我一些建议",
+		"chinese": "cho tôi vài lời khuyên",
 		"english": "to give me some advice",
 		"soundmark": "/tə/ /ɡɪv/ /mi/ /səm/ /əd'vaɪs/"
 	},
 	{
-		"chinese": "给我关于这个问题的一些建议",
+		"chinese": "cho tôi vài lời khuyên về vấn đề này",
 		"english": "to give me some advice about this problem",
 		"soundmark": "/tə/ /ɡɪv/ /mi/ /səm/ /əd'vaɪs/ /ə'baʊt/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "给我关于这个问题的一些建议（ing 形式）",
+		"chinese": "việc cho tôi vài lời khuyên về vấn đề này",
 		"english": "giving me some advice about this problem",
 		"soundmark": "/ɡɪviŋ/ /mi/ /səm/ /əd'vaɪs/ /ə'baʊt/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "他介意",
+		"chinese": "anh ấy ngại",
 		"english": "he minds",
 		"soundmark": "/hi/ /maɪndz/"
 	},
 	{
-		"chinese": "他不介意",
+		"chinese": "anh ấy không ngại",
 		"english": "he doesn't mind",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/"
 	},
 	{
-		"chinese": "他不介意给我关于这个问题的一些建议",
+		"chinese": "anh ấy không ngại cho tôi vài lời khuyên về vấn đề này",
 		"english": "he doesn't mind giving me some advice about this problem",
 		"soundmark": "/hi/ /ˈdʌznt/ /maɪnd/ /ɡɪviŋ/ /mi/ /səm/ /əd'vaɪs/ /ə'baʊt/ /ðɪs/ /'prɑbləm/"
 	}

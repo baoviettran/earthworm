@@ -1,636 +1,636 @@
 [
 	{
-		"chinese": "解决",
+		"chinese": "giải quyết",
 		"english": "to solve",
 		"soundmark": "/tə/ /sɔlv/"
 	},
 	{
-		"chinese": "解决(ed形式)",
+		"chinese": "đã giải quyết",
 		"english": "solved",
 		"soundmark": "/sɔlvd/"
 	},
 	{
-		"chinese": "被解决",
+		"chinese": "được giải quyết",
 		"english": "be solved",
 		"soundmark": "/bi/ /sɔlvd/"
 	},
 	{
-		"chinese": "那个问题",
+		"chinese": "vấn đề đó",
 		"english": "the problem",
 		"soundmark": "/ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "那个问题被解决",
+		"chinese": "vấn đề được giải quyết",
 		"english": "the problem is solved",
 		"soundmark": "/ðə/ /'prɑbləm/ /ɪz/ /sɔlvd/"
 	},
 	{
-		"chinese": "(已经)被解决",
+		"chinese": "đã được giải quyết rồi",
 		"english": "has been solved",
 		"soundmark": "/hæz/ /bɪn/ /sɔlvd/"
 	},
 	{
-		"chinese": "那个问题(已经)被解决",
+		"chinese": "vấn đề đã được giải quyết rồi",
 		"english": "the problem has been solved",
 		"soundmark": "/ðə/ /'prɑbləm/ /hæz/ /bɪn/ /sɔlvd/"
 	},
 	{
-		"chinese": "(过去已经)被解决",
+		"chinese": "đã được giải quyết từ trước",
 		"english": "had been solved",
 		"soundmark": "/hæd/ /bɪn/ /sɔlvd/"
 	},
 	{
-		"chinese": "那个问题(过去已经)被解决",
+		"chinese": "vấn đề đã được giải quyết từ trước",
 		"english": "the problem had been solved",
 		"soundmark": "/ðə/ /'prɑbləm/ /hæd/ /bɪn/ /sɔlvd/"
 	},
 	{
-		"chinese": "通过他",
+		"chinese": "bởi anh ấy",
 		"english": "by him",
 		"soundmark": "/baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "那个问题(过去已经)通过他被解决",
+		"chinese": "vấn đề đã được anh ấy giải quyết từ trước",
 		"english": "the problem had been solved by him",
 		"soundmark": "/ðə/ /'prɑbləm/ /hæd/ /bɪn/ /sɔlvd/ /baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "其他",
+		"chinese": "khác",
 		"english": "else",
 		"soundmark": "/ɛls/"
 	},
 	{
-		"chinese": "任何人",
+		"chinese": "bất kỳ ai",
 		"english": "anyone",
 		"soundmark": "/'ɛnɪwʌn/"
 	},
 	{
-		"chinese": "其他任何人",
+		"chinese": "bất kỳ ai khác",
 		"english": "anyone else",
 		"soundmark": "/'ɛnɪwʌn/ /ɛls/"
 	},
 	{
-		"chinese": "注意到",
+		"chinese": "nhận ra",
 		"english": "to notice",
 		"soundmark": "/tə/ /ˈnotɪs/"
 	},
 	{
-		"chinese": "注意到(过去)",
+		"chinese": "đã nhận ra",
 		"english": "noticed",
 		"soundmark": "/ˈnotɪst/"
 	},
 	{
-		"chinese": "它",
+		"chinese": "nó",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "注意到(过去)它",
+		"chinese": "đã nhận ra nó",
 		"english": "noticed it",
 		"soundmark": "/ˈnotɪst/ /ɪt/"
 	},
 	{
-		"chinese": "其他任何人注意到(过去)它",
+		"chinese": "bất kỳ ai khác đã nhận ra nó",
 		"english": "anyone else noticed it",
 		"soundmark": "/'ɛnɪwʌn/ /ɛls/ /ˈnotɪst/ /ɪt/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在其他任何人注意到(过去)它之前",
+		"chinese": "trước khi bất kỳ ai khác nhận ra nó",
 		"english": "before anyone else noticed it",
 		"soundmark": "/bɪ'fɔr/ /'ɛnɪwʌn/ /ɛls/ /ˈnotɪst/ /ɪt/"
 	},
 	{
-		"chinese": "那个问题(过去已经)被他解决",
+		"chinese": "vấn đề đã được anh ấy giải quyết từ trước",
 		"english": "the problem had been solved by him",
 		"soundmark": "/ðə/ /'prɑbləm/ /hæd/ /bɪn/ /sɔlvd/ /baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "在其他任何人注意到(过去)它之前那个问题(过去已经)被他解决",
+		"chinese": "vấn đề đã được anh ấy giải quyết trước khi bất kỳ ai khác nhận ra nó",
 		"english": "the problem had been solved by him before anyone else noticed it",
 		"soundmark": "/ðə/ /'prɑbləm/ /hæd/ /bɪn/ /sɔlvd/ /baɪ/ /hɪm/ /bɪ'fɔr/ /'ɛnɪwʌn/ /ɛls/ /ˈnotɪst/ /ɪt/"
 	},
 	{
-		"chinese": "粉刷",
+		"chinese": "sơn",
 		"english": "to paint",
 		"soundmark": "/tə/ /pent/"
 	},
 	{
-		"chinese": "粉刷(ed形式)",
+		"chinese": "đã sơn",
 		"english": "painted",
 		"soundmark": "/ˈpentɪd/"
 	},
 	{
-		"chinese": "被粉刷",
+		"chinese": "được sơn",
 		"english": "be painted",
 		"soundmark": "/bi/ /ˈpentɪd/"
 	},
 	{
-		"chinese": "(已经)被粉刷",
+		"chinese": "đã được sơn rồi",
 		"english": "has been painted",
 		"soundmark": "/hæz/ /bɪn/ /ˈpentɪd/"
 	},
 	{
-		"chinese": "(过去已经)被粉刷",
+		"chinese": "đã được sơn từ trước",
 		"english": "had been painted",
 		"soundmark": "/hæd/ /bɪn/ /ˈpentɪd/"
 	},
 	{
-		"chinese": "那个房子",
+		"chinese": "ngôi nhà",
 		"english": "the house",
 		"soundmark": "/ðə/ /haʊs/"
 	},
 	{
-		"chinese": "那个房子(过去已经)被粉刷",
+		"chinese": "ngôi nhà đã được sơn từ trước",
 		"english": "the house had been painted",
 		"soundmark": "/ðə/ /haʊs/ /hæd/ /bɪn/ /ˈpentɪd/"
 	},
 	{
-		"chinese": "搬",
+		"chinese": "chuyển",
 		"english": "to move",
 		"soundmark": "/tə/ /muv/"
 	},
 	{
-		"chinese": "搬(过去)",
+		"chinese": "đã chuyển",
 		"english": "moved",
 		"soundmark": "/muvd/"
 	},
 	{
-		"chinese": "他们搬(过去)",
+		"chinese": "họ đã chuyển",
 		"english": "they moved",
 		"soundmark": "/ðe/ /muvd/"
 	},
 	{
-		"chinese": "往里面",
+		"chinese": "vào",
 		"english": "in",
 		"soundmark": "/ɪn/"
 	},
 	{
-		"chinese": "他们搬(过去)进去",
+		"chinese": "họ đã chuyển vào",
 		"english": "they moved in",
 		"soundmark": "/ðe/ /muvd/ /ɪn/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在他们搬(过去)进去之前",
+		"chinese": "trước khi họ chuyển vào",
 		"english": "before they moved in",
 		"soundmark": "/bɪ'fɔr/ /ðe/ /muvd/ /ɪn/"
 	},
 	{
-		"chinese": "那个房子(过去已经)被粉刷",
+		"chinese": "ngôi nhà đã được sơn từ trước",
 		"english": "the house had been painted",
 		"soundmark": "/ðə/ /haʊs/ /hæd/ /bɪn/ /ˈpentɪd/"
 	},
 	{
-		"chinese": "在他们搬(过去)进去之前那个房子(过去已经)被粉刷",
+		"chinese": "ngôi nhà đã được sơn trước khi họ chuyển vào",
 		"english": "the house had been painted before they moved in",
 		"soundmark": "/ðə/ /haʊs/ /hæd/ /bɪn/ /ˈpentɪd/ /bɪ'fɔr/ /ðe/ /muvd/ /ɪn/"
 	},
 	{
-		"chinese": "建造",
+		"chinese": "xây dựng",
 		"english": "to build",
 		"soundmark": "/tə/ /bɪld/"
 	},
 	{
-		"chinese": "建筑物",
+		"chinese": "tòa nhà",
 		"english": "building",
 		"soundmark": "/'bɪldɪŋ/"
 	},
 	{
-		"chinese": "那个建筑物",
+		"chinese": "tòa nhà đó",
 		"english": "the building",
 		"soundmark": "/ðə/ /'bɪldɪŋ/"
 	},
 	{
-		"chinese": "疏散",
+		"chinese": "sơ tán",
 		"english": "to evacuate",
 		"soundmark": "/tə/ /ɪˈvækjuet/"
 	},
 	{
-		"chinese": "疏散(ed形式)",
+		"chinese": "đã sơ tán",
 		"english": "evacuated",
 		"soundmark": "/ɪˈvækjuetɪd/"
 	},
 	{
-		"chinese": "被疏散",
+		"chinese": "được sơ tán",
 		"english": "be evacuated",
 		"soundmark": "/bi/ /ɪˈvækjuetɪd/"
 	},
 	{
-		"chinese": "(过去已经)被疏散",
+		"chinese": "đã được sơ tán từ trước",
 		"english": "had been evacuated",
 		"soundmark": "/hæd/ /bɪn/ /ɪˈvækjuetɪd/"
 	},
 	{
-		"chinese": "那个建筑物(过去已经)被疏散",
+		"chinese": "tòa nhà đó đã được sơ tán từ trước",
 		"english": "the building had been evacuated",
 		"soundmark": "/ðə/ /'bɪldɪŋ/ /hæd/ /bɪn/ /ɪˈvækjuetɪd/"
 	},
 	{
-		"chinese": "火",
+		"chinese": "lửa",
 		"english": "fire",
 		"soundmark": "/ˈfaɪər/"
 	},
 	{
-		"chinese": "蔓延",
+		"chinese": "lan rộng",
 		"english": "to spread",
 		"soundmark": "/tə/ /sprɛd/"
 	},
 	{
-		"chinese": "蔓延(过去)",
+		"chinese": "đã lan rộng",
 		"english": "spread",
 		"soundmark": "/sprɛd/"
 	},
 	{
-		"chinese": "火势蔓延(过去)",
+		"chinese": "đám cháy đã lan rộng",
 		"english": "the fire spread",
 		"soundmark": "/ðə/ /ˈfaɪər/ /sprɛd/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在火势蔓延(过去)之前",
+		"chinese": "trước khi đám cháy lan rộng",
 		"english": "before the fire spread",
 		"soundmark": "/bɪ'fɔr/ /ðə/ /ˈfaɪər/ /sprɛd/"
 	},
 	{
-		"chinese": "那个建筑物(过去已经)被疏散",
+		"chinese": "tòa nhà đó đã được sơ tán từ trước",
 		"english": "the building had been evacuated",
 		"soundmark": "/ðə/ /'bɪldɪŋ/ /hæd/ /bɪn/ /ɪˈvækjuetɪd/"
 	},
 	{
-		"chinese": "在火势蔓延(过去)之前那个建筑物(过去已经)被疏散",
+		"chinese": "tòa nhà đó đã được sơ tán trước khi đám cháy lan rộng",
 		"english": "the building had been evacuated before the fire spread",
 		"soundmark": "/ðə/ /'bɪldɪŋ/ /hæd/ /bɪn/ /ɪˈvækjuetɪd/ /bɪ'fɔr/ /ðə/ /ˈfaɪər/ /sprɛd/"
 	},
 	{
-		"chinese": "停车",
+		"chinese": "đỗ xe",
 		"english": "to park",
 		"soundmark": "/tə/ /pɑrk/"
 	},
 	{
-		"chinese": "停车(ed形式)",
+		"chinese": "đã đỗ",
 		"english": "parked",
 		"soundmark": "/pɑrkt/"
 	},
 	{
-		"chinese": "(过去已经)被停",
+		"chinese": "đã được đỗ từ trước",
 		"english": "had been parked",
 		"soundmark": "/hæd/ /bɪn/ /pɑrkt/"
 	},
 	{
-		"chinese": "那辆车",
+		"chinese": "chiếc xe",
 		"english": "the car",
 		"soundmark": "/ðə/ /kɑr/"
 	},
 	{
-		"chinese": "那辆车(过去已经)被停",
+		"chinese": "chiếc xe đã được đỗ từ trước",
 		"english": "the car had been parked",
 		"soundmark": "/ðə/ /kɑr/ /hæd/ /bɪn/ /pɑrkt/"
 	},
 	{
-		"chinese": "车库",
+		"chinese": "nhà để xe",
 		"english": "garage",
 		"soundmark": "/ɡəˈrɑʒ/"
 	},
 	{
-		"chinese": "在车库里",
+		"chinese": "trong nhà để xe",
 		"english": "in the garage",
 		"soundmark": "/ɪn/ /ðə/ /ɡəˈrɑʒ/"
 	},
 	{
-		"chinese": "那辆车(过去已经)被停在车库里",
+		"chinese": "chiếc xe đã được đỗ trong nhà để xe từ trước",
 		"english": "the car had been parked in the garage",
 		"soundmark": "/ðə/ /kɑr/ /hæd/ /bɪn/ /pɑrkt/ /ɪn/ /ðə/ /ɡəˈrɑʒ/"
 	},
 	{
-		"chinese": "暴风雨",
+		"chinese": "cơn bão",
 		"english": "storm",
 		"soundmark": "/stɔrm/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在暴风雨之前",
+		"chinese": "trước cơn bão",
 		"english": "before the storm",
 		"soundmark": "/bɪ'fɔr/ /ðə/ /stɔrm/"
 	},
 	{
-		"chinese": "在暴风雨之前那辆车(过去已经)被停在车库里",
+		"chinese": "chiếc xe đã được đỗ trong nhà để xe trước cơn bão",
 		"english": "the car had been parked in the garage before the storm",
 		"soundmark": "/ðə/ /kɑr/ /hæd/ /bɪn/ /pɑrkt/ /ɪn/ /ðə/ /ɡəˈrɑʒ/ /bɪ'fɔr/ /ðə/ /stɔrm/"
 	},
 	{
-		"chinese": "建造",
+		"chinese": "xây dựng",
 		"english": "to constructe",
 		"soundmark": "/tə/ /kənˈstrʌkt/"
 	},
 	{
-		"chinese": "建造(ed形式)",
+		"chinese": "được xây dựng",
 		"english": "constructed",
 		"soundmark": "/kənˈstrʌktɪd/"
 	},
 	{
-		"chinese": "被建造",
+		"chinese": "được xây dựng",
 		"english": "be constructed",
 		"soundmark": "/bi/ /kənˈstrʌktɪd/"
 	},
 	{
-		"chinese": "(过去已经)被建造",
+		"chinese": "đã được xây dựng từ trước",
 		"english": "had been constructed",
 		"soundmark": "/hæd/ /bɪn/ /kənˈstrʌktɪd/"
 	},
 	{
-		"chinese": "那座桥",
+		"chinese": "cây cầu",
 		"english": "the bridge",
 		"soundmark": "/ðə/ /brɪdʒ/"
 	},
 	{
-		"chinese": "那座桥(过去已经)被建造",
+		"chinese": "cây cầu đã được xây dựng từ trước",
 		"english": "the bridge had been constructed",
 		"soundmark": "/ðə/ /brɪdʒ/ /hæd/ /bɪn/ /kənˈstrʌktɪd/"
 	},
 	{
-		"chinese": "雨",
+		"chinese": "mưa",
 		"english": "rain",
 		"soundmark": "/ren/"
 	},
 	{
-		"chinese": "多雨的",
+		"chinese": "có mưa",
 		"english": "rainy",
 		"soundmark": "/'reni/"
 	},
 	{
-		"chinese": "季节",
+		"chinese": "mùa",
 		"english": "season",
 		"soundmark": "/'sizn/"
 	},
 	{
-		"chinese": "雨季",
+		"chinese": "mùa mưa",
 		"english": "rainy season",
 		"soundmark": "/'reni/ /'sizn/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在雨季之前",
+		"chinese": "trước mùa mưa",
 		"english": "before the rainy season",
 		"soundmark": "/bɪ'fɔr/ /ðə/ /'reni/ /'sizn/"
 	},
 	{
-		"chinese": "那座桥(过去已经)被建造",
+		"chinese": "cây cầu đã được xây dựng từ trước",
 		"english": "the bridge had been constructed",
 		"soundmark": "/ðə/ /brɪdʒ/ /hæd/ /bɪn/ /kənˈstrʌktɪd/"
 	},
 	{
-		"chinese": "在雨季之前那座桥(过去已经)被建造",
+		"chinese": "cây cầu đã được xây dựng trước mùa mưa",
 		"english": "the bridge had been constructed before the rainy season",
 		"soundmark": "/ðə/ /brɪdʒ/ /hæd/ /bɪn/ /kənˈstrʌktɪd/ /bɪ'fɔr/ /ðə/ /'reni/ /'sizn/"
 	},
 	{
-		"chinese": "纠正",
+		"chinese": "sửa",
 		"english": "to correct",
 		"soundmark": "/tə/ /kə'rɛkt/"
 	},
 	{
-		"chinese": "纠正(ed形式)",
+		"chinese": "đã sửa",
 		"english": "corrected",
 		"soundmark": "/kə'rɛktɪd/"
 	},
 	{
-		"chinese": "被纠正",
+		"chinese": "được sửa",
 		"english": "be corrected",
 		"soundmark": "/bi/ /kə'rɛktɪd/"
 	},
 	{
-		"chinese": "(过去已经)被纠正",
+		"chinese": "đã được sửa từ trước",
 		"english": "had been corrected",
 		"soundmark": "/hæd/ /bɪn/ /kə'rɛktɪd/"
 	},
 	{
-		"chinese": "错误",
+		"chinese": "lỗi",
 		"english": "error",
 		"soundmark": "/ˈɛrər/"
 	},
 	{
-		"chinese": "那个错误(过去已经)被纠正",
+		"chinese": "lỗi đó đã được sửa từ trước",
 		"english": "the error had been corrected",
 		"soundmark": "/ði/ /ˈɛrər/ /hæd/ /bɪn/ /kə'rɛktɪd/"
 	},
 	{
-		"chinese": "提交",
+		"chinese": "nộp",
 		"english": "to submit",
 		"soundmark": "/tə/ /səbˈmɪt/"
 	},
 	{
-		"chinese": "提交(ed形式)",
+		"chinese": "đã nộp",
 		"english": "submitted",
 		"soundmark": "/səbˈmɪtɪd/"
 	},
 	{
-		"chinese": "被提交",
+		"chinese": "được nộp",
 		"english": "be submitted",
 		"soundmark": "/bi/ /səbˈmɪtɪd/"
 	},
 	{
-		"chinese": "报告",
+		"chinese": "báo cáo",
 		"english": "report",
 		"soundmark": "/rɪ'pɔrt/"
 	},
 	{
-		"chinese": "那个报告(过去)被提交",
+		"chinese": "bản báo cáo đã được nộp",
 		"english": "the report was submitted",
 		"soundmark": "/ðə/ /rɪ'pɔrt/ /wəz/ /səbˈmɪtɪd/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在那个报告(过去)被提交之前",
+		"chinese": "trước khi bản báo cáo được nộp",
 		"english": "before the report was submitted",
 		"soundmark": "/bɪ'fɔr/ /ðə/ /rɪ'pɔrt/ /wəz/ /səbˈmɪtɪd/"
 	},
 	{
-		"chinese": "那个错误(过去已经)被纠正",
+		"chinese": "lỗi đó đã được sửa từ trước",
 		"english": "the error had been corrected",
 		"soundmark": "/ði/ /ˈɛrər/ /hæd/ /bɪn/ /kə'rɛktɪd/"
 	},
 	{
-		"chinese": "在那个报告(过去)被提交之前那个错误(过去已经)被纠正",
+		"chinese": "lỗi đó đã được sửa trước khi bản báo cáo được nộp",
 		"english": "the error had been corrected before the report was submitted",
 		"soundmark": "/ði/ /ˈɛrər/ /hæd/ /bɪn/ /kə'rɛktɪd/ /bɪ'fɔr/ /ðə/ /rɪ'pɔrt/ /wəz/ /səbˈmɪtɪd/"
 	},
 	{
-		"chinese": "卖",
+		"chinese": "bán",
 		"english": "to sell",
 		"soundmark": "/tə/ /sɛl/"
 	},
 	{
-		"chinese": "卖光",
+		"chinese": "bán hết",
 		"english": "to sell out",
 		"soundmark": "/tə/ /sɛl/ /aʊt/"
 	},
 	{
-		"chinese": "卖光(ed形式)",
+		"chinese": "đã bán hết",
 		"english": "sold out",
 		"soundmark": "/sold/ /aʊt/"
 	},
 	{
-		"chinese": "被卖光",
+		"chinese": "được bán hết",
 		"english": "be sold out",
 		"soundmark": "/bi/ /sold/ /aʊt/"
 	},
 	{
-		"chinese": "(过去已经)被卖光了",
+		"chinese": "đã được bán hết từ trước",
 		"english": "had been sold out",
 		"soundmark": "/hæd/ /bɪn/ /sold/ /aʊt/"
 	},
 	{
-		"chinese": "票",
+		"chinese": "vé",
 		"english": "ticket",
 		"soundmark": "/'tɪkɪt/"
 	},
 	{
-		"chinese": "那些票",
+		"chinese": "những tấm vé",
 		"english": "the tickets",
 		"soundmark": "/ðə/ /'tɪkɪts/"
 	},
 	{
-		"chinese": "那些票(过去已经)被卖光了",
+		"chinese": "vé đã được bán hết từ trước",
 		"english": "the tickets had been sold out",
 		"soundmark": "/ðə/ /'tɪkɪts/ /hæd/ /bɪn/ /sold/ /aʊt/"
 	},
 	{
-		"chinese": "到达",
+		"chinese": "đến nơi",
 		"english": "to arrive",
 		"soundmark": "/tə/ /ə'raɪv/"
 	},
 	{
-		"chinese": "达到(过去)",
+		"chinese": "đã đến",
 		"english": "arrived",
 		"soundmark": "/ə'raɪvd/"
 	},
 	{
-		"chinese": "我们到达(过去)",
+		"chinese": "chúng tôi đã đến",
 		"english": "we arrived",
 		"soundmark": "/wi/ /ə'raɪvd/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "lúc",
 		"english": "the time",
 		"soundmark": "/ðə/ /taɪm/"
 	},
 	{
-		"chinese": "我们到达(过去)的时间",
+		"chinese": "lúc chúng tôi đến",
 		"english": "the time we arrived",
 		"soundmark": "/ðə/ /taɪm/ /wi/ /ə'raɪvd/"
 	},
 	{
-		"chinese": "在我们到达(过去)的时间",
+		"chinese": "vào lúc chúng tôi đến",
 		"english": "by the time we arrived",
 		"soundmark": "/baɪ/ /ðə/ /taɪm/ /wi/ /ə'raɪvd/"
 	},
 	{
-		"chinese": "那些票(过去已经)被卖光了",
+		"chinese": "vé đã được bán hết từ trước",
 		"english": "the tickets had been sold out",
 		"soundmark": "/ðə/ /'tɪkɪts/ /hæd/ /bɪn/ /sold/ /aʊt/"
 	},
 	{
-		"chinese": "在我们到达(过去)的时间那些票(过去已经)被卖光了",
+		"chinese": "vé đã được bán hết vào lúc chúng tôi đến",
 		"english": "the tickets had been sold out by the time we arrived",
 		"soundmark": "/ðə/ /'tɪkɪts/ /hæd/ /bɪn/ /sold/ /aʊt/ /baɪ/ /ðə/ /taɪm/ /wi/ /ə'raɪvd/"
 	},
 	{
-		"chinese": "改变",
+		"chinese": "thay đổi",
 		"english": "to change",
 		"soundmark": "/tə/ /tʃendʒ/"
 	},
 	{
-		"chinese": "改变(ed形式)",
+		"chinese": "đã thay đổi",
 		"english": "changed",
 		"soundmark": "/tʃendʒd/"
 	},
 	{
-		"chinese": "被改变",
+		"chinese": "được thay đổi",
 		"english": "be changed",
 		"soundmark": "/bi/ /tʃendʒd/"
 	},
 	{
-		"chinese": "(过去已经)被改变",
+		"chinese": "đã được thay đổi từ trước",
 		"english": "had been changed",
 		"soundmark": "/hæd/ /bɪn/ /tʃendʒd/"
 	},
 	{
-		"chinese": "密码",
+		"chinese": "mật khẩu",
 		"english": "password",
 		"soundmark": "/ˈpæswɝd/"
 	},
 	{
-		"chinese": "那个密码(过去已经)被改变",
+		"chinese": "mật khẩu đã được thay đổi từ trước",
 		"english": "the password had been changed",
 		"soundmark": "/ðə/ /ˈpæswɝd/ /hæd/ /bɪn/ /tʃendʒd/"
 	},
 	{
-		"chinese": "非法入侵",
+		"chinese": "tấn công mạng",
 		"english": "to hack",
 		"soundmark": "/tə/ /hæk/"
 	},
 	{
-		"chinese": "非法入侵(ed形式)",
+		"chinese": "đã tấn công mạng",
 		"english": "hacked",
 		"soundmark": "/hækt/"
 	},
 	{
-		"chinese": "被非法入侵",
+		"chinese": "bị tấn công mạng",
 		"english": "be hacked",
 		"soundmark": "/bi/ /hækt/"
 	},
 	{
-		"chinese": "系统",
+		"chinese": "hệ thống",
 		"english": "system",
 		"soundmark": "/ˈsɪstəm/"
 	},
 	{
-		"chinese": "系统被(过去)非法入侵",
+		"chinese": "hệ thống đã bị tấn công mạng",
 		"english": "the system was hacked",
 		"soundmark": "/ðə/ /ˈsɪstəm/ /wəz/ /hækt/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在系统被(过去)非法入侵之前",
+		"chinese": "trước khi hệ thống bị tấn công mạng",
 		"english": "before the system was hacked",
 		"soundmark": "/bɪ'fɔr/ /ðə/ /ˈsɪstəm/ /wəz/ /hækt/"
 	},
 	{
-		"chinese": "那个密码(过去已经)被改变",
+		"chinese": "mật khẩu đã được thay đổi từ trước",
 		"english": "the password had been changed",
 		"soundmark": "/ðə/ /ˈpæswɝd/ /hæd/ /bɪn/ /tʃendʒd/"
 	},
 	{
-		"chinese": "在系统被(过去)非法入侵之前那个密码(过去已经)被改变",
+		"chinese": "mật khẩu đã được thay đổi trước khi hệ thống bị tấn công mạng",
 		"english": "the password had been changed before the system was hacked",
 		"soundmark": "/ðə/ /ˈpæswɝd/ /hæd/ /bɪn/ /tʃendʒd/ /bɪ'fɔr/ /ðə/ /ˈsɪstəm/ /wəz/ /hækt/"
 	}

@@ -1,786 +1,786 @@
 [
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "承诺",
+		"chinese": "lời hứa",
 		"english": "promise",
 		"soundmark": "/'prɑmɪs/"
 	},
 	{
-		"chinese": "做一个承诺",
+		"chinese": "hứa một lời hứa",
 		"english": "to make a promise",
 		"soundmark": "/tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "需要",
+		"chinese": "cần",
 		"english": "need",
 		"soundmark": "/nid/"
 	},
 	{
-		"chinese": "你需要",
+		"chinese": "bạn cần",
 		"english": "you need",
 		"soundmark": "/ju/ /nid/"
 	},
 	{
-		"chinese": "你需要做一个承诺",
+		"chinese": "Bạn cần hứa một lời hứa",
 		"english": "you need to make a promise",
 		"soundmark": "/ju/ /nid/ /tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "做一个承诺",
+		"chinese": "hứa một lời hứa",
 		"english": "to make a promise",
 		"soundmark": "/tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "我想要你",
+		"chinese": "tôi muốn bạn",
 		"english": "I want you",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/"
 	},
 	{
-		"chinese": "我想要你做一个承诺",
+		"chinese": "Tôi muốn bạn hứa một lời hứa",
 		"english": "I want you to make a promise",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "不",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "我不想要你做一个承诺",
+		"chinese": "Tôi không muốn bạn hứa một lời hứa",
 		"english": "I don't want you to make a promise",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /ju/ /tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "承诺",
+		"chinese": "lời hứa",
 		"english": "promise",
 		"soundmark": "/'prɑmɪs/"
 	},
 	{
-		"chinese": "这个承诺",
+		"chinese": "lời hứa này",
 		"english": "the promise",
 		"soundmark": "/ðə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "遵守这个承诺",
+		"chinese": "giữ lời hứa này",
 		"english": "to keep the promise",
 		"soundmark": "/tə/ /kip/ /ðə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "你需要",
+		"chinese": "bạn cần",
 		"english": "you need",
 		"soundmark": "/ju/ /nid/"
 	},
 	{
-		"chinese": "你需要遵守这个承诺",
+		"chinese": "Bạn cần giữ lời hứa này",
 		"english": "you need to keep the promise",
 		"soundmark": "/ju/ /nid/ /tə/ /kip/ /ðə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "能够",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kæn/"
 	},
 	{
-		"chinese": "你能够遵守这个承诺",
+		"chinese": "Bạn có thể giữ lời hứa này",
 		"english": "you can keep the promise",
 		"soundmark": "/ju/ /kæn/ /kip/ /ðə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "不能",
+		"chinese": "không thể",
 		"english": "can't",
 		"soundmark": "/kænt/"
 	},
 	{
-		"chinese": "你不能遵守这个承诺",
+		"chinese": "Bạn không thể giữ lời hứa này",
 		"english": "you can't keep the promise",
 		"soundmark": "/ju/ /kænt/ /kip/ /ðə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "你不能遵守的这个承诺",
+		"chinese": "lời hứa mà bạn không thể giữ",
 		"english": "the promise you can't keep",
 		"soundmark": "/ðə/ /'prɑmɪs/ /ju/ /kænt/ /kip/"
 	},
 	{
-		"chinese": "你不能遵守",
+		"chinese": "bạn không thể giữ",
 		"english": "you can't keep",
 		"soundmark": "/ju/ /kænt/ /kip/"
 	},
 	{
-		"chinese": "我不想要你做一个承诺",
+		"chinese": "Tôi không muốn bạn hứa một lời hứa",
 		"english": "I don't want you to make a promise",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /ju/ /tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "我不想要你做一个你不能遵守的承诺",
+		"chinese": "Tôi không muốn bạn hứa một lời hứa mà bạn không thể giữ",
 		"english": "I don't want you to make a promise you can't keep",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /ju/ /tə/ /mek/ /ə/ /'prɑmɪs/ /ju/ /kænt/ /kip/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "安静",
+		"chinese": "yên lặng",
 		"english": "quiet",
 		"soundmark": "/'kwaɪət/"
 	},
 	{
-		"chinese": "保持安静",
+		"chinese": "giữ yên lặng",
 		"english": "to keep quiet",
 		"soundmark": "/tə/ /kip/ /'kwaɪət/"
 	},
 	{
-		"chinese": "你必须保持安静",
+		"chinese": "Bạn phải giữ yên lặng",
 		"english": "you have to keep quiet",
 		"soundmark": "/ju/ /hæv/ /tə/ /kip/ /'kwaɪət/"
 	},
 	{
-		"chinese": "鱼",
+		"chinese": "cá",
 		"english": "fish",
 		"soundmark": "/fɪʃ/"
 	},
 	{
-		"chinese": "钓鱼",
+		"chinese": "câu cá",
 		"english": "to fish",
 		"soundmark": "/tə/ /fɪʃ/"
 	},
 	{
-		"chinese": "钓鱼(ing形式）",
+		"chinese": "việc câu cá",
 		"english": "fishing",
 		"soundmark": "/'fɪʃɪŋ/"
 	},
 	{
-		"chinese": "正在钓鱼",
+		"chinese": "đang câu cá",
 		"english": "be fishing",
 		"soundmark": "/bi/ /'fɪʃɪŋ/"
 	},
 	{
-		"chinese": "你（现在）正在钓鱼",
+		"chinese": "bạn đang câu cá",
 		"english": "you are fishing",
 		"soundmark": "/ju/ /ɚ/ /'fɪʃɪŋ/"
 	},
 	{
-		"chinese": "当......时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当你（现在）正在钓鱼的时候",
+		"chinese": "khi bạn đang câu cá",
 		"english": "when you are fishing",
 		"soundmark": "/wɛn/ /ju/ /ɚ/ /'fɪʃɪŋ/"
 	},
 	{
-		"chinese": "你必须保持安静",
+		"chinese": "Bạn phải giữ yên lặng",
 		"english": "you have to keep quiet",
 		"soundmark": "/ju/ /hæv/ /tə/ /kip/ /'kwaɪət/"
 	},
 	{
-		"chinese": "你必须保持安静当你（现在）正在钓鱼的时候",
+		"chinese": "bạn phải giữ im lặng khi bạn đang câu cá",
 		"english": "you have to keep quiet when you are fishing",
 		"soundmark": "/ju/ /hæv/ /tə/ /kip/ /'kwaɪət/ /wɛn/ /ju/ /ɚ/ /'fɪʃɪŋ/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "秘密",
+		"chinese": "bí mật",
 		"english": "secret",
 		"soundmark": "/'sikrət/"
 	},
 	{
-		"chinese": "保守一个秘密",
+		"chinese": "giữ một bí mật",
 		"english": "to keep a secret",
 		"soundmark": "/tə/ /kip/ /ə/ /'sikrət/"
 	},
 	{
-		"chinese": "我们的",
+		"chinese": "của chúng tôi",
 		"english": "our",
 		"soundmark": "/'aʊɚ/"
 	},
 	{
-		"chinese": "我们的秘密",
+		"chinese": "bí mật của chúng ta",
 		"english": "our secret",
 		"soundmark": "/'aʊɚ/ /'sikrət/"
 	},
 	{
-		"chinese": "保守我们的秘密",
+		"chinese": "giữ bí mật của chúng ta",
 		"english": "to keep our secret",
 		"soundmark": "/tə/ /kip/ /'aʊɚ/ /'sikrət/"
 	},
 	{
-		"chinese": "你必须保守我们的秘密",
+		"chinese": "bạn phải giữ bí mật của chúng ta",
 		"english": "you have to keep our secret",
 		"soundmark": "/ju/ /hæv/ /tə/ /kip/ /'aʊɚ/ /'sikrət/"
 	},
 	{
-		"chinese": "保守一个秘密",
+		"chinese": "giữ một bí mật",
 		"english": "to keep a secret",
 		"soundmark": "/tə/ /kip/ /ə/ /'sikrət/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "she",
 		"soundmark": "/ʃi/"
 	},
 	{
-		"chinese": "不可以",
+		"chinese": "không thể",
 		"english": "can't",
 		"soundmark": "/kænt/"
 	},
 	{
-		"chinese": "她不可以",
+		"chinese": "cô ấy không thể",
 		"english": "she can't",
 		"soundmark": "/ʃi/ /kænt/"
 	},
 	{
-		"chinese": "她不可以保守一个秘密",
+		"chinese": "cô ấy không thể giữ bí mật",
 		"english": "she can't keep a secret",
 		"soundmark": "/ʃi/ /kænt/ /kip/ /ə/ /'sikrət/"
 	},
 	{
-		"chinese": "分钟",
+		"chinese": "phút",
 		"english": "minute",
 		"soundmark": "/'mɪnɪt/"
 	},
 	{
-		"chinese": "五",
+		"chinese": "năm",
 		"english": "five",
 		"soundmark": "/faɪv/"
 	},
 	{
-		"chinese": "五分钟",
+		"chinese": "năm phút",
 		"english": "five minutes",
 		"soundmark": "/faɪv/ /'mɪnɪts/"
 	},
 	{
-		"chinese": "她不可以保守一个秘密五分钟",
+		"chinese": "cô ấy không thể giữ bí mật trong năm phút",
 		"english": "she can't keep a secret for five minutes",
 		"soundmark": "/ʃi/ /kænt/ /kip/ /ə/ /'sikrət/ /fɝ/ /faɪv/ /'mɪnɪts/"
 	},
 	{
-		"chinese": "说",
+		"chinese": "nói",
 		"english": "to say",
 		"soundmark": "/tə/ /seɪ/"
 	},
 	{
-		"chinese": "她（过去）说",
+		"chinese": "cô ấy đã nói",
 		"english": "she said",
 		"soundmark": "/ʃi/ /sɛd/"
 	},
 	{
-		"chinese": "她（过去）说她不可以保守一个秘密五分钟",
+		"chinese": "cô ấy đã nói rằng cô ấy không thể giữ bí mật trong năm phút",
 		"english": "she said she can't keep a secret for five minutes",
 		"soundmark": "/ʃi/ /sɛd/ /ʃi/ /kænt/ /kip/ /ə/ /'sikrət/ /fɝ/ /faɪv/ /'mɪnɪts/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "平衡",
+		"chinese": "sự cân bằng",
 		"english": "balance",
 		"soundmark": "/'bæləns/"
 	},
 	{
-		"chinese": "保持平衡",
+		"chinese": "giữ cân bằng",
 		"english": "to keep balance",
 		"soundmark": "/tə/ /kip/ /'bæləns/"
 	},
 	{
-		"chinese": "好的",
+		"chinese": "tốt",
 		"english": "good",
 		"soundmark": "/ɡʊd/"
 	},
 	{
-		"chinese": "保持一个好的平衡",
+		"chinese": "giữ một sự cân bằng tốt",
 		"english": "to keep a good balance",
 		"soundmark": "/tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/"
 	},
 	{
-		"chinese": "工作",
+		"chinese": "công việc",
 		"english": "work",
 		"soundmark": "/wɝk/"
 	},
 	{
-		"chinese": "生活",
+		"chinese": "cuộc sống",
 		"english": "life",
 		"soundmark": "/laɪf/"
 	},
 	{
-		"chinese": "和",
+		"chinese": "và",
 		"english": "and",
 		"soundmark": "/ənd/"
 	},
 	{
-		"chinese": "工作和生活",
+		"chinese": "công việc và cuộc sống",
 		"english": "work and life",
 		"soundmark": "/wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "在......之间",
+		"chinese": "giữa",
 		"english": "between",
 		"soundmark": "/bɪ'twin/"
 	},
 	{
-		"chinese": "在工作和生活之间",
+		"chinese": "giữa công việc và cuộc sống",
 		"english": "between work and life",
 		"soundmark": "/bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "保持一个好的平衡",
+		"chinese": "giữ một sự cân bằng tốt",
 		"english": "to keep a good balance",
 		"soundmark": "/tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/"
 	},
 	{
-		"chinese": "在工作和生活之间保持一个好的平衡",
+		"chinese": "giữ cân bằng tốt giữa công việc và cuộc sống",
 		"english": "to keep a good balance between work and life",
 		"soundmark": "/tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "你必须在工作和生活之间保持一个好的平衡",
+		"chinese": "bạn phải giữ cân bằng tốt giữa công việc và cuộc sống",
 		"english": "you have to keep a good balance between work and life",
 		"soundmark": "/ju/ /hæv/ /tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "困难的",
+		"chinese": "khó",
 		"english": "difficult",
 		"soundmark": "/'dɪfɪkəlt/"
 	},
 	{
-		"chinese": "它；这件事情",
+		"chinese": "nó; việc này",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "它是困难的",
+		"chinese": "nó khó",
 		"english": "it is difficult",
 		"soundmark": "/ɪt/ /ɪz/ /'dɪfɪkəlt/"
 	},
 	{
-		"chinese": "一个好的平衡",
+		"chinese": "một sự cân bằng tốt",
 		"english": "a good balance",
 		"soundmark": "/ə/ /ɡʊd/ /'bæləns/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "保持一个好的平衡",
+		"chinese": "giữ một sự cân bằng tốt",
 		"english": "to keep a good balance",
 		"soundmark": "/tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/"
 	},
 	{
-		"chinese": "工作和生活",
+		"chinese": "công việc và cuộc sống",
 		"english": "work and life",
 		"soundmark": "/wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "在......之间",
+		"chinese": "giữa",
 		"english": "between",
 		"soundmark": "/bɪ'twin/"
 	},
 	{
-		"chinese": "在工作和生活之间",
+		"chinese": "giữa công việc và cuộc sống",
 		"english": "between work and life",
 		"soundmark": "/bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "在工作和生活之间保持一个好的平衡",
+		"chinese": "giữ cân bằng tốt giữa công việc và cuộc sống",
 		"english": "to keep a good balance between work and life",
 		"soundmark": "/tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "它是困难的",
+		"chinese": "nó khó",
 		"english": "it is difficult",
 		"soundmark": "/ɪt/ /ɪz/ /'dɪfɪkəlt/"
 	},
 	{
-		"chinese": "在工作和生活之间保持一个好的平衡（它）是困难的",
+		"chinese": "thật khó để giữ cân bằng tốt giữa công việc và cuộc sống",
 		"english": "it is difficult to keep a good balance between work and life",
 		"soundmark": "/ɪt/ /ɪz/ /'dɪfɪkəlt/ /tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "在工作和生活之间保持一个好的平衡（它）是非常困难的",
+		"chinese": "thật rất khó để giữ cân bằng tốt giữa công việc và cuộc sống",
 		"english": "it is very difficult to keep a good balance between work and life",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /'dɪfɪkəlt/ /tə/ /kip/ /ə/ /ɡʊd/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "安静",
+		"chinese": "yên lặng",
 		"english": "quiet",
 		"soundmark": "/'kwaɪət/"
 	},
 	{
-		"chinese": "保持安静",
+		"chinese": "giữ yên lặng",
 		"english": "to keep quiet",
 		"soundmark": "/tə/ /kip/ /'kwaɪət/"
 	},
 	{
-		"chinese": "关于",
+		"chinese": "về",
 		"english": "about",
 		"soundmark": "/ə'baʊt/"
 	},
 	{
-		"chinese": "那件事",
+		"chinese": "chuyện đó",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "关于那件事",
+		"chinese": "về chuyện đó",
 		"english": "about it",
 		"soundmark": "/ə'baʊt/ /ɪt/"
 	},
 	{
-		"chinese": "对于那件事保持沉默",
+		"chinese": "giữ im lặng về chuyện đó",
 		"english": "to keep quiet about it",
 		"soundmark": "/tə/ /kip/ /'kwaɪət/ /ə'baʊt/ /ɪt/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "我（过去）告诉你",
+		"chinese": "tôi đã bảo bạn",
 		"english": "I told you",
 		"soundmark": "/aɪ/ /told/ /ju/"
 	},
 	{
-		"chinese": "我（过去）告诉你对于那件事保持沉默",
+		"chinese": "tôi đã bảo bạn giữ im lặng về chuyện đó",
 		"english": "I told you to keep quiet about it",
 		"soundmark": "/aɪ/ /told/ /ju/ /tə/ /kip/ /'kwaɪət/ /ə'baʊt/ /ɪt/"
 	},
 	{
-		"chinese": "计划",
+		"chinese": "kế hoạch",
 		"english": "plan",
 		"soundmark": "/plæn/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的计划",
+		"chinese": "kế hoạch của tôi",
 		"english": "my plan",
 		"soundmark": "/maɪ/ /plæn/"
 	},
 	{
-		"chinese": "关于我的计划",
+		"chinese": "về kế hoạch của tôi",
 		"english": "about my plan",
 		"soundmark": "/ə'baʊt/ /maɪ/ /plæn/"
 	},
 	{
-		"chinese": "保持沉默",
+		"chinese": "giữ im lặng",
 		"english": "to keep quiet",
 		"soundmark": "/tə/ /kip/ /'kwaɪət/"
 	},
 	{
-		"chinese": "对于我的计划保持沉默",
+		"chinese": "giữ im lặng về kế hoạch của tôi",
 		"english": "to keep quiet about my plan",
 		"soundmark": "/tə/ /kip/ /'kwaɪət/ /ə'baʊt/ /maɪ/ /plæn/"
 	},
 	{
-		"chinese": "我（过去）告诉你",
+		"chinese": "tôi đã bảo bạn",
 		"english": "I told you",
 		"soundmark": "/aɪ/ /told/ /ju/"
 	},
 	{
-		"chinese": "我（过去）告诉你对于我的计划保持沉默",
+		"chinese": "tôi đã bảo bạn giữ im lặng về kế hoạch của tôi",
 		"english": "I told you to keep quiet about my plan",
 		"soundmark": "/aɪ/ /told/ /ju/ /tə/ /kip/ /'kwaɪət/ /ə'baʊt/ /maɪ/ /plæn/"
 	},
 	{
-		"chinese": "做一个承诺",
+		"chinese": "hứa một lời hứa",
 		"english": "to make a promise",
 		"soundmark": "/tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "承诺",
+		"chinese": "hứa",
 		"english": "to promise",
 		"soundmark": "/tə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "你（过去）承诺",
+		"chinese": "bạn đã hứa",
 		"english": "you promised",
 		"soundmark": "/ju/ /'prɑmɪst/"
 	},
 	{
-		"chinese": "你（过去）承诺对于我的计划保持沉默",
+		"chinese": "bạn đã hứa giữ im lặng về kế hoạch của tôi",
 		"english": "you promised to keep quiet about my plan",
 		"soundmark": "/ju/ /'prɑmɪst/ /tə/ /kip/ /'kwaɪət/ /ə'baʊt/ /maɪ/ /plæn/"
 	},
 	{
-		"chinese": "承诺",
+		"chinese": "hứa",
 		"english": "to promise",
 		"soundmark": "/tə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "承诺我",
+		"chinese": "hứa với tôi",
 		"english": "to promise me",
 		"soundmark": "/tə/ /'prɑmɪs/ /mi/"
 	},
 	{
-		"chinese": "我想要你",
+		"chinese": "tôi muốn bạn",
 		"english": "I want you",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/"
 	},
 	{
-		"chinese": "我想要你承诺我",
+		"chinese": "tôi muốn bạn hứa với tôi",
 		"english": "I want you to promise me",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /'prɑmɪs/ /mi/"
 	},
 	{
-		"chinese": "你将会",
+		"chinese": "bạn sẽ",
 		"english": "you will",
 		"soundmark": "/ju/ /wɪl/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "你将会告诉",
+		"chinese": "bạn sẽ nói",
 		"english": "you will tell",
 		"soundmark": "/ju/ /wɪl/ /tɛl/"
 	},
 	{
-		"chinese": "你将不会告诉",
+		"chinese": "bạn sẽ không nói",
 		"english": "you will not tell",
 		"soundmark": "/ju/ /wɪl/ /nɑt/ /tɛl/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "him",
 		"soundmark": "/hɪm/"
 	},
 	{
-		"chinese": "你将不会告诉他",
+		"chinese": "bạn sẽ không nói với anh ấy",
 		"english": "you will not tell him",
 		"soundmark": "/ju/ /wɪl/ /nɑt/ /tɛl/ /hɪm/"
 	},
 	{
-		"chinese": "真相",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "你将不会告诉他真相",
+		"chinese": "bạn sẽ không nói với anh ấy sự thật",
 		"english": "you will not tell him the truth",
 		"soundmark": "/ju/ /wɪl/ /nɑt/ /tɛl/ /hɪm/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "我想要你承诺我你将不会告诉他真相",
+		"chinese": "tôi muốn bạn hứa với tôi rằng bạn sẽ không nói với anh ấy sự thật",
 		"english": "I want you to promise me you will not tell him the truth",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /'prɑmɪs/ /mi/ /ju/ /wɪl/ /nɑt/ /tɛl/ /hɪm/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "绝不",
+		"chinese": "không bao giờ",
 		"english": "never",
 		"soundmark": "/'nɛvɚ/"
 	},
 	{
-		"chinese": "我想要你承诺我你将绝不会告诉他真相",
+		"chinese": "tôi muốn bạn hứa với tôi rằng bạn sẽ không bao giờ nói với anh ấy sự thật",
 		"english": "I want you to promise me you will never tell him the truth",
 		"soundmark": "/aɪ/ /wɑnt/ /ju/ /tə/ /'prɑmɪs/ /mi/ /ju/ /wɪl/ /'nɛvɚ/ /tɛl/ /hɪm/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "承诺",
+		"chinese": "lời hứa",
 		"english": "promise",
 		"soundmark": "/'prɑmɪs/"
 	},
 	{
-		"chinese": "做一个承诺",
+		"chinese": "hứa một lời hứa",
 		"english": "to make a promise",
 		"soundmark": "/tə/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "I",
 		"soundmark": "/aɪ/"
 	},
 	{
-		"chinese": "我做一个承诺",
+		"chinese": "tôi hứa",
 		"english": "I make a promise",
 		"soundmark": "/aɪ/ /mek/ /ə/ /'prɑmɪs/"
 	},
 	{
-		"chinese": "我自己",
+		"chinese": "bản thân tôi",
 		"english": "myself",
 		"soundmark": "/maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我对我自己做一个承诺",
+		"chinese": "tôi tự hứa với bản thân",
 		"english": "I make a promise to myself",
 		"soundmark": "/aɪ/ /mek/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我对我自己做了一个承诺",
+		"chinese": "tôi đã tự hứa với bản thân",
 		"english": "I made a promise to myself",
 		"soundmark": "/aɪ/ /med/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "年轻",
+		"chinese": "trẻ",
 		"english": "young",
 		"soundmark": "/jʌŋ/"
 	},
 	{
-		"chinese": "我是年轻的",
+		"chinese": "Tôi còn trẻ",
 		"english": "I am young",
 		"soundmark": "/aɪ/ /æm/ /jʌŋ/"
 	},
 	{
-		"chinese": "我（过去）是年轻的",
+		"chinese": "Tôi đã từng trẻ",
 		"english": "I was young",
 		"soundmark": "/aɪ/ /wəz/ /jʌŋ/"
 	},
 	{
-		"chinese": "当......什么时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当我（过去）是年轻的时候",
+		"chinese": "khi tôi còn trẻ",
 		"english": "when I was young",
 		"soundmark": "/wɛn/ /aɪ/ /wəz/ /jʌŋ/"
 	},
 	{
-		"chinese": "更年轻的",
+		"chinese": "trẻ hơn",
 		"english": "younger",
 		"soundmark": "/ˈjʌŋɡər/"
 	},
 	{
-		"chinese": "当我是更年轻的时候",
+		"chinese": "khi tôi còn trẻ hơn",
 		"english": "when I was younger",
 		"soundmark": "/wɛn/ /aɪ/ /wəz/ /ˈjʌŋɡər/"
 	},
 	{
-		"chinese": "我对我自己做了一个承诺",
+		"chinese": "tôi đã tự hứa với bản thân",
 		"english": "I made a promise to myself",
 		"soundmark": "/aɪ/ /med/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "当我年轻一点的时候我对自己做了一个承诺",
+		"chinese": "tôi đã tự hứa với bản thân khi tôi còn trẻ hơn",
 		"english": "I made a promise to myself when I was younger",
 		"soundmark": "/aɪ/ /med/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/ /wɛn/ /aɪ/ /wəz/ /ˈjʌŋɡər/"
 	},
 	{
-		"chinese": "学",
+		"chinese": "học",
 		"english": "to learn",
 		"soundmark": "/tə/ /lɝn/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "学英语",
+		"chinese": "học tiếng Anh",
 		"english": "to learn English",
 		"soundmark": "/tə/ /lɝn/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "每一个",
+		"chinese": "mỗi",
 		"english": "every",
 		"soundmark": "/'ɛvri/"
 	},
 	{
-		"chinese": "天",
+		"chinese": "ngày",
 		"english": "day",
 		"soundmark": "/de/"
 	},
 	{
-		"chinese": "每天",
+		"chinese": "mỗi ngày",
 		"english": "every day",
 		"soundmark": "/'ɛvri/ /de/"
 	},
 	{
-		"chinese": "每天学英语",
+		"chinese": "học tiếng Anh mỗi ngày",
 		"english": "to learn English every day",
 		"soundmark": "/tə/ /lɝn/ /ˈɪŋɡlɪʃ/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "我将会",
+		"chinese": "tôi sẽ",
 		"english": "I will",
 		"soundmark": "/aɪ/ /wɪl/"
 	},
 	{
-		"chinese": "我将会每天学英语",
+		"chinese": "tôi sẽ học tiếng Anh mỗi ngày",
 		"english": "I will learn English every day",
 		"soundmark": "/aɪ/ /wɪl/ /lɝn/ /ˈɪŋɡlɪʃ/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "那个",
+		"chinese": "đó",
 		"english": "that",
 		"soundmark": "/ðæt/"
 	},
 	{
-		"chinese": "那个我将会每天学英语",
+		"chinese": "rằng tôi sẽ học tiếng Anh mỗi ngày",
 		"english": "that I will learn English every day",
 		"soundmark": "/ðæt/ /aɪ/ /wɪl/ /lɝn/ /ˈɪŋɡlɪʃ/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "当我年轻一点的时候我对自己做了一个承诺",
+		"chinese": "tôi đã tự hứa với bản thân khi tôi còn trẻ hơn",
 		"english": "I made a promise to myself when I was younger",
 		"soundmark": "/aɪ/ /med/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/ /wɛn/ /aɪ/ /wəz/ /ˈjʌŋɡər/"
 	},
 	{
-		"chinese": "当我年轻一点的时候我对自己做了一个承诺（那个）我将会每天学英语",
+		"chinese": "tôi đã tự hứa với bản thân khi tôi còn trẻ hơn rằng tôi sẽ học tiếng Anh mỗi ngày",
 		"english": "I made a promise to myself when I was younger that I will learn English every day",
 		"soundmark": "/aɪ/ /med/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/ /wɛn/ /aɪ/ /wəz/ /ˈjʌŋɡər/ /ðæt/ /aɪ/ /wɪl/ /lɝn/ /ˈɪŋɡlɪʃ/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "我（过去）将会每天学英语",
+		"chinese": "tôi sẽ học tiếng Anh mỗi ngày (lời hứa trong quá khứ)",
 		"english": "I would learn English every day",
 		"soundmark": "/aɪ/ /wʊd/ /lɝn/ /ˈɪŋɡlɪʃ/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "当我年轻一点的时候我对自己做了一个承诺（那个）我过去将会每天学英语",
+		"chinese": "hồi còn trẻ hơn, tôi đã tự hứa với bản thân rằng tôi sẽ học tiếng Anh mỗi ngày",
 		"english": "I made a promise to myself when I was younger that I would learn English every day",
 		"soundmark": "/aɪ/ /med/ /ə/ /'prɑmɪs/ /tə/ /maɪ'sɛlf/ /wɛn/ /aɪ/ /wəz/ /ˈjʌŋɡər/ /aɪ/ /wʊd/ /lɝn/ /ˈɪŋɡlɪʃ/ /'ɛvri/ /de/"
 	}

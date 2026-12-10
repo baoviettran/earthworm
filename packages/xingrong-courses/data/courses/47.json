@@ -1,646 +1,646 @@
 [
 	{
-		"chinese": "这个",
+		"chinese": "này",
 		"english": "this",
 		"soundmark": "/ðɪs/"
 	},
 	{
-		"chinese": "问题",
+		"chinese": "vấn đề",
 		"english": "problem",
 		"soundmark": "/'prɑbləm/"
 	},
 	{
-		"chinese": "这个问题",
+		"chinese": "vấn đề này",
 		"english": "this problem",
 		"soundmark": "/ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "解决",
+		"chinese": "giải quyết",
 		"english": "to solve",
 		"soundmark": "/tə/ /sɑlv/"
 	},
 	{
-		"chinese": "解决这个问题",
+		"chinese": "giải quyết vấn đề này",
 		"english": "to solve this problem",
 		"soundmark": "/tə/ /sɑlv/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "应该",
+		"chinese": "nên",
 		"english": "should",
 		"soundmark": "/ʃʊd/"
 	},
 	{
-		"chinese": "我们应该",
+		"chinese": "chúng tôi nên",
 		"english": "we should",
 		"soundmark": "/wi/ /ʃʊd/"
 	},
 	{
-		"chinese": "尝试",
+		"chinese": "thử",
 		"english": "to try",
 		"soundmark": "/tə/ /traɪ/"
 	},
 	{
-		"chinese": "我们应该尝试",
+		"chinese": "chúng ta nên cố gắng",
 		"english": "we should try",
 		"soundmark": "/wi/ /ʃʊd/ /traɪ/"
 	},
 	{
-		"chinese": "解决这个问题",
+		"chinese": "giải quyết vấn đề này",
 		"english": "to solve this problem",
 		"soundmark": "/tə/ /sɑlv/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "我们应该尝试解决这个问题",
+		"chinese": "chúng ta nên cố gắng giải quyết vấn đề này",
 		"english": "we should try to solve this problem",
 		"soundmark": "/wi/ /ʃʊd/ /traɪ/ /tə/ /sɑlv/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "很快",
+		"chinese": "sớm",
 		"english": "soon",
 		"soundmark": "/sun/"
 	},
 	{
-		"chinese": "可能",
+		"chinese": "có thể",
 		"english": "possible",
 		"soundmark": "/'pɑsəbl/"
 	},
 	{
-		"chinese": "尽可能地快",
+		"chinese": "càng sớm càng tốt",
 		"english": "as soon as possible",
 		"soundmark": "/əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "我们应该尝试尽快解决这个问题",
+		"chinese": "chúng ta nên cố gắng giải quyết vấn đề này càng sớm càng tốt",
 		"english": "we should try to solve this problem as soon as possible",
 		"soundmark": "/wi/ /ʃʊd/ /traɪ/ /tə/ /sɑlv/ /ðɪs/ /'prɑbləm/ /əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "将会",
+		"chinese": "sẽ",
 		"english": "will",
 		"soundmark": "/wɪl/"
 	},
 	{
-		"chinese": "我将会尝试解决这个问题",
+		"chinese": "tôi sẽ cố gắng giải quyết vấn đề này",
 		"english": "I will try to solve this problem",
 		"soundmark": "/aɪ/ /wɪl/ /traɪ/ /tə/ /sɑlv/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "设法做到",
+		"chinese": "xoay xở làm được",
 		"english": "to manage",
 		"soundmark": "/tə/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "我将会设法解决这个问题",
+		"chinese": "tôi sẽ xoay xở giải quyết được vấn đề này",
 		"english": "I will manage to solve this problem",
 		"soundmark": "/aɪ/ /wɪl/ /ˈmænɪdʒ/ /tə/ /sɑlv/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "家庭作业",
+		"chinese": "bài tập về nhà",
 		"english": "homework",
 		"soundmark": "/’homwɝk/"
 	},
 	{
-		"chinese": "我的家庭作业",
+		"chinese": "bài tập về nhà của tôi",
 		"english": "my homework",
 		"soundmark": "/maɪ/ /’homwɝk/"
 	},
 	{
-		"chinese": "完成",
+		"chinese": "hoàn thành",
 		"english": "to finish",
 		"soundmark": "/tə/ /ˈfɪnɪʃ/"
 	},
 	{
-		"chinese": "完成我的家庭作业",
+		"chinese": "hoàn thành bài tập về nhà của tôi",
 		"english": "to finish my homework",
 		"soundmark": "/tə/ /ˈfɪnɪʃ/ /maɪ/ /’homwɝk/"
 	},
 	{
-		"chinese": "我将会尝试完成我的家庭作业",
+		"chinese": "tôi sẽ cố gắng hoàn thành bài tập về nhà của tôi",
 		"english": "I will try to finish my homework",
 		"soundmark": "/aɪ/ /wɪl/ /traɪ/ /tə/ /ˈfɪnɪʃ/ /maɪ/ /’homwɝk/"
 	},
 	{
-		"chinese": "就寝时间",
+		"chinese": "giờ đi ngủ",
 		"english": "bedtime",
 		"soundmark": "/'bɛdtaɪm/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在睡觉之前",
+		"chinese": "trước giờ đi ngủ",
 		"english": "before bedtime",
 		"soundmark": "/bɪ'fɔr/ /'bɛdtaɪm/"
 	},
 	{
-		"chinese": "我将会尝试在睡觉之前完成我的家庭作业",
+		"chinese": "tôi sẽ cố gắng hoàn thành bài tập về nhà của tôi trước giờ đi ngủ",
 		"english": "I will try to finish my homework before bedtime",
 		"soundmark": "/aɪ/ /wɪl/ /traɪ/ /tə/ /ˈfɪnɪʃ/ /maɪ/ /’homwɝk/ /bɪ'fɔr/ /'bɛdtaɪm/"
 	},
 	{
-		"chinese": "设法做到",
+		"chinese": "xoay xở làm được",
 		"english": "to manage",
 		"soundmark": "/tə/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "我将会设法在睡觉之前完成我的家庭作业",
+		"chinese": "tôi sẽ xoay xở hoàn thành được bài tập về nhà của tôi trước giờ đi ngủ",
 		"english": "I will manage to finish my homework before bedtime",
 		"soundmark": "/aɪ/ /wɪl/ /ˈmænɪdʒ/ /tə/ /ˈfɪnɪʃ/ /maɪ/ /’homwɝk/ /bɪ'fɔr/ /'bɛdtaɪm/"
 	},
 	{
-		"chinese": "设法做到",
+		"chinese": "xoay xở làm được",
 		"english": "to manage",
 		"soundmark": "/tə/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to do",
 		"soundmark": "/tə/ /du/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你做这件事",
+		"chinese": "Bạn làm việc này",
 		"english": "you do it",
 		"soundmark": "/ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "没有",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "你没有做这件事",
+		"chinese": "Bạn không làm việc này",
 		"english": "you don't do it",
 		"soundmark": "/ju/ /dont/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你有做这件事",
+		"chinese": "Bạn thật sự làm việc này",
 		"english": "you do do it",
 		"soundmark": "/ju/ /du/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你没有做这件事",
+		"chinese": "Bạn không làm việc này",
 		"english": "you don't do it",
 		"soundmark": "/ju/ /dont/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)没有做这件事",
+		"chinese": "Bạn đã không làm việc này",
 		"english": "you didn't do it",
 		"soundmark": "/ju/ /ˈdɪdnt/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)有做这件事",
+		"chinese": "Bạn đã thật sự làm việc này",
 		"english": "you did do it",
 		"soundmark": "/ju/ /dɪd/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)有做这件事吗？",
+		"chinese": "Có phải bạn đã làm việc này không?",
 		"english": "did you do it",
 		"soundmark": "/dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "你(过去)如何做这件事的？ ",
+		"chinese": "bạn đã làm điều đó như thế nào?",
 		"english": "how did you do it",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "设法做到",
+		"chinese": "xoay xở làm được",
 		"english": "to manage",
 		"soundmark": "/tə/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到这件事的？",
+		"chinese": "bạn đã xoay xở làm được điều đó như thế nào?",
 		"english": "how did you manage to do it",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到......",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "到达",
+		"chinese": "đến",
 		"english": "to get",
 		"soundmark": "/tə/ /ɡɛt/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "到达这里",
+		"chinese": "đến đây",
 		"english": "to get here",
 		"soundmark": "/tə/ /ɡɛt/ /hɪr/"
 	},
 	{
-		"chinese": "迅速地",
+		"chinese": "nhanh chóng",
 		"english": "quickly",
 		"soundmark": "/ˈkwɪklɪ/"
 	},
 	{
-		"chinese": "如此",
+		"chinese": "quá",
 		"english": "so",
 		"soundmark": "/so/"
 	},
 	{
-		"chinese": "如此迅速地",
+		"chinese": "nhanh như vậy",
 		"english": "so quickly",
 		"soundmark": "/so/ /ˈkwɪklɪ/"
 	},
 	{
-		"chinese": "如此迅速地到达这里",
+		"chinese": "đến được đây nhanh như vậy",
 		"english": "to get here so quickly",
 		"soundmark": "/tə/ /ɡɛt/ /hɪr/ /so/ /ˈkwɪklɪ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到如此迅速地到达这里的？",
+		"chinese": "bạn đã xoay xở thế nào mà đến được đây nhanh như vậy?",
 		"english": "how did you manage to get here so quickly",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /ɡɛt/ /hɪr/ /so/ /ˈkwɪklɪ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "钱",
+		"chinese": "tiền",
 		"english": "money",
 		"soundmark": "/ˈmʌni/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "赚钱",
+		"chinese": "kiếm tiền",
 		"english": "to make money",
 		"soundmark": "/tə/ /mek/ /ˈmʌni/"
 	},
 	{
-		"chinese": "如此",
+		"chinese": "quá",
 		"english": "so",
 		"soundmark": "/so/"
 	},
 	{
-		"chinese": "多",
+		"chinese": "nhiều",
 		"english": "much",
 		"soundmark": "/mʌtʃ/"
 	},
 	{
-		"chinese": "如此多",
+		"chinese": "nhiều như vậy",
 		"english": "so much",
 		"soundmark": "/so/ /mʌtʃ/"
 	},
 	{
-		"chinese": "钱",
+		"chinese": "tiền",
 		"english": "money",
 		"soundmark": "/ˈmʌni/"
 	},
 	{
-		"chinese": "如此多的钱",
+		"chinese": "nhiều tiền như vậy",
 		"english": "so much money",
 		"soundmark": "/so/ /mʌtʃ/ /ˈmʌni/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to make",
 		"soundmark": "/tə/ /mek/"
 	},
 	{
-		"chinese": "赚如此多的钱",
+		"chinese": "kiếm được nhiều tiền như vậy",
 		"english": "to make so much money",
 		"soundmark": "/tə/ /mek/ /so/ /mʌtʃ/ /ˈmʌni/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到赚如此多的钱的？",
+		"chinese": "bạn đã xoay xở thế nào mà kiếm được nhiều tiền như vậy?",
 		"english": "how did you manage to make so much money",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /mek/ /so/ /mʌtʃ/ /ˈmʌni/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "thời gian",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "短",
+		"chinese": "ngắn",
 		"english": "short",
 		"soundmark": "/ʃɔrt/"
 	},
 	{
-		"chinese": "一段短的时间",
+		"chinese": "một thời gian ngắn",
 		"english": "a short time",
 		"soundmark": "/ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "在......里",
+		"chinese": "trong",
 		"english": "in",
 		"soundmark": "/ɪn/"
 	},
 	{
-		"chinese": "在一段短的时间里",
+		"chinese": "trong một thời gian ngắn",
 		"english": "in a short time",
 		"soundmark": "/ɪn/ /ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "如此",
+		"chinese": "như vậy",
 		"english": "such",
 		"soundmark": "/sʌtʃ/"
 	},
 	{
-		"chinese": "在一段如此短的时间里",
+		"chinese": "trong một thời gian ngắn như vậy",
 		"english": "in such a short time",
 		"soundmark": "/ɪn/ /sʌtʃ/ /ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到赚如此多的钱的？",
+		"chinese": "bạn đã xoay xở thế nào mà kiếm được nhiều tiền như vậy?",
 		"english": "how did you manage to make so much money",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /mek/ /so/ /mʌtʃ/ /ˈmʌni/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到在一段如此短的时间里赚如此多的钱的？",
+		"chinese": "bạn đã xoay xở thế nào mà kiếm được nhiều tiền như vậy trong một thời gian ngắn như vậy?",
 		"english": "how did you manage to make so much money in such a short time",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /mek/ /so/ /mʌtʃ/ /ˈmʌni/ /ɪn/ /sʌtʃ/ /ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "写",
+		"chinese": "viết",
 		"english": "to write",
 		"soundmark": "/tə/ /raɪt/"
 	},
 	{
-		"chinese": "这本书",
+		"chinese": "cuốn sách này",
 		"english": "this book",
 		"soundmark": "/ðɪs/ /bʊk/"
 	},
 	{
-		"chinese": "写这本书",
+		"chinese": "viết cuốn sách này",
 		"english": "to write this book",
 		"soundmark": "/tə/ /raɪt/ /ðɪs/ /bʊk/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到写这本书的？",
+		"chinese": "bạn đã xoay xở thế nào mà viết được cuốn sách này?",
 		"english": "how did you manage to write this book",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /raɪt/ /ðɪs/ /bʊk/"
 	},
 	{
-		"chinese": "监狱",
+		"chinese": "nhà tù",
 		"english": "prison",
 		"soundmark": "/ˈprɪzn/"
 	},
 	{
-		"chinese": "在监狱里",
+		"chinese": "trong tù",
 		"english": "in prison",
 		"soundmark": "/ɪn/ /ˈprɪzn/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "你在监狱里",
+		"chinese": "bạn đang ở trong tù",
 		"english": "you are in prison",
 		"soundmark": "/ju/ /ɚ/ /ɪn/ /ˈprɪzn/"
 	},
 	{
-		"chinese": "你(过去)在监狱里",
+		"chinese": "bạn đã ở trong tù",
 		"english": "you were in prison",
 		"soundmark": "/ju/ /wɚ/ /ɪn/ /ˈprɪzn/"
 	},
 	{
-		"chinese": "当",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当你(过去)在监狱里",
+		"chinese": "khi bạn ở trong tù",
 		"english": "when you were in prison",
 		"soundmark": "/wɛn/ /ju/ /wɚ/ /ɪn/ /ˈprɪzn/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到写这本书的？",
+		"chinese": "bạn đã xoay xở thế nào mà viết được cuốn sách này?",
 		"english": "how did you manage to write this book",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /raɪt/ /ðɪs/ /bʊk/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到写这本书的当你(过去)在监狱里？",
+		"chinese": "bạn đã xoay xở thế nào mà viết được cuốn sách này khi bạn ở trong tù?",
 		"english": "how did you manage to write this book when you were in prison",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /raɪt/ /ðɪs/ /bʊk/ /wɛn/ /ju/ /wɚ/ /ɪn/ /ˈprɪzn/"
 	},
 	{
-		"chinese": "说话",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "演讲",
+		"chinese": "việc nói",
 		"english": "speaking",
 		"soundmark": "/'spikɪŋ/"
 	},
 	{
-		"chinese": "公开的",
+		"chinese": "công khai",
 		"english": "public",
 		"soundmark": "/ˈpʌblɪk/"
 	},
 	{
-		"chinese": "公开演讲",
+		"chinese": "việc nói trước công chúng",
 		"english": "public speaking",
 		"soundmark": "/ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "恐惧",
+		"chinese": "nỗi sợ",
 		"english": "fear",
 		"soundmark": "/fɪr/"
 	},
 	{
-		"chinese": "公开演讲的恐惧",
+		"chinese": "nỗi sợ nói trước đám đông",
 		"english": "fear of public speaking",
 		"soundmark": "/fɪr/ /əv/ /ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "你的公开演讲的恐惧",
+		"chinese": "nỗi sợ nói trước đám đông của bạn",
 		"english": "your fear of public speaking",
 		"soundmark": "/jʊr/ /fɪr/ /əv/ /ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "克服",
+		"chinese": "vượt qua",
 		"english": "to overcome",
 		"soundmark": "/tə/ /ˌovɚˈkʌm/"
 	},
 	{
-		"chinese": "克服你的公开演讲的恐惧",
+		"chinese": "vượt qua nỗi sợ nói trước đám đông của bạn",
 		"english": "to overcome your fear of public speaking",
 		"soundmark": "/tə/ /ˌovɚˈkʌm/ /jʊr/ /fɪr/ /əv/ /ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到克服你的公开演讲的恐惧的？",
+		"chinese": "bạn đã xoay xở thế nào mà vượt qua được nỗi sợ nói trước đám đông của bạn?",
 		"english": "how did you manage to overcome your fear of public speaking",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /ˌovɚˈkʌm/ /jʊr/ /fɪr/ /əv/ /ˈpʌblɪk/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "工作",
+		"chinese": "công việc",
 		"english": "work",
 		"soundmark": "/wɝk/"
 	},
 	{
-		"chinese": "生活",
+		"chinese": "cuộc sống",
 		"english": "life",
 		"soundmark": "/laɪf/"
 	},
 	{
-		"chinese": "工作和生活",
+		"chinese": "công việc và cuộc sống",
 		"english": "work and life",
 		"soundmark": "/wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "在......之间",
+		"chinese": "giữa",
 		"english": "between",
 		"soundmark": "/bɪ'twin/"
 	},
 	{
-		"chinese": "在工作和生活之间",
+		"chinese": "giữa công việc và cuộc sống",
 		"english": "between work and life",
 		"soundmark": "/bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "平衡",
+		"chinese": "sự cân bằng",
 		"english": "the balance",
 		"soundmark": "/ðə/ /'bæləns/"
 	},
 	{
-		"chinese": "在工作和生活之间的平衡",
+		"chinese": "sự cân bằng giữa công việc và cuộc sống",
 		"english": "the balance between work and life",
 		"soundmark": "/ðə/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "保持在工作和生活之间的平衡",
+		"chinese": "giữ sự cân bằng giữa công việc và cuộc sống",
 		"english": "to keep the balance between work and life",
 		"soundmark": "/tə/ /kip/ /ðə/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到保持在工作和生活之间的平衡的？",
+		"chinese": "bạn đã xoay xở thế nào mà giữ được sự cân bằng giữa công việc và cuộc sống?",
 		"english": "how did you manage to keep the balance between work and life",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /kip/ /ðə/ /'bæləns/ /bɪ'twin/ /wɝk/ /ənd/ /laɪf/"
 	},
 	{
-		"chinese": "钱",
+		"chinese": "tiền",
 		"english": "money",
 		"soundmark": "/ˈmʌni/"
 	},
 	{
-		"chinese": "足够的",
+		"chinese": "đủ",
 		"english": "enough",
 		"soundmark": "/ɪ'nʌf/"
 	},
 	{
-		"chinese": "足够的钱",
+		"chinese": "đủ tiền",
 		"english": "enough money",
 		"soundmark": "/ɪ'nʌf/ /ˈmʌni/"
 	},
 	{
-		"chinese": "存",
+		"chinese": "tiết kiệm",
 		"english": "to save",
 		"soundmark": "/tə/ /sev/"
 	},
 	{
-		"chinese": "存足够的钱",
+		"chinese": "tiết kiệm đủ tiền",
 		"english": "to save enough money",
 		"soundmark": "/tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/"
 	},
 	{
-		"chinese": "度假",
+		"chinese": "kỳ nghỉ",
 		"english": "vacation",
 		"soundmark": "/veˈkeʃn/"
 	},
 	{
-		"chinese": "那个度假",
+		"chinese": "kỳ nghỉ đó",
 		"english": "that vacation",
 		"soundmark": "/ðæt/ /veˈkeʃn/"
 	},
 	{
-		"chinese": "为那个度假存足够的钱",
+		"chinese": "tiết kiệm đủ tiền cho kỳ nghỉ đó",
 		"english": "to save enough money for that vacation",
 		"soundmark": "/tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /ðæt/ /veˈkeʃn/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到",
+		"chinese": "bạn đã xoay xở như thế nào",
 		"english": "how did you manage",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到为那个度假存足够的钱的？",
+		"chinese": "bạn đã xoay xở thế nào mà tiết kiệm đủ tiền cho kỳ nghỉ đó?",
 		"english": "how did you manage to save enough money for that vacation",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /ðæt/ /veˈkeʃn/"
 	},
 	{
-		"chinese": "短",
+		"chinese": "ngắn",
 		"english": "short",
 		"soundmark": "/ʃɔrt/"
 	},
 	{
-		"chinese": "一段短的时间",
+		"chinese": "một thời gian ngắn",
 		"english": "a short time",
 		"soundmark": "/ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "在一段短的时间里",
+		"chinese": "trong một thời gian ngắn",
 		"english": "in a short time",
 		"soundmark": "/ɪn/ /ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "在一段如此短的时间里",
+		"chinese": "trong một thời gian ngắn như vậy",
 		"english": "in such a short time",
 		"soundmark": "/ɪn/ /sʌtʃ/ /ə/ /ʃɔrt/ /taɪm/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到为那个度假存足够的钱的？",
+		"chinese": "bạn đã xoay xở thế nào mà tiết kiệm đủ tiền cho kỳ nghỉ đó?",
 		"english": "how did you manage to save enough money for that vacation",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /ðæt/ /veˈkeʃn/"
 	},
 	{
-		"chinese": "你(过去)如何设法做到在一段如此短的时间里为那个度假存足够的钱的？",
+		"chinese": "bạn đã xoay xở thế nào mà tiết kiệm đủ tiền cho kỳ nghỉ đó trong một thời gian ngắn như vậy?",
 		"english": "how did you manage to save enough money for that vacation in such a short time",
 		"soundmark": "/haʊ/ /dɪd/ /ju/ /ˈmænɪdʒ/ /tə/ /sev/ /ɪ'nʌf/ /ˈmʌni/ /ðæt/ /veˈkeʃn/ /ɪn/ /sʌtʃ/ /ə/ /ʃɔrt/ /taɪm/"
 	}

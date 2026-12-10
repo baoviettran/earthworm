@@ -1,641 +1,641 @@
 [
 	{
-		"chinese": "掌握",
+		"chinese": "thành thạo",
 		"english": "to master",
 		"soundmark": "/tə/ /'mæstɚ/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "掌握英语",
+		"chinese": "thành thạo tiếng Anh",
 		"english": "to master English",
 		"soundmark": "/tə/ /'mæstɚ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "尝试",
+		"chinese": "thử",
 		"english": "to try",
 		"soundmark": "/tə/ /traɪ/"
 	},
 	{
-		"chinese": "尝试掌握英语",
+		"chinese": "cố gắng thành thạo tiếng Anh",
 		"english": "to try to master English",
 		"soundmark": "/tə/ /traɪ/ /tə/ /'mæstɚ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "决定",
+		"chinese": "quyết định",
 		"english": "to decide",
 		"soundmark": "/tə/ /dɪ'saɪd/"
 	},
 	{
-		"chinese": "她(过去)决定",
+		"chinese": "cô ấy đã quyết định",
 		"english": "she decided",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/"
 	},
 	{
-		"chinese": "尝试掌握英语",
+		"chinese": "cố gắng thành thạo tiếng Anh",
 		"english": "to try to master English",
 		"soundmark": "/tə/ /traɪ/ /tə/ /'mæstɚ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "她(过去)决定尝试掌握英语",
+		"chinese": "Cô ấy đã quyết định cố gắng thành thạo tiếng Anh",
 		"english": "she decided to try to master English",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/ /tə/ /traɪ/ /tə/ /'mæstɚ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "餐厅",
+		"chinese": "nhà hàng",
 		"english": "restaurant",
 		"soundmark": "/'rɛstrɑnt/"
 	},
 	{
-		"chinese": "新的",
+		"chinese": "mới",
 		"english": "new",
 		"soundmark": "/nu/"
 	},
 	{
-		"chinese": "新餐厅",
+		"chinese": "nhà hàng mới",
 		"english": "new restaurant",
 		"soundmark": "/nu/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "那个新餐厅",
+		"chinese": "nhà hàng mới đó",
 		"english": "the new restaurant",
 		"soundmark": "/ðə/ /nu/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "她(过去)决定尝试",
+		"chinese": "cô ấy đã quyết định thử",
 		"english": "she decided to try",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/ /tə/ /traɪ/"
 	},
 	{
-		"chinese": "她(过去)决定尝试那个新餐厅",
+		"chinese": "Cô ấy đã quyết định thử nhà hàng mới đó",
 		"english": "she decided to try the new restaurant",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/ /tə/ /traɪ/ /ðə/ /nu/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "阅读",
+		"chinese": "đọc sách",
 		"english": "to read",
 		"soundmark": "/tə/ /rid/"
 	},
 	{
-		"chinese": "书",
+		"chinese": "những cuốn sách",
 		"english": "books",
 		"soundmark": "/bʊks/"
 	},
 	{
-		"chinese": "读书",
+		"chinese": "đọc sách",
 		"english": "to read books",
 		"soundmark": "/tə/ /rid/ /bʊks/"
 	},
 	{
-		"chinese": "英文",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "读英文书",
+		"chinese": "đọc sách tiếng Anh",
 		"english": "to read English books",
 		"soundmark": "/tə/ /rid/ /ˈɪŋɡlɪʃ/ /bʊks/"
 	},
 	{
-		"chinese": "读英文书(ing形式)",
+		"chinese": "việc đọc sách tiếng Anh",
 		"english": "reading English books",
 		"soundmark": "/'ridɪŋ/ /ˈɪŋɡlɪʃ/ /bʊks/"
 	},
 	{
-		"chinese": "尝试",
+		"chinese": "thử",
 		"english": "to try",
 		"soundmark": "/tə/ /traɪ/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试读英文书",
+		"chinese": "Cô ấy đã thử đọc sách tiếng Anh",
 		"english": "she tried reading English books",
 		"soundmark": "/ʃi/ /traɪd/ /'ridɪŋ/ /ˈɪŋɡlɪʃ/ /bʊks/"
 	},
 	{
-		"chinese": "线",
+		"chinese": "đường dây",
 		"english": "line",
 		"soundmark": "/laɪn/"
 	},
 	{
-		"chinese": "在线",
+		"chinese": "trực tuyến",
 		"english": "online",
 		"soundmark": "/ɑnˈlaɪn/"
 	},
 	{
-		"chinese": "课程",
+		"chinese": "khóa học",
 		"english": "course",
 		"soundmark": "/kɔrsɪz/"
 	},
 	{
-		"chinese": "在线课程",
+		"chinese": "các khóa học trực tuyến",
 		"english": "online courses",
 		"soundmark": "/ɑnˈlaɪn/ /kɔrsɪz/"
 	},
 	{
-		"chinese": "使用",
+		"chinese": "sử dụng",
 		"english": "to use",
 		"soundmark": "/tə/ /juz/"
 	},
 	{
-		"chinese": "使用在线课程",
+		"chinese": "sử dụng các khóa học trực tuyến",
 		"english": "to use online courses",
 		"soundmark": "/tə/ /juz/ /ɑnˈlaɪn/ /kɔrsɪz/"
 	},
 	{
-		"chinese": "使用在线课程(ing形式)",
+		"chinese": "việc sử dụng các khóa học trực tuyến",
 		"english": "using online courses",
 		"soundmark": "/juzɪŋ/ /ɑnˈlaɪn/ /kɔrsɪz/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试使用在线课程",
+		"chinese": "Cô ấy đã thử sử dụng các khóa học trực tuyến",
 		"english": "she tried using online courses",
 		"soundmark": "/ʃi/ /traɪd/ /juzɪŋ/ /ɑnˈlaɪn/ /kɔrsɪz/"
 	},
 	{
-		"chinese": "歌曲",
+		"chinese": "bài hát",
 		"english": "song",
 		"soundmark": "/sɔŋ/"
 	},
 	{
-		"chinese": "英文歌曲",
+		"chinese": "các bài hát tiếng Anh",
 		"english": "English songs",
 		"soundmark": "/ˈɪŋɡlɪʃ/ /sɔŋz/"
 	},
 	{
-		"chinese": "听",
+		"chinese": "lắng nghe",
 		"english": "to listen",
 		"soundmark": "/tə/ /'lɪsn/"
 	},
 	{
-		"chinese": "听英文歌曲",
+		"chinese": "nghe các bài hát tiếng Anh",
 		"english": "to listen to English songs",
 		"soundmark": "/tə/ /'lɪsn/ /tə/ /ˈɪŋɡlɪʃ/ /sɔŋz/"
 	},
 	{
-		"chinese": "听英文歌曲(ing形式)",
+		"chinese": "việc nghe các bài hát tiếng Anh",
 		"english": "listening to English songs",
 		"soundmark": "/'lɪsnɪŋ/ /tə/ /ˈɪŋɡlɪʃ/ /sɔŋz/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试听英文歌曲",
+		"chinese": "Cô ấy đã thử nghe các bài hát tiếng Anh",
 		"english": "she tried listening to English songs",
 		"soundmark": "/ʃi/ /traɪd/ /'lɪsnɪŋ/ /tə/ /ˈɪŋɡlɪʃ/ /sɔŋz/"
 	},
 	{
-		"chinese": "说话",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "说话的人",
+		"chinese": "người nói",
 		"english": "speaker",
 		"soundmark": "/'spikɚ/"
 	},
 	{
-		"chinese": "当地的",
+		"chinese": "bản xứ",
 		"english": "native",
 		"soundmark": "/ˈnetɪv/"
 	},
 	{
-		"chinese": "母语使用者",
+		"chinese": "người bản xứ",
 		"english": "native speakers",
 		"soundmark": "/ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "说话",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "和",
+		"chinese": "với",
 		"english": "with",
 		"soundmark": "/wɪð/"
 	},
 	{
-		"chinese": "和母语使用者说话",
+		"chinese": "nói chuyện với người bản xứ",
 		"english": "to speak with native speakers",
 		"soundmark": "/tə/ /spik/ /wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "和母语使用者说话(ing形式)",
+		"chinese": "việc nói chuyện với người bản xứ",
 		"english": "speaking with native speakers",
 		"soundmark": "/'spikɪŋ/ /wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "练习",
+		"chinese": "luyện tập",
 		"english": "to practice",
 		"soundmark": "/tə/ /ˈpræktɪs/"
 	},
 	{
-		"chinese": "练习和母语使用者说话",
+		"chinese": "luyện nói chuyện với người bản xứ",
 		"english": "to practice speaking with native speakers",
 		"soundmark": "/tə/ /ˈpræktɪs/ /'spikɪŋ/ /wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "练习和母语使用者说话(ing形式)",
+		"chinese": "việc luyện nói chuyện với người bản xứ",
 		"english": "practicing speaking with native speakers",
 		"soundmark": "/ˈpræktɪsɪŋ/ /'spikɪŋ/ /wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试练习和母语使用者说话",
+		"chinese": "Cô ấy đã thử luyện nói chuyện với người bản xứ",
 		"english": "she tried practicing speaking with native speakers",
 		"soundmark": "/ʃi/ /traɪd/ /ˈpræktɪsɪŋ/ /'spikɪŋ/ /wɪð/ /ˈnetɪv/ /'spikɚz/"
 	},
 	{
-		"chinese": "说话(ing形式)",
+		"chinese": "việc nói",
 		"english": "speaking",
 		"soundmark": "/'spikɪŋ/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "说英语的",
+		"chinese": "nói tiếng Anh",
 		"english": "English-speaking",
 		"soundmark": "/ˈɪŋɡlɪʃ/ /'spikɪŋ/"
 	},
 	{
-		"chinese": "环境",
+		"chinese": "môi trường",
 		"english": "environment",
 		"soundmark": "/ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "说英语的环境",
+		"chinese": "môi trường nói tiếng Anh",
 		"english": "English-speaking environment",
 		"soundmark": "/ˈɪŋɡlɪʃ/ /'spikɪŋ/ /ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "一个说英语的环境",
+		"chinese": "một môi trường nói tiếng Anh",
 		"english": "an English-speaking environment",
 		"soundmark": "/ən/ /ˈɪŋɡlɪʃ/ /'spikɪŋ/ /ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "在......里",
+		"chinese": "trong",
 		"english": "in",
 		"soundmark": "/ɪn/"
 	},
 	{
-		"chinese": "在一个说英语的环境里",
+		"chinese": "trong một môi trường nói tiếng Anh",
 		"english": "in an English-speaking environment",
 		"soundmark": "/ɪn/ /ən/ /ˈɪŋɡlɪʃ/ /'spikɪŋ/ /ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "沉浸",
+		"chinese": "đắm mình",
 		"english": "to immerse",
 		"soundmark": "/tə/ /ɪˈmɝs/"
 	},
 	{
-		"chinese": "她自己",
+		"chinese": "chính cô ấy",
 		"english": "herself",
 		"soundmark": "/hɝ'sɛlf/"
 	},
 	{
-		"chinese": "沉浸她自己",
+		"chinese": "để bản thân cô ấy đắm mình",
 		"english": "to immerse herself",
 		"soundmark": "/tə/ /ɪˈmɝs/ /hɝ'sɛlf/"
 	},
 	{
-		"chinese": "沉浸她自己在一个说英语的环境里",
+		"chinese": "đắm mình trong một môi trường nói tiếng Anh",
 		"english": "to immerse herself in an English-speaking environment",
 		"soundmark": "/tə/ /ɪˈmɝs/ /hɝ'sɛlf/ /ɪn/ /ən/ /ˈɪŋɡlɪʃ/ /'spikɪŋ/ /ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "沉浸(ing形式)",
+		"chinese": "việc đắm mình",
 		"english": "immersing",
 		"soundmark": "/ɪˈmɝsɪŋ/"
 	},
 	{
-		"chinese": "沉浸她自己在一个说英语的环境里(ing形式)",
+		"chinese": "việc đắm mình trong một môi trường nói tiếng Anh",
 		"english": "immersing herself in an English-speaking environment",
 		"soundmark": "/ɪˈmɝsɪŋ/ /hɝ'sɛlf/ /ɪn/ /ən/ /ˈɪŋɡlɪʃ/ /'spikɪŋ/ /ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试沉浸她自己在一个说英语的环境里",
+		"chinese": "Cô ấy đã thử đắm mình trong một môi trường nói tiếng Anh",
 		"english": "she tried immersing herself in an English-speaking environment",
 		"soundmark": "/ʃi/ /traɪd/ /ɪˈmɝsɪŋ/ /hɝ'sɛlf/ /ɪn/ /ən/ /ˈɪŋɡlɪʃ/ /'spikɪŋ/ /ɪnˈvaɪrənmənt/"
 	},
 	{
-		"chinese": "健康",
+		"chinese": "thể lực",
 		"english": "fitness",
 		"soundmark": "/'fɪtnəs/"
 	},
 	{
-		"chinese": "她的",
+		"chinese": "của cô ấy",
 		"english": "her",
 		"soundmark": "/hɚ/"
 	},
 	{
-		"chinese": "她的健康",
+		"chinese": "thể lực của cô ấy",
 		"english": "her fitness",
 		"soundmark": "/hɚ/ /'fɪtnəs/"
 	},
 	{
-		"chinese": "改善",
+		"chinese": "cải thiện",
 		"english": "to improve",
 		"soundmark": "/tə/ /ɪmˈpruv/"
 	},
 	{
-		"chinese": "改善她的健康",
+		"chinese": "cải thiện thể lực của cô ấy",
 		"english": "to improve her fitness",
 		"soundmark": "/tə/ /ɪmˈpruv/ /hɚ/ /'fɪtnəs/"
 	},
 	{
-		"chinese": "尝试",
+		"chinese": "thử",
 		"english": "to try",
 		"soundmark": "/tə/ /traɪ/"
 	},
 	{
-		"chinese": "尝试改善她的健康",
+		"chinese": "cố gắng cải thiện thể lực của cô ấy",
 		"english": "to try to improve her fitness",
 		"soundmark": "/tə/ /traɪ/ /tə/ /ɪmˈpruv/ /hɚ/ /'fɪtnəs/"
 	},
 	{
-		"chinese": "决定",
+		"chinese": "quyết định",
 		"english": "to decide",
 		"soundmark": "/tə/ /dɪ'saɪd/"
 	},
 	{
-		"chinese": "她(过去)决定",
+		"chinese": "cô ấy đã quyết định",
 		"english": "she decided",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/"
 	},
 	{
-		"chinese": "她(过去)决定尝试改善她的健康",
+		"chinese": "Cô ấy đã quyết định cố gắng cải thiện thể lực của mình",
 		"english": "she decided to try to improve her fitness",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/ /tə/ /traɪ/ /tə/ /ɪmˈpruv/ /hɚ/ /'fɪtnəs/"
 	},
 	{
-		"chinese": "她(过去)决定尝试那个新餐厅",
+		"chinese": "Cô ấy đã quyết định thử nhà hàng mới đó",
 		"english": "she decided to try the new restaurant",
 		"soundmark": "/ʃi/ /dɪ'saɪdɪd/ /tə/ /traɪ/ /ðə/ /nu/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "早上",
+		"chinese": "buổi sáng",
 		"english": "morning",
 		"soundmark": "/'mɔrnɪŋ/"
 	},
 	{
-		"chinese": "在早上",
+		"chinese": "vào các buổi sáng",
 		"english": "in the mornings",
 		"soundmark": "/ɪn/ /ðə/ /'mɔrnɪŋz/"
 	},
 	{
-		"chinese": "跑步",
+		"chinese": "chạy bộ",
 		"english": "to run",
 		"soundmark": "/tə/ /rʌn/"
 	},
 	{
-		"chinese": "在早上跑步",
+		"chinese": "chạy bộ vào các buổi sáng",
 		"english": "to run in the mornings",
 		"soundmark": "/tə/ /rʌn/ /ɪn/ /ðə/ /'mɔrnɪŋz/"
 	},
 	{
-		"chinese": "在早上跑步(ing形式)",
+		"chinese": "việc chạy bộ vào các buổi sáng",
 		"english": "running in the mornings",
 		"soundmark": "/'rʌnɪŋ/ /ɪn/ /ðə/ /'mɔrnɪŋz/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试在早上跑步",
+		"chinese": "Cô ấy đã thử chạy bộ vào các buổi sáng",
 		"english": "she tried running in the mornings",
 		"soundmark": "/ʃi/ /traɪd/ /'rʌnɪŋ/ /ɪn/ /ðə/ /'mɔrnɪŋz/"
 	},
 	{
-		"chinese": "在......之后",
+		"chinese": "sau",
 		"english": "after",
 		"soundmark": "/'æftɚ/"
 	},
 	{
-		"chinese": "中午",
+		"chinese": "buổi trưa",
 		"english": "noon",
 		"soundmark": "/nun/"
 	},
 	{
-		"chinese": "下午",
+		"chinese": "buổi chiều",
 		"english": "afternoon",
 		"soundmark": "/æftɚ'nun/"
 	},
 	{
-		"chinese": "在下午",
+		"chinese": "vào các buổi chiều",
 		"english": "in the afternoons",
 		"soundmark": "/ɪn/ /ði/ /æftɚ'nunz/"
 	},
 	{
-		"chinese": "骑自行车",
+		"chinese": "đạp xe",
 		"english": "to cycle",
 		"soundmark": "/tə/ /ˈsaɪkl/"
 	},
 	{
-		"chinese": "在下午骑自行车",
+		"chinese": "đạp xe vào các buổi chiều",
 		"english": "to cycle in the afternoons",
 		"soundmark": "/tə/ /ˈsaɪkl/ /ɪn/ /ði/ /æftɚ'nunz/"
 	},
 	{
-		"chinese": "在下午骑自行车(ing形式)",
+		"chinese": "việc đạp xe vào các buổi chiều",
 		"english": "cycling in the afternoons",
 		"soundmark": "/ˈsaɪklɪŋ/ /ɪn/ /ði/ /æftɚ'nunz/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试在下午骑自行车",
+		"chinese": "cô ấy đã thử đạp xe vào các buổi chiều",
 		"english": "she tried cycling in the afternoons",
 		"soundmark": "/ʃi/ /traɪd/ /ˈsaɪklɪŋ/ /ɪn/ /ði/ /æftɚ'nunz/"
 	},
 	{
-		"chinese": "晚上",
+		"chinese": "buổi tối",
 		"english": "night",
 		"soundmark": "/naɪt/"
 	},
 	{
-		"chinese": "在晚上",
+		"chinese": "vào các buổi tối",
 		"english": "in the nights",
 		"soundmark": "/ɪn/ /ðə/ /naɪts/"
 	},
 	{
-		"chinese": "瑜伽",
+		"chinese": "yoga",
 		"english": "yoga",
 		"soundmark": "/ˈjoɡə/"
 	},
 	{
-		"chinese": "课程",
+		"chinese": "các lớp học",
 		"english": "classes",
 		"soundmark": "/klæsɪz/"
 	},
 	{
-		"chinese": "瑜伽课程",
+		"chinese": "các lớp yoga",
 		"english": "yoga classes",
 		"soundmark": "/ˈjoɡə/ /klæsɪz/"
 	},
 	{
-		"chinese": "参加",
+		"chinese": "tham gia",
 		"english": "to attend",
 		"soundmark": "/tə/ /əˈtɛnd/"
 	},
 	{
-		"chinese": "参加瑜伽课程",
+		"chinese": "tham gia các lớp yoga",
 		"english": "to attend yoga classes",
 		"soundmark": "/tə/ /əˈtɛnd/ /ˈjoɡə/ /klæsɪz/"
 	},
 	{
-		"chinese": "在晚上",
+		"chinese": "vào các buổi tối",
 		"english": "in the nights",
 		"soundmark": "/ɪn/ /ðə/ /naɪts/"
 	},
 	{
-		"chinese": "在晚上参加瑜伽课程",
+		"chinese": "tham gia các lớp yoga vào các buổi tối",
 		"english": "to attend yoga classes in the nights",
 		"soundmark": "/tə/ /əˈtɛnd/ /ˈjoɡə/ /klæsɪz/ /ɪn/ /ðə/ /naɪts/"
 	},
 	{
-		"chinese": "参加(ing形式)",
+		"chinese": "việc tham gia",
 		"english": "attending",
 		"soundmark": "/əˈtɛndɪŋ/"
 	},
 	{
-		"chinese": "在晚上参加瑜伽课程(ing形式)",
+		"chinese": "việc tham gia các lớp yoga vào các buổi tối",
 		"english": "attending yoga classes in the nights",
 		"soundmark": "/əˈtɛndɪŋ/ /ˈjoɡə/ /klæsɪz/ /ɪn/ /ðə/ /naɪts/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试在晚上参加瑜伽课程",
+		"chinese": "cô ấy đã thử tham gia các lớp yoga vào các buổi tối",
 		"english": "she tried attending yoga classes in the nights",
 		"soundmark": "/ʃi/ /traɪd/ /əˈtɛndɪŋ/ /ˈjoɡə/ /klæsɪz/ /ɪn/ /ðə/ /naɪts/"
 	},
 	{
-		"chinese": "健身房",
+		"chinese": "phòng tập gym",
 		"english": "gym",
 		"soundmark": "/dʒɪm/"
 	},
 	{
-		"chinese": "在健身房里",
+		"chinese": "trong phòng tập gym",
 		"english": "in the gym",
 		"soundmark": "/ɪn/ /ðə/ /dʒɪm/"
 	},
 	{
-		"chinese": "重量",
+		"chinese": "tạ",
 		"english": "weights",
 		"soundmark": "/wets/"
 	},
 	{
-		"chinese": "举起",
+		"chinese": "nâng",
 		"english": "to lift",
 		"soundmark": "/tə/ /lɪft/"
 	},
 	{
-		"chinese": "举哑铃",
+		"chinese": "nâng tạ",
 		"english": "to lift weights",
 		"soundmark": "/tə/ /lɪft/ /wets/"
 	},
 	{
-		"chinese": "在健身房里",
+		"chinese": "trong phòng tập gym",
 		"english": "in the gym",
 		"soundmark": "/ɪn/ /ðə/ /dʒɪm/"
 	},
 	{
-		"chinese": "在健身房里举哑铃",
+		"chinese": "nâng tạ trong phòng tập gym",
 		"english": "to lift weights in the gym",
 		"soundmark": "/tə/ /lɪft/ /wets/ /ɪn/ /ðə/ /dʒɪm/"
 	},
 	{
-		"chinese": "在健身房里举哑铃(ing形式)",
+		"chinese": "việc nâng tạ trong phòng tập gym",
 		"english": "lifting weights in the gym",
 		"soundmark": "/lɪftɪŋ/ /wets/ /ɪn/ /ðə/ /dʒɪm/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试在健身房里举哑铃",
+		"chinese": "cô ấy đã thử nâng tạ trong phòng tập gym",
 		"english": "she tried lifting weights in the gym",
 		"soundmark": "/ʃi/ /traɪd/ /lɪftɪŋ/ /wets/ /ɪn/ /ðə/ /dʒɪm/"
 	},
 	{
-		"chinese": "周",
+		"chinese": "tuần",
 		"english": "week",
 		"soundmark": "/wik/"
 	},
 	{
-		"chinese": "末",
+		"chinese": "cuối",
 		"english": "end",
 		"soundmark": "/ɛnd/"
 	},
 	{
-		"chinese": "周末",
+		"chinese": "cuối tuần",
 		"english": "weekend",
 		"soundmark": "/'wikɛnd/"
 	},
 	{
-		"chinese": "在周末",
+		"chinese": "vào các ngày cuối tuần",
 		"english": "on the weekends",
 		"soundmark": "/ɑn/ /ðə/ /'wikɛndz/"
 	},
 	{
-		"chinese": "游泳",
+		"chinese": "bơi",
 		"english": "to swim",
 		"soundmark": "/tə/ /swɪm/"
 	},
 	{
-		"chinese": "在周末游泳",
+		"chinese": "bơi vào các ngày cuối tuần",
 		"english": "to swim on the weekends",
 		"soundmark": "/tə/ /swɪm/ /ɑn/ /ðə/ /'wikɛndz/"
 	},
 	{
-		"chinese": "在周末游泳(ing形式)",
+		"chinese": "việc bơi vào các ngày cuối tuần",
 		"english": "swimming on the weekends",
 		"soundmark": "/swɪmɪŋ/ /ɑn/ /ðə/ /'wikɛndz/"
 	},
 	{
-		"chinese": "她(过去)尝试",
+		"chinese": "cô ấy đã thử",
 		"english": "she tried",
 		"soundmark": "/ʃi/ /traɪd/"
 	},
 	{
-		"chinese": "她(过去)尝试在周末游泳",
+		"chinese": "cô ấy đã thử bơi vào các ngày cuối tuần",
 		"english": "she tried swimming on the weekends",
 		"soundmark": "/ʃi/ /traɪd/ /swɪmɪŋ/ /ɑn/ /ðə/ /'wikɛndz/"
 	}

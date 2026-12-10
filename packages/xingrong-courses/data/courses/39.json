@@ -1,916 +1,916 @@
 [
 	{
-		"chinese": "清洗",
+		"chinese": "rửa",
 		"english": "to wash",
 		"soundmark": "/tə/ /wɔʃ/"
 	},
 	{
-		"chinese": "清洗（过去分词）",
+		"chinese": "được rửa (quá khứ phân từ)",
 		"english": "washed",
 		"soundmark": "/wɔʃt/"
 	},
 	{
-		"chinese": "被清洗了",
+		"chinese": "được rửa",
 		"english": "be washed",
 		"soundmark": "/bi/ /wɔʃt/"
 	},
 	{
-		"chinese": "这辆车",
+		"chinese": "chiếc xe",
 		"english": "the car",
 		"soundmark": "/ðə/ /kɑr/"
 	},
 	{
-		"chinese": "这辆车被清洗了",
+		"chinese": "chiếc xe được rửa",
 		"english": "the car is washed",
 		"soundmark": "/ðə/ /kɑr/ /ɪz/ /wɔʃt/"
 	},
 	{
-		"chinese": "他",
+		"chinese": "anh ấy",
 		"english": "him",
 		"soundmark": "/hɪm/"
 	},
 	{
-		"chinese": "通过",
+		"chinese": "bởi",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过他",
+		"chinese": "bởi anh ấy",
 		"english": "by him",
 		"soundmark": "/baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "这辆车通过他被清洗了",
+		"chinese": "chiếc xe được rửa bởi anh ấy",
 		"english": "the car is washed by him",
 		"soundmark": "/ðə/ /kɑr/ /ɪz/ /wɔʃt/ /baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "这辆车（过去）被他清洗了",
+		"chinese": "chiếc xe đã được anh ấy rửa",
 		"english": "the car was washed by him",
 		"soundmark": "/ðə/ /kɑr/ /wəz/ /wɔʃt/ /baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "昨天",
+		"chinese": "hôm qua",
 		"english": "yesterday",
 		"soundmark": "/'jɛstɚde/"
 	},
 	{
-		"chinese": "这辆车昨天被他清洗了",
+		"chinese": "chiếc xe đã được anh ấy rửa hôm qua",
 		"english": "the car was washed by him yesterday",
 		"soundmark": "/ðə/ /kɑr/ /wəz/ /wɔʃt/ /baɪ/ /hɪm/ /'jɛstɚde/"
 	},
 	{
-		"chinese": "回答",
+		"chinese": "trả lời",
 		"english": "to answer",
 		"soundmark": "/tə/ /'ænsɚ/"
 	},
 	{
-		"chinese": "回答（过去分词）",
+		"chinese": "được trả lời (quá khứ phân từ)",
 		"english": "answered",
 		"soundmark": "/'ænsɚd/"
 	},
 	{
-		"chinese": "被回答了",
+		"chinese": "được trả lời",
 		"english": "be answered",
 		"soundmark": "/bi/ /'ænsɚd/"
 	},
 	{
-		"chinese": "这个问题",
+		"chinese": "câu hỏi này",
 		"english": "the question",
 		"soundmark": "/ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "这个问题被回答了",
+		"chinese": "câu hỏi được trả lời",
 		"english": "the question is answered",
 		"soundmark": "/ðə/ /'kwɛstʃən/ /ɪz/ /'ænsɚd/"
 	},
 	{
-		"chinese": "那个学生",
+		"chinese": "người học sinh đó",
 		"english": "the student",
 		"soundmark": "/ðə/ /'studnt/"
 	},
 	{
-		"chinese": "通过那个学生",
+		"chinese": "bởi người học sinh đó",
 		"english": "by the student",
 		"soundmark": "/baɪ/ /ðə/ /'studnt/"
 	},
 	{
-		"chinese": "这个问题被那个学生回答了",
+		"chinese": "câu hỏi được người học sinh đó trả lời",
 		"english": "the question is answered by the student",
 		"soundmark": "/ðə/ /'kwɛstʃən/ /ɪz/ /'ænsɚd/ /baɪ/ /ðə/ /'studnt/"
 	},
 	{
-		"chinese": "这个问题（过去）被那个学生回答了",
+		"chinese": "câu hỏi đã được người học sinh đó trả lời",
 		"english": "the question was answered by the student",
 		"soundmark": "/ðə/ /'kwɛstʃən/ /wəz/ /'ænsɚd/ /baɪ/ /ðə/ /'studnt/"
 	},
 	{
-		"chinese": "解决",
+		"chinese": "giải quyết",
 		"english": "to solve",
 		"soundmark": "/tə/ /sɑlv/"
 	},
 	{
-		"chinese": "解决（过去分词）",
+		"chinese": "được giải quyết (quá khứ phân từ)",
 		"english": "solved",
 		"soundmark": "/sɑlvd/"
 	},
 	{
-		"chinese": "被解决了",
+		"chinese": "được giải quyết",
 		"english": "be solved",
 		"soundmark": "/bi/ /sɑlvd/"
 	},
 	{
-		"chinese": "那个问题",
+		"chinese": "vấn đề đó",
 		"english": "the problem",
 		"soundmark": "/ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "那个问题被解决了",
+		"chinese": "vấn đề được giải quyết",
 		"english": "the problem is solved",
 		"soundmark": "/ðə/ /'prɑbləm/ /ɪz/ /sɑlvd/"
 	},
 	{
-		"chinese": "那个问题（过去）被解决了",
+		"chinese": "vấn đề đã được giải quyết",
 		"english": "the problem was solved",
 		"soundmark": "/ðə/ /'prɑbləm/ /wəz/ /sɑlvd/"
 	},
 	{
-		"chinese": "紧急",
+		"chinese": "khẩn cấp",
 		"english": "urgent",
 		"soundmark": "/'ɝdʒənt/"
 	},
 	{
-		"chinese": "那个紧急的问题",
+		"chinese": "vấn đề khẩn cấp đó",
 		"english": "the urgent problem",
 		"soundmark": "/ðə/ /'ɝdʒənt/ /'prɑbləm/"
 	},
 	{
-		"chinese": "那个紧急的问题（过去）被解决了",
+		"chinese": "vấn đề khẩn cấp đó đã được giải quyết",
 		"english": "the urgent problem was solved",
 		"soundmark": "/ðə/ /'ɝdʒənt/ /'prɑbləm/ /wəz/ /sɑlvd/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "them",
 		"soundmark": "/ðəm/"
 	},
 	{
-		"chinese": "通过他们",
+		"chinese": "bởi họ",
 		"english": "by them",
 		"soundmark": "/baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "那个紧急的问题（过去）被他们解决了",
+		"chinese": "vấn đề khẩn cấp đó đã được họ giải quyết",
 		"english": "the urgent problem was solved by them",
 		"soundmark": "/ðə/ /'ɝdʒənt/ /'prɑbləm/ /wəz/ /sɑlvd/ /baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "告诉（过去分词）",
+		"chinese": "được kể/được bảo (quá khứ phân từ)",
 		"english": "told",
 		"soundmark": "/told/"
 	},
 	{
-		"chinese": "被告诉",
+		"chinese": "được kể/được bảo",
 		"english": "be told",
 		"soundmark": "/bi/ /told/"
 	},
 	{
-		"chinese": "故事",
+		"chinese": "câu chuyện",
 		"english": "story",
 		"soundmark": "/'stɔri/"
 	},
 	{
-		"chinese": "这个故事",
+		"chinese": "câu chuyện",
 		"english": "the story",
 		"soundmark": "/ðə/ /'stɔri/"
 	},
 	{
-		"chinese": "这个故事被讲述",
+		"chinese": "câu chuyện được kể",
 		"english": "the story is told",
 		"soundmark": "/ðə/ /'stɔri/ /ɪz/ /told/"
 	},
 	{
-		"chinese": "这个故事（过去）被讲述",
+		"chinese": "câu chuyện đã được kể",
 		"english": "the story was told",
 		"soundmark": "/ðə/ /'stɔri/ /wəz/ /told/"
 	},
 	{
-		"chinese": "父亲",
+		"chinese": "cha",
 		"english": "father",
 		"soundmark": "/'fɑðɚ/"
 	},
 	{
-		"chinese": "爷爷",
+		"chinese": "ông",
 		"english": "grandfather",
 		"soundmark": "/'grænfɑðɚ/"
 	},
 	{
-		"chinese": "我的爷爷",
+		"chinese": "ông của tôi",
 		"english": "my grandfather",
 		"soundmark": "/maɪ/ /'grænfɑðɚ/"
 	},
 	{
-		"chinese": "通过我的爷爷",
+		"chinese": "bởi ông của tôi",
 		"english": "by my grandfather",
 		"soundmark": "/baɪ/ /maɪ/ /'grænfɑðɚ/"
 	},
 	{
-		"chinese": "这个故事（过去）被我的爷爷讲述",
+		"chinese": "câu chuyện đã được ông của tôi kể",
 		"english": "the story was told by my grandfather",
 		"soundmark": "/ðə/ /'stɔri/ /wəz/ /told/ /baɪ/ /maɪ/ /'grænfɑðɚ/"
 	},
 	{
-		"chinese": "被告诉",
+		"chinese": "được kể/được bảo",
 		"english": "be told",
 		"soundmark": "/bi/ /told/"
 	},
 	{
-		"chinese": "她（过去）被告诉",
+		"chinese": "cô ấy đã được bảo",
 		"english": "she was told",
 		"soundmark": "/ʃi/ /wəz/ /told/"
 	},
 	{
-		"chinese": "喝",
+		"chinese": "uống",
 		"english": "to drink",
 		"soundmark": "/tə/ /drɪŋk/"
 	},
 	{
-		"chinese": "水",
+		"chinese": "nước",
 		"english": "water",
 		"soundmark": "/'wɔtɚ/"
 	},
 	{
-		"chinese": "喝水",
+		"chinese": "uống nước",
 		"english": "to drink water",
 		"soundmark": "/tə/ /drɪŋk/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "更多",
+		"chinese": "hơn, nhiều hơn",
 		"english": "more",
 		"soundmark": "/mɔr/"
 	},
 	{
-		"chinese": "喝更多的水",
+		"chinese": "uống nhiều nước hơn",
 		"english": "to drink more water",
 		"soundmark": "/tə/ /drɪŋk/ /mɔr/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "她（过去）被告诉",
+		"chinese": "cô ấy đã được bảo",
 		"english": "she was told",
 		"soundmark": "/ʃi/ /wəz/ /told/"
 	},
 	{
-		"chinese": "她（过去）被告诉喝更多的水",
+		"chinese": "cô ấy đã được bảo uống nhiều nước hơn",
 		"english": "she was told to drink more water",
 		"soundmark": "/ʃi/ /wəz/ /told/ /tə/ /drɪŋk/ /mɔr/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "医生",
+		"chinese": "bác sĩ",
 		"english": "the doctor",
 		"soundmark": "/ðə/ /'dɑktɚ/"
 	},
 	{
-		"chinese": "通过医生",
+		"chinese": "bởi bác sĩ",
 		"english": "by the doctor",
 		"soundmark": "/baɪ/ /ðə/ /'dɑktɚ/"
 	},
 	{
-		"chinese": "她被医生告诉",
+		"chinese": "cô ấy đã được bác sĩ bảo",
 		"english": "she was told by the doctor",
 		"soundmark": "/ʃi/ /wəz/ /told/ /baɪ/ /ðə/ /'dɑktɚ/"
 	},
 	{
-		"chinese": "喝更多的水",
+		"chinese": "uống nhiều nước hơn",
 		"english": "to drink more water",
 		"soundmark": "/tə/ /drɪŋk/ /mɔr/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "她（过去）被医生告诉喝更多的水",
+		"chinese": "cô ấy đã được bác sĩ bảo uống nhiều nước hơn",
 		"english": "she was told by the doctor to drink more water",
 		"soundmark": "/ʃi/ /wəz/ /told/ /baɪ/ /ðə/ /'dɑktɚ/ /tə/ /drɪŋk/ /mɔr/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "水",
+		"chinese": "nước",
 		"english": "water",
 		"soundmark": "/'wɔtɚ/"
 	},
 	{
-		"chinese": "浇水",
+		"chinese": "tưới nước",
 		"english": "to water",
 		"soundmark": "/tə/ /'wɔtɚ/"
 	},
 	{
-		"chinese": "浇水（过去分词）",
+		"chinese": "được tưới (quá khứ phân từ)",
 		"english": "watered",
 		"soundmark": "/'wɔtɚd/"
 	},
 	{
-		"chinese": "被浇水",
+		"chinese": "được tưới",
 		"english": "be watered",
 		"soundmark": "/bi/ /'wɔtɚd/"
 	},
 	{
-		"chinese": "将会",
+		"chinese": "sẽ",
 		"english": "will",
 		"soundmark": "/wɪl/"
 	},
 	{
-		"chinese": "将会被浇水",
+		"chinese": "sẽ được tưới",
 		"english": "will be watered",
 		"soundmark": "/wɪl/ /bi/ /'wɔtɚd/"
 	},
 	{
-		"chinese": "花",
+		"chinese": "hoa",
 		"english": "flower",
 		"soundmark": "/'flaʊɚ/"
 	},
 	{
-		"chinese": "这些花",
+		"chinese": "những bông hoa",
 		"english": "the flowers",
 		"soundmark": "/ðə/ /'flaʊɚz/"
 	},
 	{
-		"chinese": "这些花将会被浇水",
+		"chinese": "những bông hoa sẽ được tưới",
 		"english": "the flowers will be watered",
 		"soundmark": "/ðə/ /'flaʊɚz/ /wɪl/ /bi/ /'wɔtɚd/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "通过我",
+		"chinese": "bởi tôi",
 		"english": "by me",
 		"soundmark": "/baɪ/ /mi/"
 	},
 	{
-		"chinese": "这些花将会被我浇水",
+		"chinese": "những bông hoa sẽ được tôi tưới",
 		"english": "the flowers will be watered by me",
 		"soundmark": "/ðə/ /'flaʊɚz/ /wɪl/ /bi/ /'wɔtɚd/ /baɪ/ /mi/"
 	},
 	{
-		"chinese": "说",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "演讲者",
+		"chinese": "diễn giả",
 		"english": "speaker",
 		"soundmark": "/'spikɚ/"
 	},
 	{
-		"chinese": "那个演讲者",
+		"chinese": "vị diễn giả đó",
 		"english": "the speaker",
 		"soundmark": "/ðə/ /'spikɚ/"
 	},
 	{
-		"chinese": "邀请",
+		"chinese": "mời",
 		"english": "to invite",
 		"soundmark": "/tə/ /ɪn'vaɪt/"
 	},
 	{
-		"chinese": "邀请（过去分词）",
+		"chinese": "được mời (quá khứ phân từ)",
 		"english": "invited",
 		"soundmark": "/ɪn'vaɪtɪd/"
 	},
 	{
-		"chinese": "被邀请",
+		"chinese": "được mời",
 		"english": "be invited",
 		"soundmark": "/bi/ /ɪn'vaɪtɪd/"
 	},
 	{
-		"chinese": "那个演讲者被邀请了",
+		"chinese": "vị diễn giả đó được mời",
 		"english": "the speaker is invited",
 		"soundmark": "/ðə/ /'spikɚ/ /ɪz/ /ɪn'vaɪtɪd/"
 	},
 	{
-		"chinese": "那个演讲者（过去）被邀请了",
+		"chinese": "vị diễn giả đó đã được mời",
 		"english": "the speaker was invited",
 		"soundmark": "/ðə/ /'spikɚ/ /wəz/ /ɪn'vaɪtɪd/"
 	},
 	{
-		"chinese": "通过他们",
+		"chinese": "bởi họ",
 		"english": "by them",
 		"soundmark": "/baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "那个演讲者（过去）被他们邀请了",
+		"chinese": "vị diễn giả đó đã được họ mời",
 		"english": "the speaker was invited by them",
 		"soundmark": "/ðə/ /'spikɚ/ /wəz/ /ɪn'vaɪtɪd/ /baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "邀请",
+		"chinese": "mời",
 		"english": "to invite",
 		"soundmark": "/tə/ /ɪn'vaɪt/"
 	},
 	{
-		"chinese": "邀请（名词）",
+		"chinese": "lời mời",
 		"english": "invitation",
 		"soundmark": "/ɪnvɪ'teʃən/"
 	},
 	{
-		"chinese": "那个邀请",
+		"chinese": "lời mời đó",
 		"english": "the invitation",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/"
 	},
 	{
-		"chinese": "接受",
+		"chinese": "chấp nhận",
 		"english": "to accept",
 		"soundmark": "/tə/ /ək'sɛpt/"
 	},
 	{
-		"chinese": "接受（过去分词）",
+		"chinese": "được chấp nhận (quá khứ phân từ)",
 		"english": "accepted",
 		"soundmark": "/ək'sɛptɪd/"
 	},
 	{
-		"chinese": "被接受了",
+		"chinese": "được chấp nhận",
 		"english": "be accepted",
 		"soundmark": "/bi/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "那个邀请被接受了",
+		"chinese": "lời mời đó được chấp nhận",
 		"english": "the invitation is accepted",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/ /ɪz/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "那个邀请（过去）被接受了",
+		"chinese": "lời mời đó đã được chấp nhận",
 		"english": "the invitation was accepted",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/ /wəz/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "通过他们",
+		"chinese": "bởi họ",
 		"english": "by them",
 		"soundmark": "/baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "那个邀请（过去）被他们接受了",
+		"chinese": "lời mời đó đã được họ chấp nhận",
 		"english": "the invitation was accepted by them",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/ /wəz/ /ək'sɛptɪd/ /baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "加入",
+		"chinese": "gia nhập",
 		"english": "to join",
 		"soundmark": "/tə/ /dʒɔɪn/"
 	},
 	{
-		"chinese": "团队",
+		"chinese": "đội",
 		"english": "team",
 		"soundmark": "/tim/"
 	},
 	{
-		"chinese": "我们的团队",
+		"chinese": "đội của chúng tôi",
 		"english": "our team",
 		"soundmark": "/'aʊɚ/ /tim/"
 	},
 	{
-		"chinese": "加入我们的团队",
+		"chinese": "gia nhập đội của chúng tôi",
 		"english": "to join our team",
 		"soundmark": "/tə/ /dʒɔɪn/ /'aʊɚ/ /tim/"
 	},
 	{
-		"chinese": "那个邀请",
+		"chinese": "lời mời đó",
 		"english": "the invitation",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/"
 	},
 	{
-		"chinese": "加入我们团队的那个邀请",
+		"chinese": "lời mời gia nhập đội của chúng tôi",
 		"english": "the invitation to join our team",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/ /tə/ /dʒɔɪn/ /'aʊɚ/ /tim/"
 	},
 	{
-		"chinese": "被接受了",
+		"chinese": "được chấp nhận",
 		"english": "be accepted",
 		"soundmark": "/bi/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "加入我们团队的那个邀请（过去）被接受了",
+		"chinese": "lời mời gia nhập đội của chúng tôi đã được chấp nhận",
 		"english": "the invitation to join our team was accepted",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/ /tə/ /dʒɔɪn/ /'aʊɚ/ /tim/ /wəz/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "通过他们",
+		"chinese": "bởi họ",
 		"english": "by them",
 		"soundmark": "/baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "加入我们团队的那个邀请（过去）被他们接受了",
+		"chinese": "lời mời gia nhập đội của chúng tôi đã được họ chấp nhận",
 		"english": "the invitation to join our team was accepted by them",
 		"soundmark": "/ði/ /ɪnvɪ'teʃən/ /tə/ /dʒɔɪn/ /'aʊɚ/ /tim/ /wəz/ /ək'sɛptɪd/ /baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "被接受",
+		"chinese": "được chấp nhận",
 		"english": "be accepted",
 		"soundmark": "/bi/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "将会",
+		"chinese": "sẽ",
 		"english": "will",
 		"soundmark": "/wɪl/"
 	},
 	{
-		"chinese": "将会被接受",
+		"chinese": "sẽ được chấp nhận",
 		"english": "will be accepted",
 		"soundmark": "/wɪl/ /bi/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "那个挑战",
+		"chinese": "thử thách đó",
 		"english": "the challenge",
 		"soundmark": "/ðə/ /ˈtʃælɪndʒ/"
 	},
 	{
-		"chinese": "那个挑战将会被接受",
+		"chinese": "thử thách đó sẽ được chấp nhận",
 		"english": "the challenge will be accepted",
 		"soundmark": "/ðə/ /ˈtʃælɪndʒ/ /wɪl/ /bi/ /ək'sɛptɪd/"
 	},
 	{
-		"chinese": "通过我们",
+		"chinese": "bởi chúng tôi",
 		"english": "by us",
 		"soundmark": "/baɪ/ /ʌs/"
 	},
 	{
-		"chinese": "那个挑战将会被我们接受",
+		"chinese": "thử thách đó sẽ được chúng tôi chấp nhận",
 		"english": "the challenge will be accepted by us",
 		"soundmark": "/ðə/ /ˈtʃælɪndʒ/ /wɪl/ /bi/ /ək'sɛptɪd/ /baɪ/ /ʌs/"
 	},
 	{
-		"chinese": "完成",
+		"chinese": "hoàn thành",
 		"english": "to finish",
 		"soundmark": "/tə/ /'fɪnɪʃ/"
 	},
 	{
-		"chinese": "完成（过去分词）",
+		"chinese": "được hoàn thành (quá khứ phân từ)",
 		"english": "finished",
 		"soundmark": "/'fɪnɪʃt/"
 	},
 	{
-		"chinese": "被完成",
+		"chinese": "được hoàn thành",
 		"english": "be finished",
 		"soundmark": "/bi/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "应该",
+		"chinese": "nên",
 		"english": "should",
 		"soundmark": "/ʃʊd/"
 	},
 	{
-		"chinese": "应该被完成",
+		"chinese": "nên được hoàn thành",
 		"english": "should be finished",
 		"soundmark": "/ʃʊd/ /bi/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "家庭作业",
+		"chinese": "bài tập về nhà",
 		"english": "the homework",
 		"soundmark": "/ðə/ /'homwɝk/"
 	},
 	{
-		"chinese": "家庭作业应该被完成",
+		"chinese": "bài tập về nhà nên được hoàn thành",
 		"english": "the homework should be finished",
 		"soundmark": "/ðə/ /'homwɝk/ /ʃʊd/ /bi/ /'fɪnɪʃt/"
 	},
 	{
-		"chinese": "通过你",
+		"chinese": "bởi bạn",
 		"english": "by you",
 		"soundmark": "/baɪ/ /ju/"
 	},
 	{
-		"chinese": "家庭作业应该被你完成",
+		"chinese": "bài tập về nhà nên được bạn hoàn thành",
 		"english": "the homework should be finished by you",
 		"soundmark": "/ðə/ /'homwɝk/ /ʃʊd/ /bi/ /'fɪnɪʃt/ /baɪ/ /ju/"
 	},
 	{
-		"chinese": "晚饭",
+		"chinese": "bữa tối",
 		"english": "dinner",
 		"soundmark": "/'dɪnɚ/"
 	},
 	{
-		"chinese": "在......之前",
+		"chinese": "trước khi",
 		"english": "before",
 		"soundmark": "/bɪ'fɔr/"
 	},
 	{
-		"chinese": "在晚饭之前",
+		"chinese": "trước bữa tối",
 		"english": "before dinner",
 		"soundmark": "/bɪ'fɔr/ /'dɪnɚ/"
 	},
 	{
-		"chinese": "家庭作业应该在晚饭之前被你完成",
+		"chinese": "bài tập về nhà nên được bạn hoàn thành trước bữa tối",
 		"english": "the homework should be finished by you before dinner",
 		"soundmark": "/ðə/ /'homwɝk/ /ʃʊd/ /bi/ /'fɪnɪʃt/ /baɪ/ /ju/ /bɪ'fɔr/ /'dɪnɚ/"
 	},
 	{
-		"chinese": "烹饪；做饭",
+		"chinese": "nấu ăn",
 		"english": "to cook",
 		"soundmark": "/tə/ /kʊk/"
 	},
 	{
-		"chinese": "烹饪（过去分词）",
+		"chinese": "được nấu (quá khứ phân từ)",
 		"english": "cooked",
 		"soundmark": "/kʊkt/"
 	},
 	{
-		"chinese": "被烹饪",
+		"chinese": "được nấu",
 		"english": "be cooked",
 		"soundmark": "/bi/ /kʊkt/"
 	},
 	{
-		"chinese": "母亲",
+		"chinese": "mẹ",
 		"english": "mother",
 		"soundmark": "/'mʌðɚ/"
 	},
 	{
-		"chinese": "我的母亲",
+		"chinese": "mẹ của tôi",
 		"english": "my mother",
 		"soundmark": "/maɪ/ /'mʌðɚ/"
 	},
 	{
-		"chinese": "通过我的母亲",
+		"chinese": "bởi mẹ của tôi",
 		"english": "by my mother",
 		"soundmark": "/baɪ/ /maɪ/ /'mʌðɚ/"
 	},
 	{
-		"chinese": "被我妈烹饪",
+		"chinese": "được mẹ tôi nấu",
 		"english": "be cooked by my mother",
 		"soundmark": "/bi/ /kʊkt/ /baɪ/ /maɪ/ /'mʌðɚ/"
 	},
 	{
-		"chinese": "晚饭",
+		"chinese": "bữa tối",
 		"english": "dinner",
 		"soundmark": "/'dɪnɚ/"
 	},
 	{
-		"chinese": "这顿晚饭",
+		"chinese": "bữa tối này",
 		"english": "the dinner",
 		"soundmark": "/ðə/ /'dɪnɚ/"
 	},
 	{
-		"chinese": "这顿晚饭是被我妈做的",
+		"chinese": "bữa tối này được mẹ tôi nấu",
 		"english": "the dinner is cooked by my mother",
 		"soundmark": "/ðə/ /'dɪnɚ/ /ɪz/ /kʊkt/ /baɪ/ /maɪ/ /'mʌðɚ/"
 	},
 	{
-		"chinese": "这顿晚饭（过去）是被我妈做的",
+		"chinese": "bữa tối này đã được mẹ tôi nấu",
 		"english": "the dinner was cooked by my mother",
 		"soundmark": "/ðə/ /'dɪnɚ/ /wəz/ /kʊkt/ /baɪ/ /maɪ/ /'mʌðɚ/"
 	},
 	{
-		"chinese": "打破",
+		"chinese": "làm vỡ",
 		"english": "to break",
 		"soundmark": "/tə/ /brek/"
 	},
 	{
-		"chinese": "打破（过去分词）",
+		"chinese": "bị vỡ (quá khứ phân từ)",
 		"english": "broken",
 		"soundmark": "/'brokən/"
 	},
 	{
-		"chinese": "被打破",
+		"chinese": "bị làm vỡ",
 		"english": "be broken",
 		"soundmark": "/bi/ /'brokən/"
 	},
 	{
-		"chinese": "窗户",
+		"chinese": "cửa sổ",
 		"english": "window",
 		"soundmark": "/'wɪndo/"
 	},
 	{
-		"chinese": "那个窗户",
+		"chinese": "cái cửa sổ đó",
 		"english": "the window",
 		"soundmark": "/ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "那个窗户被打破了",
+		"chinese": "cái cửa sổ đó bị vỡ",
 		"english": "the window is broken",
 		"soundmark": "/ðə/ /'wɪndo/ /ɪz/ /'brokən/"
 	},
 	{
-		"chinese": "石头",
+		"chinese": "hòn đá",
 		"english": "stone",
 		"soundmark": "/ston/"
 	},
 	{
-		"chinese": "通过",
+		"chinese": "bởi",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过一个石头",
+		"chinese": "bởi một hòn đá",
 		"english": "by a stone",
 		"soundmark": "/baɪ/ /ə/ /ston/"
 	},
 	{
-		"chinese": "那个窗户被一个石头打破了",
+		"chinese": "cái cửa sổ đó bị một hòn đá làm vỡ",
 		"english": "the window is broken by a stone",
 		"soundmark": "/ðə/ /'wɪndo/ /ɪz/ /'brokən/ /baɪ/ /ə/ /ston/"
 	},
 	{
-		"chinese": "那个窗户（过去）被一个石头打破了",
+		"chinese": "cái cửa sổ đó đã bị một hòn đá làm vỡ",
 		"english": "the window was broken by a stone",
 		"soundmark": "/ðə/ /'wɪndo/ /wəz/ /'brokən/ /baɪ/ /ə/ /ston/"
 	},
 	{
-		"chinese": "关闭",
+		"chinese": "đóng",
 		"english": "to close",
 		"soundmark": "/tə/ /kloz/"
 	},
 	{
-		"chinese": "关闭（过去分词）",
+		"chinese": "được đóng (quá khứ phân từ)",
 		"english": "closed",
 		"soundmark": "/klozd/"
 	},
 	{
-		"chinese": "被关闭",
+		"chinese": "được đóng",
 		"english": "be closed",
 		"soundmark": "/bi/ /klozd/"
 	},
 	{
-		"chinese": "将会",
+		"chinese": "sẽ",
 		"english": "will",
 		"soundmark": "/wɪl/"
 	},
 	{
-		"chinese": "将会被关闭",
+		"chinese": "sẽ được đóng",
 		"english": "will be closed",
 		"soundmark": "/wɪl/ /bi/ /klozd/"
 	},
 	{
-		"chinese": "那个窗户",
+		"chinese": "cái cửa sổ đó",
 		"english": "the window",
 		"soundmark": "/ðə/ /'wɪndo/"
 	},
 	{
-		"chinese": "那个窗户将会被关闭",
+		"chinese": "cái cửa sổ đó sẽ được đóng",
 		"english": "the window will be closed",
 		"soundmark": "/ðə/ /'wɪndo/ /wɪl/ /bi/ /klozd/"
 	},
 	{
-		"chinese": "通过我",
+		"chinese": "bởi tôi",
 		"english": "by me",
 		"soundmark": "/baɪ/ /mi/"
 	},
 	{
-		"chinese": "那个窗户将会被我关闭",
+		"chinese": "cái cửa sổ đó sẽ được tôi đóng",
 		"english": "the window will be closed by me",
 		"soundmark": "/ðə/ /'wɪndo/ /wɪl/ /bi/ /klozd/ /baɪ/ /mi/"
 	},
 	{
-		"chinese": "保持",
+		"chinese": "giữ",
 		"english": "to keep",
 		"soundmark": "/tə/ /kip/"
 	},
 	{
-		"chinese": "保持（过去分词）",
+		"chinese": "được giữ (quá khứ phân từ)",
 		"english": "kept",
 		"soundmark": "/kɛpt/"
 	},
 	{
-		"chinese": "被保持",
+		"chinese": "được giữ",
 		"english": "be kept",
 		"soundmark": "/bi/ /kɛpt/"
 	},
 	{
-		"chinese": "将会",
+		"chinese": "sẽ",
 		"english": "will",
 		"soundmark": "/wɪl/"
 	},
 	{
-		"chinese": "将会被保持",
+		"chinese": "sẽ được giữ",
 		"english": "will be kept",
 		"soundmark": "/wɪl/ /bi/ /kɛpt/"
 	},
 	{
-		"chinese": "秘密",
+		"chinese": "bí mật",
 		"english": "secret",
 		"soundmark": "/'sikrət/"
 	},
 	{
-		"chinese": "这个秘密",
+		"chinese": "bí mật này",
 		"english": "the secret",
 		"soundmark": "/ðə/ /'sikrət/"
 	},
 	{
-		"chinese": "这个秘密将会被保持",
+		"chinese": "bí mật này sẽ được giữ kín",
 		"english": "the secret will be kept",
 		"soundmark": "/ðə/ /'sikrət/ /wɪl/ /bi/ /kɛpt/"
 	},
 	{
-		"chinese": "通过他",
+		"chinese": "bởi anh ấy",
 		"english": "by him",
 		"soundmark": "/baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "这个秘密将会被他保持",
+		"chinese": "bí mật này sẽ được anh ấy giữ kín",
 		"english": "the secret will be kept by him",
 		"soundmark": "/ðə/ /'sikrət/ /wɪl/ /bi/ /kɛpt/ /baɪ/ /hɪm/"
 	},
 	{
-		"chinese": "保存；拯救",
+		"chinese": "cứu; lưu",
 		"english": "to save",
 		"soundmark": "/tə/ /sev/"
 	},
 	{
-		"chinese": "拯救（过去分词）",
+		"chinese": "được cứu (quá khứ phân từ)",
 		"english": "saved",
 		"soundmark": "/sevd/"
 	},
 	{
-		"chinese": "被拯救",
+		"chinese": "được cứu",
 		"english": "be saved",
 		"soundmark": "/bi/ /sevd/"
 	},
 	{
-		"chinese": "将会被拯救",
+		"chinese": "sẽ được cứu",
 		"english": "will be saved",
 		"soundmark": "/wɪl/ /bi/ /sevd/"
 	},
 	{
-		"chinese": "世界",
+		"chinese": "thế giới",
 		"english": "the world",
 		"soundmark": "/ðə/ /wɝld/"
 	},
 	{
-		"chinese": "世界将会被拯救",
+		"chinese": "thế giới sẽ được cứu",
 		"english": "the world will be saved",
 		"soundmark": "/ðə/ /wɝld/ /wɪl/ /bi/ /sevd/"
 	},
 	{
-		"chinese": "通过他们",
+		"chinese": "bởi họ",
 		"english": "by them",
 		"soundmark": "/baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "世界将会被他们拯救",
+		"chinese": "thế giới sẽ được họ cứu",
 		"english": "the world will be saved by them",
 		"soundmark": "/ðə/ /wɝld/ /wɪl/ /bi/ /sevd/ /baɪ/ /ðəm/"
 	},
 	{
-		"chinese": "脚",
+		"chinese": "bàn chân",
 		"english": "foot",
 		"soundmark": "/fʊt/"
 	},
 	{
-		"chinese": "球",
+		"chinese": "quả bóng",
 		"english": "ball",
 		"soundmark": "/bɔl/"
 	},
 	{
-		"chinese": "足球",
+		"chinese": "bóng đá",
 		"english": "football",
 		"soundmark": "/'fʊtbɔl/"
 	},
 	{
-		"chinese": "比赛",
+		"chinese": "trận đấu",
 		"english": "match",
 		"soundmark": "/mætʃ/"
 	},
 	{
-		"chinese": "足球比赛",
+		"chinese": "trận bóng đá",
 		"english": "football match",
 		"soundmark": "/'fʊtbɔl/ /mætʃ/"
 	},
 	{
-		"chinese": "那场足球比赛",
+		"chinese": "trận bóng đá đó",
 		"english": "the football match",
 		"soundmark": "/ðə/ /'fʊtbɔl/ /mætʃ/"
 	},
 	{
-		"chinese": "举行",
+		"chinese": "tổ chức",
 		"english": "to hold",
 		"soundmark": "/tə/ /hold/"
 	},
 	{
-		"chinese": "举行（过去分词）",
+		"chinese": "được tổ chức (quá khứ phân từ)",
 		"english": "held",
 		"soundmark": "/hɛld/"
 	},
 	{
-		"chinese": "被举行",
+		"chinese": "được tổ chức",
 		"english": "be held",
 		"soundmark": "/bi/ /hɛld/"
 	},
 	{
-		"chinese": "将会被举行",
+		"chinese": "sẽ được tổ chức",
 		"english": "will be held",
 		"soundmark": "/wɪl/ /bi/ /hɛld/"
 	},
 	{
-		"chinese": "那场足球比赛将会被举行",
+		"chinese": "trận bóng đá đó sẽ được tổ chức",
 		"english": "the football match will be held",
 		"soundmark": "/ðə/ /'fʊtbɔl/ /mætʃ/ /wɪl/ /bi/ /hɛld/"
 	},
 	{
-		"chinese": "明天",
+		"chinese": "ngày mai",
 		"english": "tomorrow",
 		"soundmark": "/tə'mɔro/"
 	},
 	{
-		"chinese": "那场足球比赛明天将会被举行",
+		"chinese": "trận bóng đá đó sẽ được tổ chức vào ngày mai",
 		"english": "the football match will be held tomorrow",
 		"soundmark": "/ðə/ /'fʊtbɔl/ /mætʃ/ /wɪl/ /bi/ /hɛld/ /tə'mɔro/"
 	}

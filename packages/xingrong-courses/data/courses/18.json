@@ -1,581 +1,581 @@
 [
 	{
-		"chinese": "吃",
+		"chinese": "ăn",
 		"english": "to eat",
 		"soundmark": "/tə/ /it/"
 	},
 	{
-		"chinese": "鸡蛋",
+		"chinese": "trứng",
 		"english": "eggs",
 		"soundmark": "/ɛgz/"
 	},
 	{
-		"chinese": "吃鸡蛋",
+		"chinese": "ăn trứng",
 		"english": "to eat eggs",
 		"soundmark": "/tə/ /it/ /ɛgz/"
 	},
 	{
-		"chinese": "正在吃",
+		"chinese": "đang ăn",
 		"english": "eating",
 		"soundmark": "/'itɪŋ/"
 	},
 	{
-		"chinese": "正在吃鸡蛋",
+		"chinese": "đang ăn trứng",
 		"english": "eating eggs",
 		"soundmark": "/'itɪŋ/ /ɛgz/"
 	},
 	{
-		"chinese": "我是",
+		"chinese": "tôi là",
 		"english": "I am",
 		"soundmark": "/aɪ/ /æm/"
 	},
 	{
-		"chinese": "我是星荣",
+		"chinese": "Tôi là Xingrong",
 		"english": "I am Xingrong",
 		"soundmark": "/aɪ/ /æm/"
 	},
 	{
-		"chinese": "正在吃鸡蛋",
+		"chinese": "đang ăn trứng",
 		"english": "eating eggs",
 		"soundmark": "/'itɪŋ/ /ɛgz/"
 	},
 	{
-		"chinese": "我正在吃鸡蛋",
+		"chinese": "Tôi đang ăn trứng",
 		"english": "I am eating eggs",
 		"soundmark": "/aɪ/ /æm/ /'itɪŋ/ /ɛgz/"
 	},
 	{
-		"chinese": "厨房",
+		"chinese": "nhà bếp",
 		"english": "the kitchen",
 		"soundmark": "/ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "在厨房里",
+		"chinese": "trong nhà bếp",
 		"english": "in the kitchen",
 		"soundmark": "/ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "我在厨房里（现在）正在吃鸡蛋",
+		"chinese": "Tôi đang ăn trứng trong nhà bếp",
 		"english": "I am eating eggs in the kitchen",
 		"soundmark": "/aɪ/ /æm/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "我在厨房里（过去）正在吃鸡蛋",
+		"chinese": "Lúc đó tôi đang ăn trứng trong nhà bếp",
 		"english": "I was eating eggs in the kitchen",
 		"soundmark": "/aɪ/ /wəz/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "你在厨房里（现在）正在吃鸡蛋",
+		"chinese": "bạn đang ăn trứng trong nhà bếp",
 		"english": "you are eating eggs in the kitchen",
 		"soundmark": "/ju/ /ɚ/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "你在厨房里（过去）正在吃鸡蛋",
+		"chinese": "lúc đó bạn đang ăn trứng trong nhà bếp",
 		"english": "you were eating eggs in the kitchen",
 		"soundmark": "/ju/ /wɚ/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "他们在厨房里（现在）正在吃鸡蛋",
+		"chinese": "họ đang ăn trứng trong nhà bếp",
 		"english": "they are eating eggs in the kitchen",
 		"soundmark": "/ðe/ /ɚ/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "他们在厨房里（过去）正在吃鸡蛋",
+		"chinese": "lúc đó họ đang ăn trứng trong nhà bếp",
 		"english": "they were eating eggs in the kitchen",
 		"soundmark": "/ðe/ /wɚ/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "喝",
+		"chinese": "uống",
 		"english": "to drink",
 		"soundmark": "/tə/ /drɪŋk/"
 	},
 	{
-		"chinese": "茶",
+		"chinese": "trà",
 		"english": "tea",
 		"soundmark": "/ti/"
 	},
 	{
-		"chinese": "喝茶",
+		"chinese": "uống trà",
 		"english": "to drink tea",
 		"soundmark": "/tə/ /drɪŋk/ /ti/"
 	},
 	{
-		"chinese": "正在喝",
+		"chinese": "đang uống",
 		"english": "drinking",
 		"soundmark": "/'drɪŋkɪŋ/"
 	},
 	{
-		"chinese": "正在喝茶",
+		"chinese": "đang uống trà",
 		"english": "drinking tea",
 		"soundmark": "/'drɪŋkɪŋ/ /ti/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "他们（现在）正在喝茶",
+		"chinese": "họ đang uống trà",
 		"english": "they are drinking tea",
 		"soundmark": "/ðe/ /ɚ/ /'drɪŋkɪŋ/ /ti/"
 	},
 	{
-		"chinese": "花园",
+		"chinese": "khu vườn",
 		"english": "the garden",
 		"soundmark": "/ðə/ /ˈɡɑrdn/"
 	},
 	{
-		"chinese": "在花园里",
+		"chinese": "trong vườn",
 		"english": "in the garden",
 		"soundmark": "/ɪn/ /ðə/ /ˈɡɑrdn/"
 	},
 	{
-		"chinese": "他们在花园里（现在）正在喝茶",
+		"chinese": "họ đang uống trà trong vườn",
 		"english": "they are drinking tea in the garden",
 		"soundmark": "/ðe/ /ɚ/ /'drɪŋkɪŋ/ /ti/ /ɪn/ /ðə/ /ˈɡɑrdn/"
 	},
 	{
-		"chinese": "茶",
+		"chinese": "trà",
 		"english": "tea",
 		"soundmark": "/tiː/"
 	},
 	{
-		"chinese": "他们在花园里（过去）正在喝茶",
+		"chinese": "lúc đó họ đang uống trà trong vườn",
 		"english": "they were drinking tea in the garden",
 		"soundmark": "/ðe/ /wɚ/ /'drɪŋkɪŋ/ /ti/ /ɪn/ /ðə/ /ˈɡɑrdn/"
 	},
 	{
-		"chinese": "我在厨房里（过去）正在吃鸡蛋",
+		"chinese": "Lúc đó tôi đang ăn trứng trong nhà bếp",
 		"english": "I was eating eggs in the kitchen",
 		"soundmark": "/aɪ/ /wəz/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "与此同时",
+		"chinese": "trong khi",
 		"english": "while",
 		"soundmark": "/waɪl/"
 	},
 	{
-		"chinese": "他们在花园里（过去）正在喝茶与此同时我在厨房里（过去）正在吃鸡蛋",
+		"chinese": "lúc đó họ đang uống trà trong vườn trong khi tôi đang ăn trứng trong nhà bếp",
 		"english": "they were drinking tea in the garden while I was eating eggs in the kitchen",
 		"soundmark": "/ðe/ /wɚ/ /'drɪŋkɪŋ/ /ti/ /ɪn/ /ðə/ /ˈɡɑrdn/ /waɪl/ /aɪ/ /wəz/ /'itɪŋ/ /ɛgz/ /ɪn/ /ðə/ /'kɪtʃɪn/"
 	},
 	{
-		"chinese": "教",
+		"chinese": "dạy",
 		"english": "to teach",
 		"soundmark": "/tə/ /titʃ/"
 	},
 	{
-		"chinese": "我们",
+		"chinese": "chúng tôi",
 		"english": "us",
 		"soundmark": "/ʌs/"
 	},
 	{
-		"chinese": "教我们",
+		"chinese": "dạy chúng tôi",
 		"english": "to teach us",
 		"soundmark": "/tə/ /titʃ/ /ʌs/"
 	},
 	{
-		"chinese": "正在教",
+		"chinese": "đang dạy",
 		"english": "teaching",
 		"soundmark": "/'titʃɪŋ/"
 	},
 	{
-		"chinese": "正在教我们",
+		"chinese": "đang dạy chúng tôi",
 		"english": "teaching us",
 		"soundmark": "/'titʃɪŋ/ /ʌs/"
 	},
 	{
-		"chinese": "说",
+		"chinese": "nói",
 		"english": "to speak",
 		"soundmark": "/tə/ /spik/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "说英语",
+		"chinese": "nói tiếng Anh",
 		"english": "to speak English",
 		"soundmark": "/tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "如何说英语",
+		"chinese": "cách nói tiếng Anh",
 		"english": "how to speak English",
 		"soundmark": "/haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "正在教我们如何说英语",
+		"chinese": "đang dạy chúng tôi cách nói tiếng Anh",
 		"english": "teaching us how to speak English",
 		"soundmark": "/'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "星荣正在教我们如何说英语",
+		"chinese": "Xingrong đang dạy chúng tôi cách nói tiếng Anh",
 		"english": "Xingrong is teaching us how to speak English",
 		"soundmark": "/ɪz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "星荣（过去）正在教我们如何说英语",
+		"chinese": "Lúc đó Xingrong đang dạy chúng tôi cách nói tiếng Anh",
 		"english": "Xingrong was teaching us how to speak English",
 		"soundmark": "/wəz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "学习",
+		"chinese": "học",
 		"english": "to learn",
 		"soundmark": "/tə/ /lɝn/"
 	},
 	{
-		"chinese": "英语",
+		"chinese": "tiếng Anh",
 		"english": "English",
 		"soundmark": "/ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "学习英语",
+		"chinese": "học tiếng Anh",
 		"english": "to learn English",
 		"soundmark": "/tə/ /lɝn/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "正在学习",
+		"chinese": "đang học",
 		"english": "learning",
 		"soundmark": "/'lɝnɪŋ/"
 	},
 	{
-		"chinese": "正在学习英语",
+		"chinese": "đang học tiếng Anh",
 		"english": "learning English",
 		"soundmark": "/'lɝnɪŋ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "我正在学习英语",
+		"chinese": "Tôi đang học tiếng Anh",
 		"english": "I am learning English",
 		"soundmark": "/aɪ/ /æm/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "视频",
+		"chinese": "các video",
 		"english": "videos",
 		"soundmark": "/'vɪdɪoz/"
 	},
 	{
-		"chinese": "他的",
+		"chinese": "của anh ấy",
 		"english": "his",
 		"soundmark": "/hɪz/"
 	},
 	{
-		"chinese": "他的视频",
+		"chinese": "các video của anh ấy",
 		"english": "his videos",
 		"soundmark": "/hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "观看",
+		"chinese": "xem",
 		"english": "to watch",
 		"soundmark": "/tə/ /wɑtʃ/"
 	},
 	{
-		"chinese": "观看他的视频",
+		"chinese": "xem video của anh ấy",
 		"english": "to watch his videos",
 		"soundmark": "/tə/ /wɑtʃ/ /hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "正在观看",
+		"chinese": "đang xem",
 		"english": "watching",
 		"soundmark": "/'wɑtʃɪŋ/"
 	},
 	{
-		"chinese": "正在观看他的视频",
+		"chinese": "đang xem video của anh ấy",
 		"english": "watching his videos",
 		"soundmark": "/'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "通过......的方式",
+		"chinese": "bằng cách",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过观看他的视频的方式",
+		"chinese": "bằng cách xem video của anh ấy",
 		"english": "by watching his videos",
 		"soundmark": "/baɪ/ /'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "我正在学习英语",
+		"chinese": "Tôi đang học tiếng Anh",
 		"english": "I am learning English",
 		"soundmark": "/aɪ/ /æm/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "我正在通过观看他的视频的方式学习英语",
+		"chinese": "Tôi đang học tiếng Anh bằng cách xem video của anh ấy",
 		"english": "I am learning English by watching his videos",
 		"soundmark": "/aɪ/ /æm/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/ /baɪ/ /'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "我（过去）正在通过观看他的视频的方式学习英语",
+		"chinese": "Tôi đã đang học tiếng Anh bằng cách xem video của anh ấy",
 		"english": "I was learning English by watching his videos",
 		"soundmark": "/aɪ/ /wəz/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/ /baɪ/ /'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "星荣（过去）正在教我们如何说英语",
+		"chinese": "Lúc đó Xingrong đang dạy chúng tôi cách nói tiếng Anh",
 		"english": "Xingrong was teaching us how to speak English",
 		"soundmark": "/wəz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
 	},
 	{
-		"chinese": "与此同时",
+		"chinese": "trong khi",
 		"english": "while",
 		"soundmark": "/waɪl/"
 	},
 	{
-		"chinese": "星荣（过去）正在教我们如何说英语与此同时我（过去）正在通过观看他的视频的方式学习英语",
+		"chinese": "Xingrong đã đang dạy chúng tôi cách nói tiếng Anh trong khi tôi đang học tiếng Anh bằng cách xem video của anh ấy",
 		"english": "Xingrong was teaching us how to speak English while I was learning English by watching his videos",
 		"soundmark": "/wəz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/ /waɪl/ /aɪ/ /wəz/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/ /baɪ/ /'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
 	},
 	{
-		"chinese": "走路",
+		"chinese": "đi bộ",
 		"english": "to walk",
 		"soundmark": "/tə/ /wɔk/"
 	},
 	{
-		"chinese": "家",
+		"chinese": "nhà",
 		"english": "home",
 		"soundmark": "/hom/"
 	},
 	{
-		"chinese": "走路回家",
+		"chinese": "đi bộ về nhà",
 		"english": "to walk home",
 		"soundmark": "/tə/ /wɔk/ /hom/"
 	},
 	{
-		"chinese": "学校",
+		"chinese": "trường học",
 		"english": "school",
 		"soundmark": "/skul/"
 	},
 	{
-		"chinese": "从",
+		"chinese": "từ",
 		"english": "from",
 		"soundmark": "/frʌm/"
 	},
 	{
-		"chinese": "从学校",
+		"chinese": "từ trường",
 		"english": "from school",
 		"soundmark": "/frʌm/ /skul/"
 	},
 	{
-		"chinese": "从学校走路回家",
+		"chinese": "đi bộ từ trường về nhà",
 		"english": "to walk home from school",
 		"soundmark": "/tə/ /wɔk/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "正在从学校走路回家",
+		"chinese": "đang đi bộ từ trường về nhà",
 		"english": "walking home from school",
 		"soundmark": "/'wɔkɪŋ/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "我正在从学校走路回家",
+		"chinese": "Tôi đang đi bộ từ trường về nhà",
 		"english": "I am walking home from school",
 		"soundmark": "/aɪ/ /æm/ /'wɔkɪŋ/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "我（过去）正在从学校走路回家",
+		"chinese": "Tôi đã đang đi bộ từ trường về nhà",
 		"english": "I was walking home from school",
 		"soundmark": "/aɪ/ /wəz/ /'wɔkɪŋ/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "朋友",
+		"chinese": "bạn bè",
 		"english": "friend",
 		"soundmark": "/frɛnd/"
 	},
 	{
-		"chinese": "老的",
+		"chinese": "cũ",
 		"english": "old",
 		"soundmark": "/old/"
 	},
 	{
-		"chinese": "一个老朋友",
+		"chinese": "một người bạn cũ",
 		"english": "an old friend",
 		"soundmark": "/ən/ /old/ /frɛnd/"
 	},
 	{
-		"chinese": "遇见",
+		"chinese": "gặp",
 		"english": "to meet",
 		"soundmark": "/tə/ /mit/"
 	},
 	{
-		"chinese": "遇见一个老朋友",
+		"chinese": "gặp một người bạn cũ",
 		"english": "to meet an old friend",
 		"soundmark": "/tə/ /mit/ /ən/ /old/ /frɛnd/"
 	},
 	{
-		"chinese": "我（过去）遇见一个老朋友",
+		"chinese": "Tôi đã gặp một người bạn cũ",
 		"english": "I met an old friend",
 		"soundmark": "/aɪ/ /mɛt/ /ən/ /old/ /frɛnd/"
 	},
 	{
-		"chinese": "我（过去）正在从学校走路回家",
+		"chinese": "Tôi đã đang đi bộ từ trường về nhà",
 		"english": "I was walking home from school",
 		"soundmark": "/aɪ/ /wəz/ /'wɔkɪŋ/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "当......的时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当我（过去）正在从学校走路回家的时候",
+		"chinese": "khi tôi đang đi bộ từ trường về nhà",
 		"english": "when I was walking home from school",
 		"soundmark": "/wɛn/ /aɪ/ /wəz/ /'wɔkɪŋ/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "当我（过去）正在从学校走路回家的时候我（过去）遇见一个老朋友",
+		"chinese": "Tôi đã gặp một người bạn cũ khi tôi đang đi bộ từ trường về nhà",
 		"english": "I met an old friend when I was walking home from school",
 		"soundmark": "/aɪ/ /mɛt/ /ən/ /old/ /frɛnd/ /wɛn/ /aɪ/ /wəz/ /'wɔkɪŋ/ /hom/ /frʌm/ /skul/"
 	},
 	{
-		"chinese": "睡觉",
+		"chinese": "ngủ",
 		"english": "to sleep",
 		"soundmark": "/tə/ /slip/"
 	},
 	{
-		"chinese": "卧室",
+		"chinese": "phòng ngủ",
 		"english": "the bedroom",
 		"soundmark": "/ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "在卧室里",
+		"chinese": "trong phòng ngủ",
 		"english": "in the bedroom",
 		"soundmark": "/ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "在卧室里睡觉",
+		"chinese": "ngủ trong phòng ngủ",
 		"english": "to sleep in the bedroom",
 		"soundmark": "/tə/ /slip/ /ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "正在睡觉",
+		"chinese": "đang ngủ",
 		"english": "sleeping",
 		"soundmark": "/ˈslipɪŋ/"
 	},
 	{
-		"chinese": "正在在卧室里睡觉",
+		"chinese": "đang ngủ trong phòng ngủ",
 		"english": "sleeping in the bedroom",
 		"soundmark": "/ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "我正在在卧室里睡觉",
+		"chinese": "Tôi đang ngủ trong phòng ngủ",
 		"english": "I am sleeping in the bedroom",
 		"soundmark": "/aɪ/ /æm/ /ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "我（过去）正在在卧室里睡觉",
+		"chinese": "Tôi đã đang ngủ trong phòng ngủ",
 		"english": "I was sleeping in the bedroom",
 		"soundmark": "/aɪ/ /wəz/ /ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "打电话",
+		"chinese": "gọi điện",
 		"english": "to call",
 		"soundmark": "/tə/ /kɔl/"
 	},
 	{
-		"chinese": "打电话给我",
+		"chinese": "gọi điện cho tôi",
 		"english": "to call me",
 		"soundmark": "/tə/ /kɔl/ /mi/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "she",
 		"soundmark": "/ʃi/"
 	},
 	{
-		"chinese": "她（过去）打电话给我",
+		"chinese": "cô ấy đã gọi điện cho tôi",
 		"english": "she called me",
 		"soundmark": "/ʃi/ /kɔld/ /mi/"
 	},
 	{
-		"chinese": "当......的时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当她（过去）打电话给我的时候",
+		"chinese": "khi cô ấy đã gọi điện cho tôi",
 		"english": "when she called me",
 		"soundmark": "/wɛn/ /ʃi/ /kɔld/ /mi/"
 	},
 	{
-		"chinese": "我（过去）正在在卧室里睡觉",
+		"chinese": "Tôi đã đang ngủ trong phòng ngủ",
 		"english": "I was sleeping in the bedroom",
 		"soundmark": "/aɪ/ /wəz/ /ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "当她打电话给我的时候我（过去）正在在卧室里睡觉",
+		"chinese": "Tôi đang ngủ trong phòng ngủ khi cô ấy gọi điện cho tôi",
 		"english": "I was sleeping in the bedroom when she called me",
 		"soundmark": "/aɪ/ /wəz/ /ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/ /wɛn/ /ʃi/ /kɔld/ /mi/"
 	},
 	{
-		"chinese": "玩",
+		"chinese": "chơi",
 		"english": "to play",
 		"soundmark": "/tə/ /ple/"
 	},
 	{
-		"chinese": "钢琴",
+		"chinese": "đàn piano",
 		"english": "the piano",
 		"soundmark": "/ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "弹钢琴",
+		"chinese": "chơi đàn piano",
 		"english": "to play the piano",
 		"soundmark": "/tə/ /ple/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "正在玩",
+		"chinese": "đang chơi",
 		"english": "playing",
 		"soundmark": "/pleɪŋ/"
 	},
 	{
-		"chinese": "正在弹钢琴",
+		"chinese": "đang chơi đàn piano",
 		"english": "playing the piano",
 		"soundmark": "/pleɪŋ/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "她正在弹钢琴",
+		"chinese": "cô ấy đang chơi đàn piano",
 		"english": "she is playing the piano",
 		"soundmark": "/ʃi/ /ɪz/ /pleɪŋ/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "她（过去）正在弹钢琴",
+		"chinese": "cô ấy đã đang chơi đàn piano",
 		"english": "she was playing the piano",
 		"soundmark": "/ʃi/ /wəz/ /pleɪŋ/ /ðə/ /pɪ'æno/"
 	},
 	{
-		"chinese": "起居室；客厅",
+		"chinese": "phòng khách",
 		"english": "the living room",
 		"soundmark": "/ðə/ /'lɪvɪŋ/ /rum/"
 	},
 	{
-		"chinese": "在客厅",
+		"chinese": "trong phòng khách",
 		"english": "in the living room",
 		"soundmark": "/ɪn/ /ðə/ /'lɪvɪŋ/ /rum/"
 	},
 	{
-		"chinese": "她（过去）正在在客厅弹钢琴",
+		"chinese": "cô ấy đã đang chơi đàn piano trong phòng khách",
 		"english": "she was playing the piano in the living room",
 		"soundmark": "/ʃi/ /wəz/ /pleɪŋ/ /ðə/ /pɪ'æno/ /ɪn/ /ðə/ /'lɪvɪŋ/ /rum/"
 	},
 	{
-		"chinese": "与此同时",
+		"chinese": "trong khi",
 		"english": "while",
 		"soundmark": "/waɪl/"
 	},
 	{
-		"chinese": "我（过去）正在在卧室里睡觉",
+		"chinese": "Tôi đã đang ngủ trong phòng ngủ",
 		"english": "I was sleeping in the bedroom",
 		"soundmark": "/aɪ/ /wəz/ /ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/"
 	},
 	{
-		"chinese": "她（过去）正在在客厅弹钢琴与此同时我（过去）正在在卧室里睡觉",
+		"chinese": "cô ấy đang chơi đàn piano trong phòng khách trong khi tôi đang ngủ trong phòng ngủ (quá khứ)",
 		"english": "she was playing the piano in the living room while I was sleeping in the bedroom",
 		"soundmark": "/ʃi/ /wəz/ /pleɪŋ/ /ðə/ /pɪ'æno/ /ɪn/ /ðə/ /'lɪvɪŋ/ /rum/ /waɪl/ /aɪ/ /wəz/ /ˈslipɪŋ/ /ɪn/ /ðə/ /'bɛdrum/"
 	}

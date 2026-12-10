@@ -1,2831 +1,2831 @@
 [
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to do",
 		"soundmark": "/tə/ /du/"
 	},
 	{
-		"chinese": "它；这件事情",
+		"chinese": "nó; việc này",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "做这件事情",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我喜欢",
+		"chinese": "tôi thích",
 		"english": "I like",
 		"soundmark": "/aɪ/ /laɪk/"
 	},
 	{
-		"chinese": "我喜欢做这件事情",
+		"chinese": "Tôi thích làm việc này",
 		"english": "I like to do it",
 		"soundmark": "/aɪ/ /laɪk/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "不喜欢",
+		"chinese": "không thích",
 		"english": "don't like",
 		"soundmark": "/dont/ /laɪk/"
 	},
 	{
-		"chinese": "我不喜欢做这件事情",
+		"chinese": "Tôi không thích làm việc này",
 		"english": "I don't like to do it",
 		"soundmark": "/aɪ/ /dont/ /laɪk/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "现在",
+		"chinese": "bây giờ",
 		"english": "now",
 		"soundmark": "/naʊ/"
 	},
 	{
-		"chinese": "我喜欢现在做这件事情",
+		"chinese": "Tôi thích làm việc này bây giờ",
 		"english": "I like to do it now",
 		"soundmark": "/aɪ/ /laɪk/ /tə/ /du/ /ɪt/ /naʊ/"
 	},
 	{
-		"chinese": "我不喜欢现在做这件事情",
+		"chinese": "Tôi không thích làm việc này bây giờ",
 		"english": "I don't like to do it now",
 		"soundmark": "/aɪ/ /dont/ /laɪk/ /tə/ /du/ /ɪt/ /naʊ/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "告诉你",
+		"chinese": "nói với bạn",
 		"english": "to tell you",
 		"soundmark": "/tə/ /tɛl/ /ju/"
 	},
 	{
-		"chinese": "我需要告诉你",
+		"chinese": "Tôi cần nói với bạn",
 		"english": "I need to tell you",
 		"soundmark": "/aɪ/ /nid/ /tə/ /tɛl/ /ju/"
 	},
 	{
-		"chinese": "某物；某些事情",
+		"chinese": "điều gì đó",
 		"english": "something",
 		"soundmark": "/'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "重要的某些事情",
+		"chinese": "điều gì đó quan trọng",
 		"english": "something important",
 		"soundmark": "/'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我需要告诉你某些事情",
+		"chinese": "Tôi cần nói với bạn một điều",
 		"english": "I need to tell you something",
 		"soundmark": "/aɪ/ /nid/ /tə/ /tɛl/ /ju/ /'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "我需要告诉你重要的某些事情",
+		"chinese": "Tôi cần nói với bạn một điều quan trọng",
 		"english": "I need to tell you something important",
 		"soundmark": "/aɪ/ /nid/ /tə/ /tɛl/ /ju/ /'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "它；这件事情",
+		"chinese": "nó; việc này",
 		"english": "it",
 		"soundmark": "/ɪt/"
 	},
 	{
-		"chinese": "它是重要的",
+		"chinese": "Nó quan trọng",
 		"english": "It is important",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "它是非常重要的",
+		"chinese": "Nó rất quan trọng",
 		"english": "It is very important",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "me",
 		"soundmark": "/mi/"
 	},
 	{
-		"chinese": "对我来说",
+		"chinese": "đối với tôi",
 		"english": "for me",
 		"soundmark": "/fɝ/ /mi/"
 	},
 	{
-		"chinese": "对我来说它是重要的",
+		"chinese": "Nó quan trọng đối với tôi",
 		"english": "It is important for me",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "对我来说它是非常重要的",
+		"chinese": "Nó rất quan trọng đối với tôi",
 		"english": "It is very important for me",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "好的",
+		"chinese": "tốt",
 		"english": "good",
 		"soundmark": "/ɡʊd/"
 	},
 	{
-		"chinese": "它是好的",
+		"chinese": "Nó tốt",
 		"english": "It is good",
 		"soundmark": "/ɪt/ /ɪz/ /ɡʊd/"
 	},
 	{
-		"chinese": "在这里；来到这里",
+		"chinese": "ở đây",
 		"english": "to be here",
 		"soundmark": "/tə/ /bi/ /hɪr/"
 	},
 	{
-		"chinese": "来到这里（它）是好的",
+		"chinese": "Thật tốt khi được ở đây",
 		"english": "It is good to be here",
 		"soundmark": "/ɪt/ /ɪz/ /ɡʊd/ /tə/ /bi/ /hɪr/"
 	},
 	{
-		"chinese": "来到这里（它）是非常好的",
+		"chinese": "Thật rất tốt khi được ở đây",
 		"english": "It is very good to be here",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɡʊd/ /tə/ /bi/ /hɪr/"
 	},
 	{
-		"chinese": "见到你",
+		"chinese": "gặp bạn",
 		"english": "to see you",
 		"soundmark": "/tə/ /si/ /ju/"
 	},
 	{
-		"chinese": "见到你（它）是非常好的",
+		"chinese": "Thật rất vui khi gặp bạn",
 		"english": "It is very good to see you",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɡʊd/ /tə/ /si/ /ju/"
 	},
 	{
-		"chinese": "每天",
+		"chinese": "mỗi ngày",
 		"english": "every day",
 		"soundmark": "/'ɛvri/ /de/"
 	},
 	{
-		"chinese": "每天见到你（它）是非常好的",
+		"chinese": "Thật rất vui khi được gặp bạn mỗi ngày",
 		"english": "It is very good to see you every day",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɡʊd/ /tə/ /si/ /ju/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "知道；认识",
+		"chinese": "biết; quen biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我想要知道",
+		"chinese": "Tôi muốn biết",
 		"english": "I want to know",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我想要知道是否它是可能的",
+		"chinese": "Tôi muốn biết liệu điều đó có thể không",
 		"english": "I want to know if it is possible",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /ɪf/ /ɪt/ /ɪz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "它是重要的",
+		"chinese": "Nó quan trọng",
 		"english": "It is important",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我想要知道是否它是重要的",
+		"chinese": "Tôi muốn biết liệu nó có quan trọng không",
 		"english": "I want to know if it is important",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /ɪf/ /ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "对我来说",
+		"chinese": "đối với tôi",
 		"english": "for me",
 		"soundmark": "/fɝ/ /mi/"
 	},
 	{
-		"chinese": "对我来说它是重要的",
+		"chinese": "Nó quan trọng đối với tôi",
 		"english": "It is important for me",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "必须做",
+		"chinese": "phải làm",
 		"english": "have to do",
 		"soundmark": "/hæv/ /tə/ /du/"
 	},
 	{
-		"chinese": "我必须做这件事情",
+		"chinese": "Tôi phải làm việc này",
 		"english": "I have to do it",
 		"soundmark": "/aɪ/ /hæv/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我今天必须做这件事情",
+		"chinese": "Tôi phải làm việc này hôm nay",
 		"english": "I have to do it today",
 		"soundmark": "/aɪ/ /hæv/ /tə/ /du/ /ɪt/ /tə'de/"
 	},
 	{
-		"chinese": "所以",
+		"chinese": "vì vậy",
 		"english": "so",
 		"soundmark": "/so/"
 	},
 	{
-		"chinese": "它是重要的对我来说所以我必须做这件事",
+		"chinese": "Nó quan trọng đối với tôi nên tôi phải làm",
 		"english": "It is important for me so I have to do it",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /so/ /aɪ/ /hæv/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "它是重要的对我来说所以我今天必须做这件事",
+		"chinese": "Nó quan trọng đối với tôi nên tôi phải làm hôm nay",
 		"english": "It is important for me so I have to do it today",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /so/ /aɪ/ /hæv/ /tə/ /du/ /ɪt/ /tə'de/"
 	},
 	{
-		"chinese": "每天",
+		"chinese": "mỗi ngày",
 		"english": "every day",
 		"soundmark": "/'ɛvri/ /de/"
 	},
 	{
-		"chinese": "它是重要的对我来说所以我必须每天做这件事",
+		"chinese": "Nó quan trọng đối với tôi nên tôi phải làm mỗi ngày",
 		"english": "It is important for me so I have to do it every day",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /so/ /aɪ/ /hæv/ /tə/ /du/ /ɪt/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "它是非常重要的对我来说所以我必须每天做这件事",
+		"chinese": "Nó rất quan trọng đối với tôi nên tôi phải làm mỗi ngày",
 		"english": "It is very important for me so I have to do it every day",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /so/ /aɪ/ /hæv/ /tə/ /du/ /ɪt/ /'ɛvri/ /de/"
 	},
 	{
-		"chinese": "现在",
+		"chinese": "bây giờ",
 		"english": "now",
 		"soundmark": "/naʊ/"
 	},
 	{
-		"chinese": "它是非常重要的对我来说所以我必须现在做这件事",
+		"chinese": "Nó rất quan trọng đối với tôi nên tôi phải làm ngay bây giờ",
 		"english": "It is very important for me so I have to do it now",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /so/ /aɪ/ /hæv/ /tə/ /du/ /ɪt/ /naʊ/"
 	},
 	{
-		"chinese": "不重要的",
+		"chinese": "không quan trọng",
 		"english": "not important",
 		"soundmark": "/nɑt/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "它是不重要的",
+		"chinese": "Nó không quan trọng",
 		"english": "It is not important",
 		"soundmark": "/ɪt/ /ɪz/ /nɑt/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "它是不重要的对我来说",
+		"chinese": "Nó không quan trọng đối với tôi",
 		"english": "It is not important for me",
 		"soundmark": "/ɪt/ /ɪz/ /nɑt/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "不必做",
+		"chinese": "không cần phải làm",
 		"english": "don't have to do",
 		"soundmark": "/dont/ /hæv/ /tə/ /du/"
 	},
 	{
-		"chinese": "我不必做这件事情",
+		"chinese": "Tôi không cần phải làm việc này",
 		"english": "I don't have to do it",
 		"soundmark": "/aɪ/ /dont/ /hæv/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "现在",
+		"chinese": "bây giờ",
 		"english": "now",
 		"soundmark": "/naʊ/"
 	},
 	{
-		"chinese": "我现在不必做这件事情",
+		"chinese": "Bây giờ tôi không cần phải làm việc này",
 		"english": "I don't have to do it now",
 		"soundmark": "/aɪ/ /dont/ /hæv/ /tə/ /du/ /ɪt/ /naʊ/"
 	},
 	{
-		"chinese": "所以",
+		"chinese": "vì vậy",
 		"english": "so",
 		"soundmark": "/so/"
 	},
 	{
-		"chinese": "它不是重要的对我来说所以我不必现在做这件事情",
+		"chinese": "Nó không quan trọng đối với tôi nên bây giờ tôi không cần phải làm",
 		"english": "It is not important for me so I don't have to do it now",
 		"soundmark": "/ɪt/ /ɪz/ /nɑt/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /so/ /aɪ/ /dont/ /hæv/ /tə/ /du/ /ɪt/ /naʊ/"
 	},
 	{
-		"chinese": "我喜欢吃这个食物",
+		"chinese": "Tôi thích ăn món này",
 		"english": "I like to eat the food",
 		"soundmark": "/aɪ/ /laɪk/ /tə/ /it/ /ðə/ /fud/"
 	},
 	{
-		"chinese": "我想要今天做这件事",
+		"chinese": "Tôi muốn làm việc này hôm nay",
 		"english": "I want to do it today",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /du/ /ɪt/ /tə'de/"
 	},
 	{
-		"chinese": "我需要告诉你重要的某些事情",
+		"chinese": "Tôi cần nói với bạn một điều quan trọng",
 		"english": "I need to tell you something important",
 		"soundmark": "/aɪ/ /nid/ /tə/ /tɛl/ /ju/ /'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我必须尽快认识你",
+		"chinese": "Tôi phải sớm làm quen với bạn",
 		"english": "I have to know you soon",
 		"soundmark": "/aɪ/ /hæv/ /tə/ /no/ /ju/ /sun/"
 	},
 	{
-		"chinese": "来到这里（它）是好的",
+		"chinese": "Thật tốt khi được ở đây",
 		"english": "It is good to be here",
 		"soundmark": "/ɪt/ /ɪz/ /ɡʊd/ /tə/ /bi/ /hɪr/"
 	},
 	{
-		"chinese": "它是重要的对我来说",
+		"chinese": "Nó quan trọng đối với tôi",
 		"english": "It is important for me",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "现在做这件事情（它）是不可能的",
+		"chinese": "Không thể làm việc này ngay bây giờ",
 		"english": "It is impossible to do it now",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɑsəbl/ /tə/ /du/ /ɪt/ /naʊ/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "I",
 		"soundmark": "/aɪ/"
 	},
 	{
-		"chinese": "我是",
+		"chinese": "tôi là",
 		"english": "I am",
 		"soundmark": "/aɪ/ /æm/"
 	},
 	{
-		"chinese": "我是重要的",
+		"chinese": "Tôi quan trọng",
 		"english": "I am important",
 		"soundmark": "/aɪ/ /æm/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我想要知道",
+		"chinese": "Tôi muốn biết",
 		"english": "I want to know",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我想要知道是否我是重要的",
+		"chinese": "Tôi muốn biết liệu tôi có quan trọng không",
 		"english": "I want to know if I am important",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /ɪf/ /aɪ/ /æm/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "需要知道",
+		"chinese": "cần biết",
 		"english": "need to know",
 		"soundmark": "/nid/ /tə/ /no/"
 	},
 	{
-		"chinese": "我需要知道是否我是重要的",
+		"chinese": "Tôi cần biết liệu tôi có quan trọng không",
 		"english": "I need to know if I am important",
 		"soundmark": "/aɪ/ /nid/ /tə/ /no/ /ɪf/ /aɪ/ /æm/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "告诉我",
+		"chinese": "nói với tôi",
 		"english": "to tell me",
 		"soundmark": "/tə/ /tɛl/ /mi/"
 	},
 	{
-		"chinese": "事实",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "告诉我事实",
+		"chinese": "nói cho tôi sự thật",
 		"english": "to tell me the truth",
 		"soundmark": "/tə/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "你想要告诉我事实",
+		"chinese": "Bạn muốn nói cho tôi sự thật",
 		"english": "You want to tell me the truth",
 		"soundmark": "/ju/ /wɑnt/ /tə/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "你必须告诉我事实",
+		"chinese": "Bạn phải nói cho tôi sự thật",
 		"english": "You have to tell me the truth",
 		"soundmark": "/ju/ /hæv/ /tə/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "它是重要的",
+		"chinese": "Nó quan trọng",
 		"english": "It is important",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "你必须告诉我事实因为它是重要的",
+		"chinese": "Bạn phải nói cho tôi sự thật bởi vì nó quan trọng",
 		"english": "You have to tell me the truth because it is important",
 		"soundmark": "/ju/ /hæv/ /tə/ /tɛl/ /mi/ /ðə/ /trʊθ/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "某件事",
+		"chinese": "một điều",
 		"english": "something",
 		"soundmark": "/'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "重要的某件事",
+		"chinese": "một điều quan trọng",
 		"english": "something important",
 		"soundmark": "/'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "告诉",
+		"chinese": "nói với",
 		"english": "to tell",
 		"soundmark": "/tə/ /tɛl/"
 	},
 	{
-		"chinese": "告诉你",
+		"chinese": "nói với bạn",
 		"english": "to tell you",
 		"soundmark": "/tə/ /tɛl/ /ju/"
 	},
 	{
-		"chinese": "告诉你重要的某件事",
+		"chinese": "nói với bạn một điều quan trọng",
 		"english": "to tell you something important",
 		"soundmark": "/tə/ /tɛl/ /ju/ /'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我想要",
+		"chinese": "tôi muốn",
 		"english": "I want",
 		"soundmark": "/aɪ/ /wɑnt/"
 	},
 	{
-		"chinese": "我想要告诉你重要的某件事",
+		"chinese": "Tôi muốn nói với bạn một điều quan trọng",
 		"english": "I want to tell you something important",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /tɛl/ /ju/ /'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "吃",
+		"chinese": "ăn",
 		"english": "to eat",
 		"soundmark": "/tə/ /it/"
 	},
 	{
-		"chinese": "这个食物",
+		"chinese": "món ăn này",
 		"english": "the food",
 		"soundmark": "/ðə/ /fud/"
 	},
 	{
-		"chinese": "吃这个食物",
+		"chinese": "ăn món ăn này",
 		"english": "to eat the food",
 		"soundmark": "/tə/ /it/ /ðə/ /fud/"
 	},
 	{
-		"chinese": "现在",
+		"chinese": "bây giờ",
 		"english": "now",
 		"soundmark": "/naʊ/"
 	},
 	{
-		"chinese": "现在吃这个食物",
+		"chinese": "ăn món ăn này bây giờ",
 		"english": "to eat the food now",
 		"soundmark": "/tə/ /it/ /ðə/ /fud/ /naʊ/"
 	},
 	{
-		"chinese": "她需要",
+		"chinese": "cô ấy cần",
 		"english": "she needs",
 		"soundmark": "/ʃi/ /nidz/"
 	},
 	{
-		"chinese": "她需要现在吃这个食物",
+		"chinese": "cô ấy cần ăn món ăn này bây giờ",
 		"english": "she needs to eat the food now",
 		"soundmark": "/ʃi/ /nidz/ /tə/ /it/ /ðə/ /fud/ /naʊ/"
 	},
 	{
-		"chinese": "解释",
+		"chinese": "giải thích",
 		"english": "to explain",
 		"soundmark": "/tə/ /ɪk'splen/"
 	},
 	{
-		"chinese": "原因",
+		"chinese": "lý do",
 		"english": "the reason",
 		"soundmark": "/ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "解释原因",
+		"chinese": "giải thích lý do",
 		"english": "to explain the reason",
 		"soundmark": "/tə/ /ɪk'splen/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "她想要",
+		"chinese": "cô ấy muốn",
 		"english": "she wants",
 		"soundmark": "/ʃi/ /wɑnts/"
 	},
 	{
-		"chinese": "她想要解释原因",
+		"chinese": "cô ấy muốn giải thích lý do",
 		"english": "she wants to explain the reason",
 		"soundmark": "/ʃi/ /wɑnts/ /tə/ /ɪk'splen/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "她想要解释原因为什么她现在需要吃这个食物",
+		"chinese": "cô ấy muốn giải thích lý do tại sao cô ấy cần ăn món ăn này bây giờ",
 		"english": "she wants to explain the reason why she needs to eat the food now",
 		"soundmark": "/ʃi/ /wɑnts/ /tə/ /ɪk'splen/ /ðə/ /ˈrizən/ /waɪ/ /ʃi/ /nidz/ /tə/ /it/ /ðə/ /fud/ /naʊ/"
 	},
 	{
-		"chinese": "阅读",
+		"chinese": "đọc sách",
 		"english": "to read",
 		"soundmark": "/tə/ /rid/"
 	},
 	{
-		"chinese": "在家里",
+		"chinese": "ở nhà",
 		"english": "at home",
 		"soundmark": "/ət/ /hom/"
 	},
 	{
-		"chinese": "在家里阅读",
+		"chinese": "đọc sách ở nhà",
 		"english": "to read at home",
 		"soundmark": "/tə/ /rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "她喜欢在家里阅读",
+		"chinese": "cô ấy thích đọc sách ở nhà",
 		"english": "she likes to read at home",
 		"soundmark": "/ʃi/ /laɪks/ /tə/ /rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "她必须解释原因为什么她喜欢在家里阅读",
+		"chinese": "cô ấy phải giải thích lý do tại sao cô ấy thích đọc sách ở nhà",
 		"english": "she has to explain the reason why she likes to read at home",
 		"soundmark": "/ʃi/ /hæz/ /tə/ /ɪk'splen/ /ðə/ /ˈrizən/ /waɪ/ /ʃi/ /laɪks/ /tə/ /rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "它是非常重要的",
+		"chinese": "nó rất quan trọng",
 		"english": "it is very important",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "她必须解释原因为什么她喜欢在家里阅读因为它是非常重要的",
+		"chinese": "cô ấy phải giải thích lý do tại sao cô ấy thích đọc sách ở nhà bởi vì nó rất quan trọng",
 		"english": "she has to explain the reason why she likes to read at home because it is very important",
 		"soundmark": "/ʃi/ /hæz/ /tə/ /ɪk'splen/ /ðə/ /ˈrizən/ /waɪ/ /ʃi/ /laɪks/ /tə/ /rid/ /ət/ /hom/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "问",
+		"chinese": "hỏi",
 		"english": "to ask",
 		"soundmark": "/tə/ /æsk/"
 	},
 	{
-		"chinese": "问我",
+		"chinese": "hỏi tôi",
 		"english": "to ask me",
 		"soundmark": "/tə/ /æsk/ /mi/"
 	},
 	{
-		"chinese": "一个问题",
+		"chinese": "một câu hỏi",
 		"english": "a question",
 		"soundmark": "/ə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "问我一个问题",
+		"chinese": "hỏi tôi một câu hỏi",
 		"english": "to ask me a question",
 		"soundmark": "/tə/ /æsk/ /mi/ /ə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "她想要",
+		"chinese": "cô ấy muốn",
 		"english": "she wants",
 		"soundmark": "/ʃi/ /wɑnts/"
 	},
 	{
-		"chinese": "她想要问我一个问题",
+		"chinese": "cô ấy muốn hỏi tôi một câu hỏi",
 		"english": "she wants to ask me a question",
 		"soundmark": "/ʃi/ /wɑnts/ /tə/ /æsk/ /mi/ /ə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "关于",
+		"chinese": "về",
 		"english": "about",
 		"soundmark": "/ə'baʊt/"
 	},
 	{
-		"chinese": "这个食物",
+		"chinese": "món ăn này",
 		"english": "the food",
 		"soundmark": "/ðə/ /fud/"
 	},
 	{
-		"chinese": "关于这个食物的一个问题",
+		"chinese": "một câu hỏi về món ăn này",
 		"english": "a question about the food",
 		"soundmark": "/ə/ /'kwɛstʃən/ /ə'baʊt/ /ðə/ /fud/"
 	},
 	{
-		"chinese": "她想要问我关于这个食物的一个问题",
+		"chinese": "cô ấy muốn hỏi tôi một câu hỏi về món ăn này",
 		"english": "she wants to ask me a question about the food",
 		"soundmark": "/ʃi/ /wɑnts/ /tə/ /æsk/ /mi/ /ə/ /'kwɛstʃən/ /ə'baʊt/ /ðə/ /fud/"
 	},
 	{
-		"chinese": "飞翔",
+		"chinese": "bay",
 		"english": "to fly",
 		"soundmark": "/tə/ /flaɪ/"
 	},
 	{
-		"chinese": "天空",
+		"chinese": "bầu trời",
 		"english": "sky",
 		"soundmark": "/skaɪ/"
 	},
 	{
-		"chinese": "在天空中",
+		"chinese": "trên bầu trời",
 		"english": "in the sky",
 		"soundmark": "/ɪn/ /ðə/ /skaɪ/"
 	},
 	{
-		"chinese": "在天空中飞翔",
+		"chinese": "bay trên bầu trời",
 		"english": "to fly in the sky",
 		"soundmark": "/tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
 	},
 	{
-		"chinese": "这个小鸟",
+		"chinese": "con chim này",
 		"english": "the bird",
 		"soundmark": "/ðə/ /bɝd/"
 	},
 	{
-		"chinese": "这个小鸟想要",
+		"chinese": "con chim này muốn",
 		"english": "the bird wants",
 		"soundmark": "/ðə/ /bɝd/ /wɑnts/"
 	},
 	{
-		"chinese": "这个小鸟想要在天空中飞翔",
+		"chinese": "con chim này muốn bay trên bầu trời",
 		"english": "the bird wants to fly in the sky",
 		"soundmark": "/ðə/ /bɝd/ /wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
 	},
 	{
-		"chinese": "星荣想要",
+		"chinese": "Xingrong muốn",
 		"english": "Xingrong wants",
 		"soundmark": "/wɑnts/"
 	},
 	{
-		"chinese": "星荣想要在天空中飞翔",
+		"chinese": "Xingrong muốn bay trên bầu trời",
 		"english": "Xingrong wants to fly in the sky",
 		"soundmark": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
 	},
 	{
-		"chinese": "但是",
+		"chinese": "nhưng",
 		"english": "but",
 		"soundmark": "/bət/"
 	},
 	{
-		"chinese": "不可能的",
+		"chinese": "không thể",
 		"english": "impossible",
 		"soundmark": "/ɪm'pɑsəbl/"
 	},
 	{
-		"chinese": "它是不可能的",
+		"chinese": "nó là không thể",
 		"english": "it is impossible",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɑsəbl/"
 	},
 	{
-		"chinese": "星荣想要在天空中飞翔但是它是不可能的",
+		"chinese": "Xingrong muốn bay trên bầu trời nhưng điều đó là không thể",
 		"english": "Xingrong wants to fly in the sky but it is impossible",
 		"soundmark": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/ /bət/ /ɪt/ /ɪz/ /ɪm'pɑsəbl/"
 	},
 	{
-		"chinese": "事实",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "告诉我事实",
+		"chinese": "nói cho tôi sự thật",
 		"english": "to tell me the truth",
 		"soundmark": "/tə/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "他必须告诉我事实",
+		"chinese": "Anh ấy phải nói cho tôi sự thật",
 		"english": "He has to tell me the truth",
 		"soundmark": "/hi/ /hæz/ /tə/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "知道这件事",
+		"chinese": "biết điều đó",
 		"english": "to know it",
 		"soundmark": "/tə/ /no/ /ɪt/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "我需要知道这件事",
+		"chinese": "Tôi cần biết điều đó",
 		"english": "I need to know it",
 		"soundmark": "/aɪ/ /nid/ /tə/ /no/ /ɪt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "他必须告诉我事实因为我需要知道它",
+		"chinese": "Anh ấy phải nói cho tôi sự thật bởi vì tôi cần biết điều đó",
 		"english": "He has to tell me the truth because I need to know it",
 		"soundmark": "/hi/ /hæz/ /tə/ /tɛl/ /mi/ /ðə/ /trʊθ/ /bɪ'kɔz/ /aɪ/ /nid/ /tə/ /no/ /ɪt/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "我不需要",
+		"chinese": "tôi không cần",
 		"english": "I don't need",
 		"soundmark": "/aɪ/ /dont/ /nid/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我不需要做这件事",
+		"chinese": "tôi không cần làm việc này",
 		"english": "I don't need to do it",
 		"soundmark": "/aɪ/ /dont/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "今天",
+		"chinese": "hôm nay",
 		"english": "today",
 		"soundmark": "/tə'de/"
 	},
 	{
-		"chinese": "我今天不需要做这件事",
+		"chinese": "hôm nay tôi không cần làm việc này",
 		"english": "I don't need to do it today",
 		"soundmark": "/aɪ/ /dont/ /nid/ /tə/ /du/ /ɪt/ /tə'de/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "不重要的",
+		"chinese": "không quan trọng",
 		"english": "not important",
 		"soundmark": "/nɑt/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "它是不重要的",
+		"chinese": "nó không quan trọng",
 		"english": "it is not important",
 		"soundmark": "/ɪt/ /ɪz/ /nɑt/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "所以",
+		"chinese": "vì vậy",
 		"english": "so",
 		"soundmark": "/so/"
 	},
 	{
-		"chinese": "它是不重要的所以我今天不需要做这件事",
+		"chinese": "nó không quan trọng nên hôm nay tôi không cần làm việc này",
 		"english": "it is not important so I don't need to do it today",
 		"soundmark": "/ɪt/ /ɪz/ /nɑt/ /ɪm'pɔrtnt/ /so/ /aɪ/ /dont/ /nid/ /tə/ /du/ /ɪt/ /tə'de/"
 	},
 	{
-		"chinese": "可以",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kæn/"
 	},
 	{
-		"chinese": "我可以",
+		"chinese": "tôi có thể",
 		"english": "I can",
 		"soundmark": "/aɪ/ /kæn/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我可以做这件事",
+		"chinese": "tôi có thể làm việc này",
 		"english": "I can do it",
 		"soundmark": "/aɪ/ /kæn/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "单独",
+		"chinese": "một mình",
 		"english": "alone",
 		"soundmark": "/ə'lon/"
 	},
 	{
-		"chinese": "我可以单独做这件事",
+		"chinese": "tôi có thể làm việc này một mình",
 		"english": "I can do it alone",
 		"soundmark": "/aɪ/ /kæn/ /du/ /ɪt/ /ə'lon/"
 	},
 	{
-		"chinese": "我不可以单独做这件事",
+		"chinese": "tôi không thể làm việc này một mình",
 		"english": "I can not do it alone",
 		"soundmark": "/aɪ/ /kæn/ /nɑt/ /du/ /ɪt/ /ə'lon/"
 	},
 	{
-		"chinese": "你必须帮助我",
+		"chinese": "bạn phải giúp tôi",
 		"english": "you have to help me",
 		"soundmark": "/ju/ /hæv/ /tə/ /hɛlp/ /mi/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "你必须帮助我因为我不可以单独做这件事",
+		"chinese": "bạn phải giúp tôi vì tôi không thể làm việc này một mình",
 		"english": "you have to help me because I can not do it alone",
 		"soundmark": "/ju/ /hæv/ /tə/ /hɛlp/ /mi/ /bɪ'kɔz/ /aɪ/ /kæn/ /nɑt/ /du/ /ɪt/ /ə'lon/"
 	},
 	{
-		"chinese": "在这里",
+		"chinese": "ở đây",
 		"english": "be here",
 		"soundmark": "/bi/ /hɪr/"
 	},
 	{
-		"chinese": "我可以在这里",
+		"chinese": "tôi có thể ở đây",
 		"english": "I can be here",
 		"soundmark": "/aɪ/ /kæn/ /bi/ /hɪr/"
 	},
 	{
-		"chinese": "明天",
+		"chinese": "ngày mai",
 		"english": "tomorrow",
 		"soundmark": "/tə'mɔro/"
 	},
 	{
-		"chinese": "我可以明天在这里",
+		"chinese": "ngày mai tôi có thể ở đây",
 		"english": "I can be here tomorrow",
 		"soundmark": "/aɪ/ /kæn/ /bi/ /hɪr/ /tə'mɔro/"
 	},
 	{
-		"chinese": "我不可以明天在这里",
+		"chinese": "ngày mai tôi không thể ở đây",
 		"english": "I can not be here tomorrow",
 		"soundmark": "/aɪ/ /kæn/ /nɑt/ /bi/ /hɪr/ /tə'mɔro/"
 	},
 	{
-		"chinese": "他需要知道",
+		"chinese": "anh ấy cần biết",
 		"english": "he needs to know",
 		"soundmark": "/hi/ /nidz/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "他需要知道是否我可以明天在这里",
+		"chinese": "anh ấy cần biết liệu ngày mai tôi có thể ở đây không",
 		"english": "he needs to know if I can be here tomorrow",
 		"soundmark": "/hi/ /nidz/ /tə/ /no/ /ɪf/ /aɪ/ /kæn/ /bi/ /hɪr/ /tə'mɔro/"
 	},
 	{
-		"chinese": "你可以",
+		"chinese": "bạn có thể",
 		"english": "you can",
 		"soundmark": "/ju/ /kæn/"
 	},
 	{
-		"chinese": "告诉我",
+		"chinese": "nói với tôi",
 		"english": "tell me",
 		"soundmark": "/tɛl/ /mi/"
 	},
 	{
-		"chinese": "事实",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "告诉我事实",
+		"chinese": "nói với tôi sự thật",
 		"english": "tell me the truth",
 		"soundmark": "/tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "你可以告诉我事实",
+		"chinese": "bạn có thể nói với tôi sự thật",
 		"english": "you can tell me the truth",
 		"soundmark": "/ju/ /kæn/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "你不可以告诉我事实",
+		"chinese": "bạn không thể nói với tôi sự thật",
 		"english": "you can not tell me the truth",
 		"soundmark": "/ju/ /kæn/ /nɑt/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "我需要知道",
+		"chinese": "tôi cần biết",
 		"english": "I need to know",
 		"soundmark": "/aɪ/ /nid/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我需要知道是否你可以告诉我事实",
+		"chinese": "tôi cần biết liệu bạn có thể nói với tôi sự thật không",
 		"english": "I need to know if you can tell me the truth",
 		"soundmark": "/aɪ/ /nid/ /tə/ /no/ /ɪf/ /ju/ /kæn/ /tɛl/ /mi/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "在家里",
+		"chinese": "ở nhà",
 		"english": "at home",
 		"soundmark": "/ət/ /hom/"
 	},
 	{
-		"chinese": "在家里阅读",
+		"chinese": "đọc sách ở nhà",
 		"english": "read at home",
 		"soundmark": "/rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "你可以在家里阅读",
+		"chinese": "bạn có thể đọc sách ở nhà",
 		"english": "you can read at home",
 		"soundmark": "/ju/ /kæn/ /rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "你不可以在家里阅读",
+		"chinese": "bạn không thể đọc sách ở nhà",
 		"english": "you can not read at home",
 		"soundmark": "/ju/ /kæn/ /nɑt/ /rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "你需要告诉我",
+		"chinese": "bạn cần nói với tôi",
 		"english": "you need to tell me",
 		"soundmark": "/ju/ /nid/ /tə/ /tɛl/ /mi/"
 	},
 	{
-		"chinese": "原因",
+		"chinese": "lý do",
 		"english": "the reason",
 		"soundmark": "/ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "你需要告诉我原因",
+		"chinese": "bạn cần nói với tôi lý do",
 		"english": "you need to tell me the reason",
 		"soundmark": "/ju/ /nid/ /tə/ /tɛl/ /mi/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "你需要告诉我原因为什么你不可以在家里阅读",
+		"chinese": "bạn cần nói với tôi lý do tại sao bạn không thể đọc sách ở nhà",
 		"english": "you need to tell me the reason why you can not read at home",
 		"soundmark": "/ju/ /nid/ /tə/ /tɛl/ /mi/ /ðə/ /ˈrizən/ /waɪ/ /ju/ /kæn/ /nɑt/ /rid/ /ət/ /hom/"
 	},
 	{
-		"chinese": "和我说话",
+		"chinese": "nói chuyện với tôi",
 		"english": "talk with me",
 		"soundmark": "/tɔk/ /wɪð/ /mi/"
 	},
 	{
-		"chinese": "他可以和我说话",
+		"chinese": "anh ấy có thể nói chuyện với tôi",
 		"english": "he can talk with me",
 		"soundmark": "/hi/ /kæn/ /tɔk/ /wɪð/ /mi/"
 	},
 	{
-		"chinese": "今晚",
+		"chinese": "tối nay",
 		"english": "tonight",
 		"soundmark": "/tə'naɪt/"
 	},
 	{
-		"chinese": "他今晚可以和我说话",
+		"chinese": "tối nay anh ấy có thể nói chuyện với tôi",
 		"english": "he can talk with me tonight",
 		"soundmark": "/hi/ /kæn/ /tɔk/ /wɪð/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "他今晚不可以和我说话",
+		"chinese": "tối nay anh ấy không thể nói chuyện với tôi",
 		"english": "he can not talk with me tonight",
 		"soundmark": "/hi/ /kæn/ /nɑt/ /tɔk/ /wɪð/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "我想要知道",
+		"chinese": "Tôi muốn biết",
 		"english": "I want to know",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我想要知道是否他今晚可以和我说话",
+		"chinese": "tôi muốn biết liệu tối nay anh ấy có thể nói chuyện với tôi không",
 		"english": "I want to know if he can talk with me tonight",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /ɪf/ /hi/ /kæn/ /tɔk/ /wɪð/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "她可以",
+		"chinese": "cô ấy có thể",
 		"english": "she can",
 		"soundmark": "/ʃi/ /kæn/"
 	},
 	{
-		"chinese": "解释",
+		"chinese": "giải thích",
 		"english": "explain",
 		"soundmark": "/ɪk'splen/"
 	},
 	{
-		"chinese": "原因",
+		"chinese": "lý do",
 		"english": "the reason",
 		"soundmark": "/ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "解释原因",
+		"chinese": "giải thích lý do",
 		"english": "explain the reason",
 		"soundmark": "/ɪk'splen/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "她可以解释原因",
+		"chinese": "cô ấy có thể giải thích lý do",
 		"english": "she can explain the reason",
 		"soundmark": "/ʃi/ /kæn/ /ɪk'splen/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "她不可以解释原因",
+		"chinese": "cô ấy không thể giải thích lý do",
 		"english": "she can not explain the reason",
 		"soundmark": "/ʃi/ /kæn/ /nɑt/ /ɪk'splen/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "他今晚不可以和我说话",
+		"chinese": "tối nay anh ấy không thể nói chuyện với tôi",
 		"english": "he can not talk with me tonight",
 		"soundmark": "/hi/ /kæn/ /nɑt/ /tɔk/ /wɪð/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "她可以解释原因为什么他今晚不可以和我说话",
+		"chinese": "cô ấy có thể giải thích lý do tại sao tối nay anh ấy không thể nói chuyện với tôi",
 		"english": "she can explain the reason why he can not talk with me tonight",
 		"soundmark": "/ʃi/ /kæn/ /nɑt/ /ɪk'splen/ /ðə/ /ˈrizən/ /waɪ/ /hi/ /kæn/ /nɑt/ /tɔk/ /wɪð/ /mi/ /tə'naɪt/"
 	},
 	{
-		"chinese": "跳舞",
+		"chinese": "nhảy",
 		"english": "to dance",
 		"soundmark": "/tə/ /dæns/"
 	},
 	{
-		"chinese": "我们喜欢跳舞",
+		"chinese": "chúng tôi thích nhảy",
 		"english": "we like to dance",
 		"soundmark": "/wi/ /laɪk/ /tə/ /dæns/"
 	},
 	{
-		"chinese": "我们喜欢现在跳舞",
+		"chinese": "chúng tôi thích nhảy bây giờ",
 		"english": "we like to dance now",
 		"soundmark": "/wi/ /laɪk/ /tə/ /dæns/ /naʊ/"
 	},
 	{
-		"chinese": "街道",
+		"chinese": "đường phố",
 		"english": "the street",
 		"soundmark": "/ðə/ /strit/"
 	},
 	{
-		"chinese": "在街头",
+		"chinese": "trên đường phố",
 		"english": "in the street",
 		"soundmark": "/ɪn/ /ðə/ /strit/"
 	},
 	{
-		"chinese": "我们喜欢在街头跳舞",
+		"chinese": "chúng tôi thích nhảy trên đường phố",
 		"english": "we like to dance in the street",
 		"soundmark": "/wi/ /laɪk/ /tə/ /dæns/ /ɪn/ /ðə/ /strit/"
 	},
 	{
-		"chinese": "晚上",
+		"chinese": "buổi tối",
 		"english": "night",
 		"soundmark": "/naɪt/"
 	},
 	{
-		"chinese": "在晚上",
+		"chinese": "vào buổi tối",
 		"english": "at night",
 		"soundmark": "/ət/ /naɪt/"
 	},
 	{
-		"chinese": "我们喜欢在晚上在街头跳舞",
+		"chinese": "chúng tôi thích nhảy trên đường phố vào buổi tối",
 		"english": "we like to dance in the street at night",
 		"soundmark": "/wi/ /laɪk/ /tə/ /dæns/ /ɪn/ /ðə/ /strit/ /ət/ /naɪt/"
 	},
 	{
-		"chinese": "我们不喜欢在晚上在街头跳舞",
+		"chinese": "chúng tôi không thích nhảy trên đường phố vào buổi tối",
 		"english": "we don't like to dance in the street at night",
 		"soundmark": "/wi/ /dont/ /laɪk/ /tə/ /dæns/ /ɪn/ /ðə/ /strit/ /ət/ /naɪt/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "他们不喜欢在晚上和你一起在街头跳舞",
+		"chinese": "họ không thích nhảy cùng bạn trên phố vào ban đêm",
 		"english": "they don't like to dance with you in the street at night",
 		"soundmark": "/ðe/ /dont/ /laɪk/ /tə/ /dæns/ /wɪð/ /ju/ /ɪn/ /ðə/ /strit/ /ət/ /naɪt/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "想要知道",
+		"chinese": "muốn biết",
 		"english": "want to know",
 		"soundmark": "/wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "我们想要知道",
+		"chinese": "chúng tôi muốn biết",
 		"english": "we want to know",
 		"soundmark": "/wi/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "只是",
+		"chinese": "chỉ",
 		"english": "just",
 		"soundmark": "/dʒʌst/"
 	},
 	{
-		"chinese": "我们只是想要知道",
+		"chinese": "chúng tôi chỉ muốn biết",
 		"english": "we just want to know",
 		"soundmark": "/wi/ /dʒʌst/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我们只是想要知道是否他们喜欢在晚上和你一起在街头跳舞",
+		"chinese": "chúng tôi chỉ muốn biết liệu họ có thích nhảy cùng bạn trên phố vào ban đêm không",
 		"english": "we just want to know if they like to dance with you in the street at night",
 		"soundmark": "/wi/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ɪf/ /ðe/ /laɪk/ /tə/ /dæns/ /wɪð/ /ju/ /ɪn/ /ðə/ /strit/ /ət/ /naɪt/"
 	},
 	{
-		"chinese": "答案",
+		"chinese": "câu trả lời",
 		"english": "the answer",
 		"soundmark": "/ði/ /'ænsɚ/"
 	},
 	{
-		"chinese": "我们想要知道答案",
+		"chinese": "chúng tôi muốn biết câu trả lời",
 		"english": "we want to know the answer",
 		"soundmark": "/wi/ /wɑnt/ /tə/ /no/ /ði/ /'ænsɚ/"
 	},
 	{
-		"chinese": "问题",
+		"chinese": "câu hỏi",
 		"english": "the question",
 		"soundmark": "/ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "问题的答案",
+		"chinese": "câu trả lời cho câu hỏi",
 		"english": "the answer to the question",
 		"soundmark": "/ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我们想要知道问题的答案",
+		"chinese": "chúng tôi muốn biết câu trả lời cho câu hỏi",
 		"english": "we want to know the answer to the question",
 		"soundmark": "/wi/ /wɑnt/ /tə/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我们不想知道问题的答案",
+		"chinese": "chúng tôi không muốn biết câu trả lời cho câu hỏi",
 		"english": "we don't want to know the answer to the question",
 		"soundmark": "/wi/ /dont/ /wɑnt/ /tə/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "很快",
+		"chinese": "sớm",
 		"english": "soon",
 		"soundmark": "/sun/"
 	},
 	{
-		"chinese": "可能",
+		"chinese": "có thể",
 		"english": "possible",
 		"soundmark": "/'pɑsəbl/"
 	},
 	{
-		"chinese": "尽快；尽可能地快",
+		"chinese": "càng sớm càng tốt",
 		"english": "as soon as possible",
 		"soundmark": "/əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "我们想要尽快知道问题的答案",
+		"chinese": "chúng tôi muốn biết câu trả lời cho câu hỏi càng sớm càng tốt",
 		"english": "we want to know the answer to the question as soon as possible",
 		"soundmark": "/wi/ /wɑnt/ /tə/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/ /əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "工作",
+		"chinese": "làm việc",
 		"english": "to work",
 		"soundmark": "/tə/ /wɝk/"
 	},
 	{
-		"chinese": "这个餐厅",
+		"chinese": "nhà hàng",
 		"english": "the restaurant",
 		"soundmark": "/ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "在这个餐厅",
+		"chinese": "ở nhà hàng",
 		"english": "at the restaurant",
 		"soundmark": "/ət/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "在这个餐厅工作",
+		"chinese": "làm việc ở nhà hàng",
 		"english": "to work at the restaurant",
 		"soundmark": "/tə/ /wɝk/ /ət/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "我们想要在这个餐厅工作",
+		"chinese": "chúng tôi muốn làm việc ở nhà hàng",
 		"english": "we want to work at the restaurant",
 		"soundmark": "/wi/ /wɑnt/ /tə/ /wɝk/ /ət/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "我们不想在这个餐厅工作",
+		"chinese": "chúng tôi không muốn làm việc ở nhà hàng",
 		"english": "we don't want to work at the restaurant",
 		"soundmark": "/wi/ /dont/ /wɑnt/ /tə/ /wɝk/ /ət/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "回答",
+		"chinese": "trả lời",
 		"english": "to answer",
 		"soundmark": "/tə/ /'ænsɚ/"
 	},
 	{
-		"chinese": "回答问题",
+		"chinese": "trả lời các câu hỏi",
 		"english": "to answer the questions",
 		"soundmark": "/tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/"
 	},
 	{
-		"chinese": "我们需要回答问题",
+		"chinese": "chúng tôi cần trả lời các câu hỏi",
 		"english": "we need to answer the questions",
 		"soundmark": "/wi/ /nid/ /tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/"
 	},
 	{
-		"chinese": "关于",
+		"chinese": "về",
 		"english": "about",
 		"soundmark": "/ə'baʊt/"
 	},
 	{
-		"chinese": "关于工作",
+		"chinese": "về công việc",
 		"english": "about the work",
 		"soundmark": "/ə'baʊt/ /ðə/ /wɝk/"
 	},
 	{
-		"chinese": "我们需要回答关于工作的问题",
+		"chinese": "chúng tôi cần trả lời các câu hỏi về công việc",
 		"english": "we need to answer the questions about the work",
 		"soundmark": "/wi/ /nid/ /tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/ /ə'baʊt/ /ðə/ /wɝk/"
 	},
 	{
-		"chinese": "我们不需要回答关于工作的问题",
+		"chinese": "chúng tôi không cần trả lời các câu hỏi về công việc",
 		"english": "we don't need to answer the questions about the work",
 		"soundmark": "/wi/ /dont/ /nid/ /tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/ /ə'baʊt/ /ðə/ /wɝk/"
 	},
 	{
-		"chinese": "你们需要回答关于工作的问题",
+		"chinese": "các bạn cần trả lời các câu hỏi về công việc",
 		"english": "you need to answer the questions about the work",
 		"soundmark": "/ju/ /nid/ /tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/ /ə'baʊt/ /ðə/ /wɝk/"
 	},
 	{
-		"chinese": "很快",
+		"chinese": "sớm",
 		"english": "soon",
 		"soundmark": "/sun/"
 	},
 	{
-		"chinese": "可能",
+		"chinese": "có thể",
 		"english": "possible",
 		"soundmark": "/'pɑsəbl/"
 	},
 	{
-		"chinese": "尽快；尽可能地快",
+		"chinese": "càng sớm càng tốt",
 		"english": "as soon as possible",
 		"soundmark": "/əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "你们需要尽快回答关于工作的问题",
+		"chinese": "các bạn cần trả lời các câu hỏi về công việc càng sớm càng tốt",
 		"english": "you need to answer the questions about the work as soon as possible",
 		"soundmark": "/ju/ /nid/ /tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/ /ə'baʊt/ /ðə/ /wɝk/ /əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "它们是重要的",
+		"chinese": "chúng quan trọng",
 		"english": "they are important",
 		"soundmark": "/ðe/ /ɚ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "它们是非常重要的",
+		"chinese": "chúng rất quan trọng",
 		"english": "they are very important",
 		"soundmark": "/ðe/ /ɚ/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "你们需要尽快回答关于工作的问题因为它们是非常重要的",
+		"chinese": "các bạn cần trả lời các câu hỏi về công việc càng sớm càng tốt vì chúng rất quan trọng",
 		"english": "you need to answer the questions about the work as soon as possible because they are very important",
 		"soundmark": "/ju/ /nid/ /tə/ /'ænsɚ/ /ðə/ /'kwestʃənz/ /ə'baʊt/ /ðə/ /wɝk/ /əz/ /sun/ /əz/ /'pɑsəbl/ /bɪ'kɔz/ /ðe/ /ɚ/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "应该",
+		"chinese": "nên",
 		"english": "should",
 		"soundmark": "/ʃʊd/"
 	},
 	{
-		"chinese": "我们应该",
+		"chinese": "chúng tôi nên",
 		"english": "we should",
 		"soundmark": "/wi/ /ʃʊd/"
 	},
 	{
-		"chinese": "我们应该知道",
+		"chinese": "chúng tôi nên biết",
 		"english": "we should know",
 		"soundmark": "/wi/ /ʃʊd/ /no/"
 	},
 	{
-		"chinese": "答案",
+		"chinese": "câu trả lời",
 		"english": "the answer",
 		"soundmark": "/ði/ /'ænsɚ/"
 	},
 	{
-		"chinese": "我们应该知道答案",
+		"chinese": "chúng tôi nên biết câu trả lời",
 		"english": "we should know the answer",
 		"soundmark": "/wi/ /ʃʊd/ /no/ /ði/ /'ænsɚ/"
 	},
 	{
-		"chinese": "这个问题",
+		"chinese": "câu hỏi này",
 		"english": "the question",
 		"soundmark": "/ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "这个问题的答案",
+		"chinese": "câu trả lời cho câu hỏi này",
 		"english": "the answer to the question",
 		"soundmark": "/ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我们应该知道这个问题的答案",
+		"chinese": "chúng tôi nên biết câu trả lời cho câu hỏi này",
 		"english": "we should know the answer to the question",
 		"soundmark": "/wi/ /ʃʊd/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我们不应该知道这个问题的答案",
+		"chinese": "chúng tôi không nên biết câu trả lời cho câu hỏi này",
 		"english": "we should not know the answer to the question",
 		"soundmark": "/wi/ /ʃʊd/ /nɑt/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我认为",
+		"chinese": "tôi nghĩ",
 		"english": "I think",
 		"soundmark": "/aɪ/ /θɪŋk/"
 	},
 	{
-		"chinese": "我认为我们应该知道这个问题的答案",
+		"chinese": "tôi nghĩ chúng tôi nên biết câu trả lời cho câu hỏi này",
 		"english": "I think we should know the answer to the question",
 		"soundmark": "/aɪ/ /θɪŋk/ /wi/ /ʃʊd/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我认为我们不应该知道这个问题的答案",
+		"chinese": "tôi không nghĩ chúng tôi nên biết câu trả lời cho câu hỏi này",
 		"english": "I don't think we should know the answer to the question",
 		"soundmark": "/aɪ/ /dont/ /θɪŋk/ /wi/ /ʃʊd/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "应该知道",
+		"chinese": "nên biết",
 		"english": "should know",
 		"soundmark": "/ʃʊd/ /no/"
 	},
 	{
-		"chinese": "你们应该知道",
+		"chinese": "các bạn nên biết",
 		"english": "you should know",
 		"soundmark": "/ju/ /ʃʊd/ /no/"
 	},
 	{
-		"chinese": "原因",
+		"chinese": "lý do",
 		"english": "the reason",
 		"soundmark": "/ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "你们应该知道原因",
+		"chinese": "các bạn nên biết lý do",
 		"english": "you should know the reason",
 		"soundmark": "/ju/ /ʃʊd/ /no/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "食物",
+		"chinese": "thức ăn",
 		"english": "the food",
 		"soundmark": "/ðə/ /fud/"
 	},
 	{
-		"chinese": "这个餐厅",
+		"chinese": "nhà hàng",
 		"english": "the restaurant",
 		"soundmark": "/ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "来自这个餐厅的食物",
+		"chinese": "đồ ăn từ nhà hàng",
 		"english": "the food from the restaurant",
 		"soundmark": "/ðə/ /fud/ /frʌm/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "吃来自这个餐厅的食物",
+		"chinese": "ăn đồ ăn từ nhà hàng",
 		"english": "to eat the food from the restaurant",
 		"soundmark": "/tə/ /it/ /ðə/ /fud/ /frʌm/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "我们想要",
+		"chinese": "chúng tôi muốn",
 		"english": "we want",
 		"soundmark": "/wi/ /wɑnt/"
 	},
 	{
-		"chinese": "吃",
+		"chinese": "ăn",
 		"english": "to eat",
 		"soundmark": "/tə/ /it/"
 	},
 	{
-		"chinese": "我们想要吃来自这个餐厅的食物",
+		"chinese": "chúng tôi muốn ăn đồ ăn từ nhà hàng này",
 		"english": "we want to eat the food from the restaurant",
 		"soundmark": "/wi/ /wɑnt/ /tə/ /it/ /ðə/ /fud/ /frʌm/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "我们不想吃来自这个餐厅的食物",
+		"chinese": "chúng tôi không muốn ăn đồ ăn từ nhà hàng",
 		"english": "we don't want to eat the food from the restaurant",
 		"soundmark": "/wi/ /dont/ /wɑnt/ /tə/ /it/ /ðə/ /fud/ /frʌm/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "你应该知道原因为什么我们不想吃来自这个餐厅的食物",
+		"chinese": "bạn nên biết lý do tại sao chúng tôi không muốn ăn đồ ăn từ nhà hàng này",
 		"english": "you should know the reason why we don't want to eat the food from the restaurant",
 		"soundmark": "/ju/ /ʃʊd/ /no/ /ðə/ /ˈrizən/ /waɪ/ /wi/ /dont/ /wɑnt/ /tə/ /it/ /ðə/ /fud/ /frʌm/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "我认为",
+		"chinese": "tôi nghĩ",
 		"english": "I think",
 		"soundmark": "/aɪ/ /θɪŋk/"
 	},
 	{
-		"chinese": "我认为你应该知道原因为什么我们不想吃来自这个餐厅的食物",
+		"chinese": "tôi nghĩ bạn nên biết lý do tại sao chúng tôi không muốn ăn đồ ăn từ nhà hàng này",
 		"english": "I think you should know the reason why we don't want to eat the food from the restaurant",
 		"soundmark": "/aɪ/ /θɪŋk/ /ju/ /ʃʊd/ /no/ /ðə/ /ˈrizən/ /waɪ/ /wi/ /dont/ /wɑnt/ /tə/ /it/ /ðə/ /fud/ /frʌm/ /ðə/ /'rɛstrɑnt/"
 	},
 	{
-		"chinese": "计划；打算",
+		"chinese": "dự định",
 		"english": "plan",
 		"soundmark": "/plæn/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "待着；留下",
+		"chinese": "ở lại",
 		"english": "to stay",
 		"soundmark": "/tə/ /ste/"
 	},
 	{
-		"chinese": "我打算待着",
+		"chinese": "Tôi định ở lại",
 		"english": "I plan to stay",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "我打算待在这里",
+		"chinese": "tôi dự định ở lại đây",
 		"english": "I plan to stay here",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我打算和你一起待在这里",
+		"chinese": "tôi dự định ở lại đây với bạn",
 		"english": "I plan to stay here with you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "我不打算和你一起待在这里",
+		"chinese": "tôi không dự định ở lại đây với bạn",
 		"english": "I don't plan to stay here with you",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "想要知道",
+		"chinese": "muốn biết",
 		"english": "want to know",
 		"soundmark": "/wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "他们想要知道",
+		"chinese": "họ muốn biết",
 		"english": "they want to know",
 		"soundmark": "/ðe/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "只是；仅仅",
+		"chinese": "chỉ",
 		"english": "just",
 		"soundmark": "/dʒʌst/"
 	},
 	{
-		"chinese": "他们只是想要知道",
+		"chinese": "họ chỉ muốn biết",
 		"english": "they just want to know",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "他们只是想要知道是否我打算和你一起待在这里",
+		"chinese": "họ chỉ muốn biết liệu tôi có dự định ở lại đây với bạn không",
 		"english": "they just want to know if I plan to stay here with you",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ɪf/ /aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "原因",
+		"chinese": "lý do",
 		"english": "the reason",
 		"soundmark": "/ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "他们只是想要知道原因",
+		"chinese": "họ chỉ muốn biết lý do",
 		"english": "they just want to know the reason",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ðə/ /ˈrizən/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "他们只是想要知道原因为什么我不打算和你一起待在这里",
+		"chinese": "họ chỉ muốn biết lý do tại sao tôi không dự định ở lại đây với bạn",
 		"english": "they just want to know the reason why I don't plan to stay here with you",
 		"soundmark": "/ðe/ /dʒʌst/ /wɑnt/ /tə/ /no/ /ðə/ /ˈrizən/ /waɪ/ /aɪ/ /dont/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "她打算",
+		"chinese": "cô ấy dự định",
 		"english": "she plans",
 		"soundmark": "/ʃi/ /plænz/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "这个国家",
+		"chinese": "đất nước này",
 		"english": "the country",
 		"soundmark": "/ðə/ /'kʌntri/"
 	},
 	{
-		"chinese": "离开这个国家",
+		"chinese": "rời khỏi đất nước này",
 		"english": "to leave the country",
 		"soundmark": "/tə/ /liv/ /ðə/ /'kʌntri/"
 	},
 	{
-		"chinese": "她打算离开这个国家",
+		"chinese": "cô ấy dự định rời khỏi đất nước này",
 		"english": "she plans to leave the country",
 		"soundmark": "/ʃi/ /plænz/ /tə/ /liv/ /ðə/ /'kʌntri/"
 	},
 	{
-		"chinese": "下一个",
+		"chinese": "tới",
 		"english": "next",
 		"soundmark": "/nɛkst/"
 	},
 	{
-		"chinese": "月",
+		"chinese": "tháng",
 		"english": "month",
 		"soundmark": "/mʌnθ/"
 	},
 	{
-		"chinese": "下个月",
+		"chinese": "tháng tới",
 		"english": "next month",
 		"soundmark": "/nɛkst/ /mʌnθ/"
 	},
 	{
-		"chinese": "她打算下个月离开这个国家",
+		"chinese": "cô ấy dự định rời khỏi đất nước này vào tháng tới",
 		"english": "she plans to leave the country next month",
 		"soundmark": "/ʃi/ /plænz/ /tə/ /liv/ /ðə/ /'kʌntri/ /nɛkst/ /mʌnθ/"
 	},
 	{
-		"chinese": "她不打算下个月离开这个国家",
+		"chinese": "cô ấy không dự định rời khỏi đất nước này vào tháng tới",
 		"english": "she doesn't plan to leave the country next month",
 		"soundmark": "/ʃi/ /ˈdʌznt/ /plæn/ /tə/ /liv/ /ðə/ /'kʌntri/ /nɛkst/ /mʌnθ/"
 	},
 	{
-		"chinese": "支付",
+		"chinese": "trả tiền",
 		"english": "to pay",
 		"soundmark": "/tə/ /pe/"
 	},
 	{
-		"chinese": "账单",
+		"chinese": "hóa đơn",
 		"english": "the bill",
 		"soundmark": "/ðə/ /bɪl/"
 	},
 	{
-		"chinese": "支付账单",
+		"chinese": "thanh toán hóa đơn",
 		"english": "to pay the bill",
 		"soundmark": "/tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "我需要支付账单",
+		"chinese": "tôi cần thanh toán hóa đơn",
 		"english": "I need to pay the bill",
 		"soundmark": "/aɪ/ /nid/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我不需要支付账单",
+		"chinese": "tôi không cần thanh toán hóa đơn",
 		"english": "I don't need to pay the bill",
 		"soundmark": "/aɪ/ /dont/ /nid/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "我打算支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn",
 		"english": "I plan to pay the bill",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为你",
+		"chinese": "cho bạn",
 		"english": "for you",
 		"soundmark": "/fɝ/ /ju/"
 	},
 	{
-		"chinese": "我打算为你支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn cho bạn",
 		"english": "I plan to pay the bill for you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ju/"
 	},
 	{
-		"chinese": "我不打算为你支付账单",
+		"chinese": "tôi không dự định thanh toán hóa đơn cho bạn",
 		"english": "I don't plan to pay the bill for you",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /ju/"
 	},
 	{
-		"chinese": "你打算支付账单",
+		"chinese": "bạn dự định thanh toán hóa đơn",
 		"english": "you plan to pay the bill",
 		"soundmark": "/ju/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为我",
+		"chinese": "cho tôi",
 		"english": "for me",
 		"soundmark": "/fɝ/ /mi/"
 	},
 	{
-		"chinese": "你打算为我支付账单",
+		"chinese": "bạn dự định thanh toán hóa đơn cho tôi",
 		"english": "you plan to pay the bill for me",
 		"soundmark": "/ju/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "你不打算为我支付账单",
+		"chinese": "bạn không dự định thanh toán hóa đơn cho tôi",
 		"english": "you don't plan to pay the bill for me",
 		"soundmark": "/ju/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "我想要",
+		"chinese": "tôi muốn",
 		"english": "I want",
 		"soundmark": "/aɪ/ /wɑnt/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我想要知道",
+		"chinese": "Tôi muốn biết",
 		"english": "I want to know",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/"
 	},
 	{
-		"chinese": "是否",
+		"chinese": "liệu; nếu",
 		"english": "if",
 		"soundmark": "/ɪf/"
 	},
 	{
-		"chinese": "我想要知道是否你打算为我支付账单",
+		"chinese": "tôi muốn biết liệu bạn có dự định thanh toán hóa đơn cho tôi không",
 		"english": "I want to know if you plan to pay the bill for me",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /ɪf/ /ju/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "我打算支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn",
 		"english": "I plan to pay the bill",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/"
 	},
 	{
-		"chinese": "为他",
+		"chinese": "cho anh ấy",
 		"english": "for him",
 		"soundmark": "/fɝ/ /hɪm/"
 	},
 	{
-		"chinese": "我打算为他支付账单",
+		"chinese": "tôi dự định thanh toán hóa đơn cho anh ấy",
 		"english": "I plan to pay the bill for him",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/"
 	},
 	{
-		"chinese": "我不打算为他支付账单",
+		"chinese": "tôi không dự định thanh toán hóa đơn cho anh ấy",
 		"english": "I don't plan to pay the bill for him",
 		"soundmark": "/aɪ/ /dont/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "这件事是重要的",
+		"chinese": "điều đó quan trọng",
 		"english": "it is important",
 		"soundmark": "/ɪt/ /ɪz/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "这件事是非常重要的",
+		"chinese": "điều đó rất quan trọng",
 		"english": "it is very important",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "因为这件事是非常重要的",
+		"chinese": "vì điều đó rất quan trọng",
 		"english": "because it is very important",
 		"soundmark": "/bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我打算为他支付账单因为这件事是非常重要的",
+		"chinese": "tôi dự định thanh toán hóa đơn cho anh ấy vì điều đó rất quan trọng",
 		"english": "I plan to pay the bill for him because it is very important",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "做这件事",
+		"chinese": "làm việc này",
 		"english": "to do it",
 		"soundmark": "/tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我需要做这件事",
+		"chinese": "tôi cần làm việc này",
 		"english": "I need to do it",
 		"soundmark": "/aɪ/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "而且",
+		"chinese": "và",
 		"english": "and",
 		"soundmark": "/ənd/"
 	},
 	{
-		"chinese": "而且我需要做这件事",
+		"chinese": "và tôi cần làm việc đó",
 		"english": "and I need to do it",
 		"soundmark": "/ənd/ /aɪ/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "我打算为他支付账单因为这件事是非常重要的而且我需要做这件事",
+		"chinese": "tôi dự định thanh toán hóa đơn cho anh ấy vì điều đó rất quan trọng và tôi cần làm việc đó",
 		"english": "I plan to pay the bill for him because it is very important and I need to do it",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /pe/ /ðə/ /bɪl/ /fɝ/ /hɪm/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /ənd/ /aɪ/ /nid/ /tə/ /du/ /ɪt/"
 	},
 	{
-		"chinese": "旅行",
+		"chinese": "đi du lịch",
 		"english": "to travel",
 		"soundmark": "/tə/ /'trævl/"
 	},
 	{
-		"chinese": "世界",
+		"chinese": "thế giới",
 		"english": "the world",
 		"soundmark": "/ðə/ /wɝld/"
 	},
 	{
-		"chinese": "环游世界",
+		"chinese": "đi vòng quanh thế giới",
 		"english": "to travel the world",
 		"soundmark": "/tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "愿意；委婉地想要",
+		"chinese": "muốn (lịch sự)",
 		"english": "would like",
 		"soundmark": "/wʊd/ /laɪk/"
 	},
 	{
-		"chinese": "我愿意环游世界",
+		"chinese": "tôi muốn đi vòng quanh thế giới",
 		"english": "I would like to travel the world",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/"
 	},
 	{
-		"chinese": "和她一起",
+		"chinese": "cùng cô ấy",
 		"english": "with her",
 		"soundmark": "/wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我愿意和她一起环游世界",
+		"chinese": "tôi muốn đi vòng quanh thế giới cùng cô ấy",
 		"english": "I would like to travel the world with her",
 		"soundmark": "/aɪ/ /wʊd/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我不愿意和她一起环游世界",
+		"chinese": "tôi không muốn đi vòng quanh thế giới cùng cô ấy",
 		"english": "I would not like to travel the world with her",
 		"soundmark": "/aɪ/ /wʊd/ /nɑt/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/"
 	},
 	{
-		"chinese": "我打算",
+		"chinese": "tôi dự định",
 		"english": "I plan",
 		"soundmark": "/aɪ/ /plæn/"
 	},
 	{
-		"chinese": "我打算待在这里",
+		"chinese": "tôi dự định ở lại đây",
 		"english": "I plan to stay here",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "和你一起",
+		"chinese": "cùng với bạn",
 		"english": "with you",
 		"soundmark": "/wɪð/ /ju/"
 	},
 	{
-		"chinese": "我打算和你一起待在这里",
+		"chinese": "tôi dự định ở lại đây với bạn",
 		"english": "I plan to stay here with you",
 		"soundmark": "/aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "因为我打算和你一起待在这里",
+		"chinese": "vì tôi dự định ở lại đây cùng bạn",
 		"english": "because I plan to stay here with you",
 		"soundmark": "/bɪ'kɔz/ /aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "我不愿意和她一起环游世界因为我打算和你一起待在这里",
+		"chinese": "tôi không muốn đi vòng quanh thế giới cùng cô ấy vì tôi dự định ở lại đây cùng bạn",
 		"english": "I would not like to travel the world with her because I plan to stay here with you",
 		"soundmark": "/aɪ/ /wʊd/ /nɑt/ /laɪk/ /tə/ /'trævl/ /ðə/ /wɝld/ /wɪð/ /hɚ/ /bɪ'kɔz/ /aɪ/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ju/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "she",
 		"soundmark": "/ʃi/"
 	},
 	{
-		"chinese": "给",
+		"chinese": "đưa",
 		"english": "to give",
 		"soundmark": "/tə/ /ɡɪv/"
 	},
 	{
-		"chinese": "给我们",
+		"chinese": "đưa cho chúng tôi",
 		"english": "to give us",
 		"soundmark": "/tə/ /ɡɪv/ /ʌs/"
 	},
 	{
-		"chinese": "她需要给我们",
+		"chinese": "cô ấy cần đưa cho chúng tôi",
 		"english": "she needs to give us",
 		"soundmark": "/ʃi/ /nidz/ /tə/ /ɡɪv/ /ʌs/"
 	},
 	{
-		"chinese": "问题的答案",
+		"chinese": "câu trả lời cho câu hỏi",
 		"english": "the answer to the question",
 		"soundmark": "/ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "她需要给我们问题的答案",
+		"chinese": "cô ấy cần đưa cho chúng tôi câu trả lời cho câu hỏi",
 		"english": "she needs to give us the answer to the question",
 		"soundmark": "/ʃi/ /nidz/ /tə/ /ɡɪv/ /ʌs/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "她不需要给我们问题的答案",
+		"chinese": "cô ấy không cần đưa cho chúng tôi câu trả lời cho câu hỏi",
 		"english": "she doesn't need to give us the answer to the question",
 		"soundmark": "/ʃi/ /ˈdʌznt/ /nid/ /tə/ /ɡɪv/ /ʌs/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "一个理由；一个原因",
+		"chinese": "một lý do",
 		"english": "a reason",
 		"soundmark": "/ə/ /ˈrizən/"
 	},
 	{
-		"chinese": "给我一个理由",
+		"chinese": "đưa cho tôi một lý do",
 		"english": "to give me a reason",
 		"soundmark": "/tə/ /ɡɪv/ /mi/ /ə/ /ˈrizən/"
 	},
 	{
-		"chinese": "我需要你给我一个理由",
+		"chinese": "tôi cần bạn đưa cho tôi một lý do",
 		"english": "I need you to give me a reason",
 		"soundmark": "/aɪ/ /nid/ /ju/ /tə/ /ɡɪv/ /mi/ /ə/ /ˈrizən/"
 	},
 	{
-		"chinese": "我不需要你给我一个理由",
+		"chinese": "tôi không cần bạn đưa cho tôi một lý do",
 		"english": "I don't need you to give me a reason",
 		"soundmark": "/aɪ/ /dont/ /nid/ /ju/ /tə/ /ɡɪv/ /mi/ /ə/ /ˈrizən/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我们应该知道",
+		"chinese": "chúng tôi nên biết",
 		"english": "we should know",
 		"soundmark": "/wi/ /ʃʊd/ /no/"
 	},
 	{
-		"chinese": "问题的答案",
+		"chinese": "câu trả lời cho câu hỏi",
 		"english": "the answer to the question",
 		"soundmark": "/ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我们应该知道问题的答案",
+		"chinese": "chúng ta nên biết câu trả lời cho câu hỏi",
 		"english": "we should know the answer to the question",
 		"soundmark": "/wi/ /ʃʊd/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "我们不应该知道问题的答案",
+		"chinese": "chúng ta không nên biết câu trả lời cho câu hỏi",
 		"english": "we should not know the answer to the question",
 		"soundmark": "/wi/ /ʃʊd/ /nɑt/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "为什么",
+		"chinese": "tại sao",
 		"english": "why",
 		"soundmark": "/waɪ/"
 	},
 	{
-		"chinese": "我需要你给我一个理由为什么我们应该知道问题的答案",
+		"chinese": "tôi cần bạn đưa cho tôi một lý do tại sao chúng ta nên biết câu trả lời cho câu hỏi",
 		"english": "I need you to give me a reason why we should know the answer to the question",
 		"soundmark": "/aɪ/ /nid/ /ju/ /tə/ /ɡɪv/ /mi/ /ə/ /ˈrizən/ /waɪ/ /wi/ /ʃʊd/ /no/ /ði/ /'ænsɚ/ /tə/ /ðə/ /'kwɛstʃən/"
 	},
 	{
-		"chinese": "手",
+		"chinese": "bàn tay",
 		"english": "hand",
 		"soundmark": "/hænd/"
 	},
 	{
-		"chinese": "一只手",
+		"chinese": "một bàn tay",
 		"english": "a hand",
 		"soundmark": "/ə/ /hænd/"
 	},
 	{
-		"chinese": "给我一只手（搭把手）",
+		"chinese": "giúp tôi một tay",
 		"english": "to give me a hand",
 		"soundmark": "/tə/ /ɡɪv/ /mi/ /ə/ /hænd/"
 	},
 	{
-		"chinese": "你可以给我搭把手",
+		"chinese": "bạn có thể giúp tôi một tay",
 		"english": "you can give me a hand",
 		"soundmark": "/ju/ /kæn/ /ɡɪv/ /mi/ /ə/ /hænd/"
 	},
 	{
-		"chinese": "我希望",
+		"chinese": "tôi hy vọng",
 		"english": "I hope",
 		"soundmark": "/aɪ/ /hop/"
 	},
 	{
-		"chinese": "我希望你可以给我搭把手",
+		"chinese": "tôi hy vọng bạn có thể giúp tôi một tay",
 		"english": "I hope you can give me a hand",
 		"soundmark": "/aɪ/ /hop/ /ju/ /kæn/ /ɡɪv/ /mi/ /ə/ /hænd/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "它是非常重要的对我来说",
+		"chinese": "nó rất quan trọng đối với tôi",
 		"english": "it is very important for me",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "因为它是非常重要的对我来说",
+		"chinese": "vì nó rất quan trọng với tôi",
 		"english": "because it is very important for me",
 		"soundmark": "/bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "我希望你可以给我搭把手因为它是非常重要的对我来说",
+		"chinese": "tôi hy vọng bạn có thể giúp tôi một tay vì nó rất quan trọng với tôi",
 		"english": "I hope you can give me a hand because it is very important for me",
 		"soundmark": "/aɪ/ /hop/ /ju/ /kæn/ /ɡɪv/ /mi/ /ə/ /hænd/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/"
 	},
 	{
-		"chinese": "而且",
+		"chinese": "và",
 		"english": "and",
 		"soundmark": "/ənd/"
 	},
 	{
-		"chinese": "我需要",
+		"chinese": "tôi cần",
 		"english": "I need",
 		"soundmark": "/aɪ/ /nid/"
 	},
 	{
-		"chinese": "帮助",
+		"chinese": "giúp đỡ",
 		"english": "to help",
 		"soundmark": "/tə/ /hɛlp/"
 	},
 	{
-		"chinese": "我需要你帮助我",
+		"chinese": "tôi cần bạn giúp tôi",
 		"english": "I need you to help me",
 		"soundmark": "/aɪ/ /nid/ /ju/ /tə/ /hɛlp/ /mi/"
 	},
 	{
-		"chinese": "现在",
+		"chinese": "bây giờ",
 		"english": "now",
 		"soundmark": "/naʊ/"
 	},
 	{
-		"chinese": "我需要你现在帮助我",
+		"chinese": "tôi cần bạn giúp tôi ngay bây giờ",
 		"english": "I need you to help me now",
 		"soundmark": "/aɪ/ /nid/ /ju/ /tə/ /hɛlp/ /mi/ /naʊ/"
 	},
 	{
-		"chinese": "我希望你可以给我搭把手因为它是非常重要的对我来说而且我需要你现在帮助我",
+		"chinese": "tôi hy vọng bạn có thể giúp tôi một tay vì nó rất quan trọng với tôi và tôi cần bạn giúp tôi ngay bây giờ",
 		"english": "I hope you can give me a hand because it is very important for me and I need you to help me now",
 		"soundmark": "/aɪ/ /hop/ /ju/ /kæn/ /ɡɪv/ /mi/ /ə/ /hænd/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /ɪm'pɔrtnt/ /fɝ/ /mi/ /ənd/ /aɪ/ /nid/ /ju/ /tə/ /hɛlp/ /mi/ /naʊ/"
 	},
 	{
-		"chinese": "使用",
+		"chinese": "sử dụng",
 		"english": "to use",
 		"soundmark": "/tə/ /juz/"
 	},
 	{
-		"chinese": "字典",
+		"chinese": "cuốn từ điển",
 		"english": "the dictionary",
 		"soundmark": "/ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的字典",
+		"chinese": "từ điển của tôi",
 		"english": "my dictionary",
 		"soundmark": "/maɪ/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "我想要",
+		"chinese": "tôi muốn",
 		"english": "I want",
 		"soundmark": "/aɪ/ /wɑnt/"
 	},
 	{
-		"chinese": "我想要使用我的字典",
+		"chinese": "tôi muốn sử dụng từ điển của tôi",
 		"english": "I want to use my dictionary",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /juz/ /maɪ/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "到达",
+		"chinese": "đến",
 		"english": "to get",
 		"soundmark": "/tə/ /ɡɛt/"
 	},
 	{
-		"chinese": "那里",
+		"chinese": "ở đó",
 		"english": "there",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "到达那里",
+		"chinese": "đến đó",
 		"english": "to get there",
 		"soundmark": "/tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "需要",
+		"chinese": "cần",
 		"english": "need",
 		"soundmark": "/nid/"
 	},
 	{
-		"chinese": "我需要到达那里",
+		"chinese": "tôi cần đến đó",
 		"english": "I need to get there",
 		"soundmark": "/aɪ/ /nid/ /tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "我不需要到达那里",
+		"chinese": "tôi không cần đến đó",
 		"english": "I don't need to get there",
 		"soundmark": "/aɪ/ /dont/ /nid/ /tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "很快；马上",
+		"chinese": "sớm",
 		"english": "soon",
 		"soundmark": "/sun/"
 	},
 	{
-		"chinese": "我需要马上到达那里",
+		"chinese": "tôi cần đến đó sớm",
 		"english": "I need to get there soon",
 		"soundmark": "/aɪ/ /nid/ /tə/ /ɡɛt/ /ðɛr/ /sun/"
 	},
 	{
-		"chinese": "可能",
+		"chinese": "có thể",
 		"english": "possible",
 		"soundmark": "/'pɑsəbl/"
 	},
 	{
-		"chinese": "尽快；尽可能地快",
+		"chinese": "càng sớm càng tốt",
 		"english": "as soon as possible",
 		"soundmark": "/əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "我需要尽快到达那里",
+		"chinese": "tôi cần đến đó càng sớm càng tốt",
 		"english": "I need to get there as soon as possible",
 		"soundmark": "/aɪ/ /nid/ /tə/ /ɡɛt/ /ðɛr/ /əz/ /sun/ /əz/ /'pɑsəbl/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "如何到达那里",
+		"chinese": "cách đến đó",
 		"english": "how to get there",
 		"soundmark": "/haʊ/ /tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "知道如何到达那里",
+		"chinese": "biết cách đến đó",
 		"english": "to know how to get there",
 		"soundmark": "/tə/ /no/ /haʊ/ /tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "想要",
+		"chinese": "muốn",
 		"english": "want",
 		"soundmark": "/wɑnt/"
 	},
 	{
-		"chinese": "我想要知道如何到达那里",
+		"chinese": "tôi muốn biết cách đến đó",
 		"english": "I want to know how to get there",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /no/ /haʊ/ /tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "只是",
+		"chinese": "chỉ",
 		"english": "just",
 		"soundmark": "/dʒʌst/"
 	},
 	{
-		"chinese": "我只是想要知道如何到达那里",
+		"chinese": "tôi chỉ muốn biết cách đến đó",
 		"english": "I just want to know how to get there",
 		"soundmark": "/aɪ/ /dʒʌst/ /wɑnt/ /tə/ /no/ /haʊ/ /tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "时间",
+		"chinese": "thời gian",
 		"english": "time",
 		"soundmark": "/taɪm/"
 	},
 	{
-		"chinese": "准时",
+		"chinese": "đúng giờ",
 		"english": "on time",
 		"soundmark": "/ɑn/ /taɪm/"
 	},
 	{
-		"chinese": "我只是想要知道如何准时到达那里",
+		"chinese": "tôi chỉ muốn biết cách đến đó đúng giờ",
 		"english": "I just want to know how to get there on time",
 		"soundmark": "/aɪ/ /dʒʌst/ /wɑnt/ /tə/ /no/ /haʊ/ /tə/ /ɡɛt/ /ðɛr/ /ɑn/ /taɪm/"
 	},
 	{
-		"chinese": "忘记",
+		"chinese": "quên",
 		"english": "to forget",
 		"soundmark": "/tə/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "你忘记",
+		"chinese": "bạn quên",
 		"english": "you forget",
 		"soundmark": "/ju/ /fɚ'ɡɛt/"
 	},
 	{
-		"chinese": "锁",
+		"chinese": "khóa",
 		"english": "to lock",
 		"soundmark": "/tə/ /lɑk/"
 	},
 	{
-		"chinese": "门",
+		"chinese": "cánh cửa",
 		"english": "the door",
 		"soundmark": "/ðə/ /dɔr/"
 	},
 	{
-		"chinese": "锁门",
+		"chinese": "khóa cửa",
 		"english": "to lock the door",
 		"soundmark": "/tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "你忘记锁门",
+		"chinese": "bạn quên khóa cửa",
 		"english": "you forget to lock the door",
 		"soundmark": "/ju/ /fɚ'ɡɛt/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "你不要忘记锁门",
+		"chinese": "bạn không quên khóa cửa",
 		"english": "you don't forget to lock the door",
 		"soundmark": "/ju/ /dont/ /fɚ'ɡɛt/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "不要忘记锁门",
+		"chinese": "đừng quên khóa cửa",
 		"english": "don't forget to lock the door",
 		"soundmark": "/dont/ /fɚ'ɡɛt/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "离开",
+		"chinese": "rời đi",
 		"english": "to leave",
 		"soundmark": "/tə/ /liv/"
 	},
 	{
-		"chinese": "房子；家",
+		"chinese": "ngôi nhà",
 		"english": "the house",
 		"soundmark": "/ðə/ /haʊs/"
 	},
 	{
-		"chinese": "离开家",
+		"chinese": "rời khỏi nhà",
 		"english": "to leave the house",
 		"soundmark": "/tə/ /liv/ /ðə/ /haʊs/"
 	},
 	{
-		"chinese": "你离开家",
+		"chinese": "bạn rời khỏi nhà",
 		"english": "you leave the house",
 		"soundmark": "/ju/ /liv/ /ðə/ /haʊs/"
 	},
 	{
-		"chinese": "当......的时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当你离开家的时候",
+		"chinese": "khi bạn rời khỏi nhà",
 		"english": "when you leave the house",
 		"soundmark": "/wɛn/ /ju/ /liv/ /ðə/ /haʊs/"
 	},
 	{
-		"chinese": "不要忘记锁门当你离开家的时候",
+		"chinese": "đừng quên khóa cửa khi bạn rời khỏi nhà",
 		"english": "don't forget to lock the door when you leave the house",
 		"soundmark": "/dont/ /fɚ'ɡɛt/ /tə/ /lɑk/ /ðə/ /dɔr/ /wɛn/ /ju/ /liv/ /ðə/ /haʊs/"
 	},
 	{
-		"chinese": "记得",
+		"chinese": "nhớ",
 		"english": "to remember",
 		"soundmark": "/tə/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "锁门",
+		"chinese": "khóa cửa",
 		"english": "to lock the door",
 		"soundmark": "/tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "你记得锁门",
+		"chinese": "bạn nhớ khóa cửa",
 		"english": "you remember to lock the door",
 		"soundmark": "/ju/ /rɪ'mɛmbɚ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "记得锁门",
+		"chinese": "nhớ khóa cửa",
 		"english": "remember to lock the door",
 		"soundmark": "/rɪ'mɛmbɚ/ /tə/ /lɑk/ /ðə/ /dɔr/"
 	},
 	{
-		"chinese": "记得锁门当你离开家的时候",
+		"chinese": "nhớ khóa cửa khi bạn rời khỏi nhà",
 		"english": "remember to lock the door when you leave the house",
 		"soundmark": "/rɪ'mɛmbɚ/ /tə/ /lɑk/ /ðə/ /dɔr/ /wɛn/ /ju/ /liv/ /ðə/ /haʊs/"
 	},
 	{
-		"chinese": "做",
+		"chinese": "làm",
 		"english": "to do",
 		"soundmark": "/tə/ /du/"
 	},
 	{
-		"chinese": "家务",
+		"chinese": "việc nhà",
 		"english": "the housework",
 		"soundmark": "/ðə/ /'haʊswɝk/"
 	},
 	{
-		"chinese": "做家务",
+		"chinese": "làm việc nhà",
 		"english": "to do the housework",
 		"soundmark": "/tə/ /du/ /ðə/ /'haʊswɝk/"
 	},
 	{
-		"chinese": "不要忘记做家务",
+		"chinese": "đừng quên làm việc nhà",
 		"english": "don't forget to do the housework",
 		"soundmark": "/dont/ /fɚ'ɡɛt/ /tə/ /du/ /ðə/ /'haʊswɝk/"
 	},
 	{
-		"chinese": "记得做家务",
+		"chinese": "nhớ làm việc nhà",
 		"english": "remember to do the housework",
 		"soundmark": "/rɪ'mɛmbɚ/ /tə/ /du/ /ðə/ /'haʊswɝk/"
 	},
 	{
-		"chinese": "家",
+		"chinese": "nhà",
 		"english": "home",
 		"soundmark": "/hom/"
 	},
 	{
-		"chinese": "在家里",
+		"chinese": "ở nhà",
 		"english": "at home",
 		"soundmark": "/ət/ /hom/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "你在家里",
+		"chinese": "bạn đang ở nhà",
 		"english": "you are at home",
 		"soundmark": "/ju/ /ɚ/ /ət/ /hom/"
 	},
 	{
-		"chinese": "当......的时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当你在家里的时候",
+		"chinese": "khi bạn ở nhà",
 		"english": "when you are at home",
 		"soundmark": "/wɛn/ /ju/ /ɚ/ /ət/ /hom/"
 	},
 	{
-		"chinese": "记得做家务当你在家里的时候",
+		"chinese": "nhớ làm việc nhà khi bạn ở nhà",
 		"english": "remember to do the housework when you are at home",
 		"soundmark": "/rɪ'mɛmbɚ/ /tə/ /du/ /ðə/ /'haʊswɝk/ /wɛn/ /ju/ /ɚ/ /ət/ /hom/"
 	},
 	{
-		"chinese": "不要忘记做家务当你在家里的时候",
+		"chinese": "đừng quên làm việc nhà khi bạn ở nhà",
 		"english": "don't forget to do the housework when you are at home",
 		"soundmark": "/dont/ /fɚ'ɡɛt/ /tə/ /du/ /ðə/ /'haʊswɝk/ /wɛn/ /ju/ /ɚ/ /ət/ /hom/"
 	},
 	{
-		"chinese": "教",
+		"chinese": "dạy",
 		"english": "to teach",
 		"soundmark": "/tə/ /titʃ/"
 	},
 	{
-		"chinese": "某些事情；某些东西",
+		"chinese": "điều gì đó",
 		"english": "something",
 		"soundmark": "/'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "重要的某些东西",
+		"chinese": "điều gì đó quan trọng",
 		"english": "something important",
 		"soundmark": "/'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我想要教你重要的某些东西",
+		"chinese": "tôi muốn dạy bạn một điều quan trọng",
 		"english": "I want to teach you something important",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /titʃ/ /ju/ /'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "任何东西",
+		"chinese": "bất cứ điều gì",
 		"english": "anything",
 		"soundmark": "/'ɛnɪθɪŋ/"
 	},
 	{
-		"chinese": "任何重要的东西",
+		"chinese": "bất cứ điều gì quan trọng",
 		"english": "anything important",
 		"soundmark": "/'ɛnɪθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我不想教你任何重要的东西",
+		"chinese": "tôi không muốn dạy bạn bất cứ điều gì quan trọng",
 		"english": "I don't want to teach you anything important",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /titʃ/ /ju/ /'ɛnɪθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "使用",
+		"chinese": "sử dụng",
 		"english": "to use",
 		"soundmark": "/tə/ /juz/"
 	},
 	{
-		"chinese": "字典",
+		"chinese": "cuốn từ điển",
 		"english": "the dictionary",
 		"soundmark": "/ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "使用字典",
+		"chinese": "sử dụng từ điển",
 		"english": "to use the dictionary",
 		"soundmark": "/tə/ /juz/ /ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "如何使用字典",
+		"chinese": "cách sử dụng từ điển",
 		"english": "how to use the dictionary",
 		"soundmark": "/haʊ/ /tə/ /juz/ /ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "你必须教我",
+		"chinese": "bạn phải dạy tôi",
 		"english": "you have to teach me",
 		"soundmark": "/ju/ /hæv/ /tə/ /titʃ/ /mi/"
 	},
 	{
-		"chinese": "你必须教我如何使用字典",
+		"chinese": "bạn phải dạy tôi cách dùng từ điển",
 		"english": "you have to teach me how to use the dictionary",
 		"soundmark": "/ju/ /hæv/ /tə/ /titʃ/ /mi/ /haʊ/ /tə/ /juz/ /ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "展示",
+		"chinese": "cho xem",
 		"english": "to show",
 		"soundmark": "/tə/ /ʃo/"
 	},
 	{
-		"chinese": "展示给你",
+		"chinese": "cho bạn xem",
 		"english": "to show you",
 		"soundmark": "/tə/ /ʃo/ /ju/"
 	},
 	{
-		"chinese": "某些东西",
+		"chinese": "thứ gì đó",
 		"english": "something",
 		"soundmark": "/'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "展示给你某些东西",
+		"chinese": "cho bạn xem thứ này",
 		"english": "to show you something",
 		"soundmark": "/tə/ /ʃo/ /ju/ /'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "我想要展示给你某些东西",
+		"chinese": "tôi muốn cho bạn xem thứ này",
 		"english": "I want to show you something",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /ʃo/ /ju/ /'sʌmθɪŋ/"
 	},
 	{
-		"chinese": "重要的",
+		"chinese": "quan trọng",
 		"english": "important",
 		"soundmark": "/ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "我想要展示给你重要的某些东西",
+		"chinese": "tôi muốn cho bạn xem một thứ quan trọng",
 		"english": "I want to show you something important",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /ʃo/ /ju/ /'sʌmθɪŋ/ /ɪm'pɔrtnt/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "使用字典",
+		"chinese": "sử dụng từ điển",
 		"english": "to use the dictionary",
 		"soundmark": "/tə/ /juz/ /ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "如何使用字典",
+		"chinese": "cách sử dụng từ điển",
 		"english": "how to use the dictionary",
 		"soundmark": "/haʊ/ /tə/ /juz/ /ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "你必须展示给我如何使用字典",
+		"chinese": "bạn phải chỉ cho tôi cách dùng từ điển",
 		"english": "you have to show me how to use the dictionary",
 		"soundmark": "/ju/ /hæv/ /tə/ /ʃo/ /mi/ /haʊ/ /tə/ /juz/ /ðə/ /'dɪkʃənɛri/"
 	},
 	{
-		"chinese": "让",
+		"chinese": "để cho",
 		"english": "to let",
 		"soundmark": "/tə/ /lɛt/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "让你",
+		"chinese": "để bạn",
 		"english": "to let you",
 		"soundmark": "/tə/ /lɛt/ /ju/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "让你知道",
+		"chinese": "cho bạn biết",
 		"english": "to let you know",
 		"soundmark": "/tə/ /lɛt/ /ju/ /no/"
 	},
 	{
-		"chinese": "我想要让你知道",
+		"chinese": "tôi muốn cho bạn biết",
 		"english": "I want to let you know",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /lɛt/ /ju/ /no/"
 	},
 	{
-		"chinese": "事实",
+		"chinese": "sự thật",
 		"english": "the truth",
 		"soundmark": "/ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "我想要让你知道事实",
+		"chinese": "tôi muốn cho bạn biết sự thật",
 		"english": "I want to let you know the truth",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /lɛt/ /ju/ /no/ /ðə/ /trʊθ/"
 	},
 	{
-		"chinese": "关于",
+		"chinese": "về",
 		"english": "about",
 		"soundmark": "/ə'baʊt/"
 	},
 	{
-		"chinese": "关于我",
+		"chinese": "về tôi",
 		"english": "about me",
 		"soundmark": "/ə'baʊt/ /mi/"
 	},
 	{
-		"chinese": "我想要让你知道关于我的事实",
+		"chinese": "tôi muốn cho bạn biết sự thật về tôi",
 		"english": "I want to let you know the truth about me",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /lɛt/ /ju/ /no/ /ðə/ /trʊθ/ /ə'baʊt/ /mi/"
 	},
 	{
-		"chinese": "我将会",
+		"chinese": "tôi sẽ",
 		"english": "I will",
 		"soundmark": "/aɪ/ /wɪl/"
 	},
 	{
-		"chinese": "让你知道",
+		"chinese": "cho bạn biết",
 		"english": "to let you know",
 		"soundmark": "/tə/ /lɛt/ /ju/ /no/"
 	},
 	{
-		"chinese": "我将会让你知道",
+		"chinese": "tôi sẽ cho bạn biết",
 		"english": "I will let you know",
 		"soundmark": "/aɪ/ /wɪl/ /lɛt/ /ju/ /no/"
 	},
 	{
-		"chinese": "我将会让你知道关于我的事实",
+		"chinese": "tôi sẽ cho bạn biết sự thật về tôi",
 		"english": "I will let you know the truth about me",
 		"soundmark": "/aɪ/ /wɪl/ /lɛt/ /ju/ /no/ /ðə/ /trʊθ/ /ə'baʊt/ /mi/"
 	},
 	{
-		"chinese": "下一个",
+		"chinese": "tới",
 		"english": "next",
 		"soundmark": "/nɛkst/"
 	},
 	{
-		"chinese": "周",
+		"chinese": "tuần",
 		"english": "week",
 		"soundmark": "/wik/"
 	},
 	{
-		"chinese": "下周",
+		"chinese": "tuần sau",
 		"english": "next week",
 		"soundmark": "/nɛkst/ /wik/"
 	},
 	{
-		"chinese": "我下周将会让你知道关于我的事实",
+		"chinese": "Tôi sẽ cho bạn biết sự thật về tôi vào tuần sau",
 		"english": "I will let you know the truth about me next week",
 		"soundmark": "/aɪ/ /wɪl/ /lɛt/ /ju/ /no/ /ðə/ /trʊθ/ /ə'baʊt/ /mi/ /nɛkst/ /wik/"
 	},
 	{
-		"chinese": "去",
+		"chinese": "đi",
 		"english": "to go",
 		"soundmark": "/tə/ /ɡo/"
 	},
 	{
-		"chinese": "外面",
+		"chinese": "ra ngoài",
 		"english": "out",
 		"soundmark": "/aʊt/"
 	},
 	{
-		"chinese": "去外面",
+		"chinese": "đi ra ngoài",
 		"english": "to go out",
 		"soundmark": "/tə/ /ɡo/ /aʊt/"
 	},
 	{
-		"chinese": "我想要去外面",
+		"chinese": "Tôi muốn đi ra ngoài",
 		"english": "I want to go out",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /ɡo/ /aʊt/"
 	},
 	{
-		"chinese": "让你",
+		"chinese": "để bạn",
 		"english": "to let you",
 		"soundmark": "/tə/ /lɛt/ /ju/"
 	},
 	{
-		"chinese": "让你去外面",
+		"chinese": "để bạn đi ra ngoài",
 		"english": "to let you go out",
 		"soundmark": "/tə/ /lɛt/ /ju/ /ɡo/ /aʊt/"
 	},
 	{
-		"chinese": "我想要让你去外面",
+		"chinese": "Tôi muốn để bạn đi ra ngoài",
 		"english": "I want to let you go out",
 		"soundmark": "/aɪ/ /wɑnt/ /tə/ /lɛt/ /ju/ /ɡo/ /aʊt/"
 	},
 	{
-		"chinese": "我不想让你去外面",
+		"chinese": "Tôi không muốn để bạn đi ra ngoài",
 		"english": "I don't want to let you go out",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /tə/ /lɛt/ /ju/ /ɡo/ /aʊt/"
 	},
 	{
-		"chinese": "在晚上",
+		"chinese": "vào buổi tối",
 		"english": "at night",
 		"soundmark": "/ət/ /naɪt/"
 	},
 	{
-		"chinese": "我不想让你在晚上去外面",
+		"chinese": "Tôi không muốn để bạn đi ra ngoài vào ban đêm",
 		"english": "I don't want to let you go out at night",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /tə/ /lɛt/ /ju/ /ɡo/ /aʊt/ /ət/ /naɪt/"
 	},
 	{
-		"chinese": "因为",
+		"chinese": "bởi vì",
 		"english": "because",
 		"soundmark": "/bɪ'kɔz/"
 	},
 	{
-		"chinese": "危险的",
+		"chinese": "nguy hiểm",
 		"english": "dangerous",
 		"soundmark": "/'dendʒərəs/"
 	},
 	{
-		"chinese": "非常",
+		"chinese": "rất",
 		"english": "very",
 		"soundmark": "/ˈvɛri/"
 	},
 	{
-		"chinese": "这件事是非常危险的",
+		"chinese": "nó rất nguy hiểm",
 		"english": "it is very dangerous",
 		"soundmark": "/ɪt/ /ɪz/ /ˈvɛri/ /'dendʒərəs/"
 	},
 	{
-		"chinese": "因为这件事是非常危险的",
+		"chinese": "bởi vì nó rất nguy hiểm",
 		"english": "because it is very dangerous",
 		"soundmark": "/bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /'dendʒərəs/"
 	},
 	{
-		"chinese": "我不想让你在晚上去外面因为这件事是非常危险的",
+		"chinese": "Tôi không muốn để bạn đi ra ngoài vào ban đêm bởi vì nó rất nguy hiểm",
 		"english": "I don't want to let you go out at night because it is very dangerous",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /tə/ /lɛt/ /ju/ /ɡo/ /aʊt/ /ət/ /naɪt/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /'dendʒərəs/"
 	},
 	{
-		"chinese": "待在",
+		"chinese": "ở lại",
 		"english": "to stay",
 		"soundmark": "/tə/ /ste/"
 	},
 	{
-		"chinese": "这里",
+		"chinese": "ở đây",
 		"english": "here",
 		"soundmark": "/hɪr/"
 	},
 	{
-		"chinese": "待在这里",
+		"chinese": "ở lại đây",
 		"english": "to stay here",
 		"soundmark": "/tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "需要",
+		"chinese": "cần",
 		"english": "need",
 		"soundmark": "/nid/"
 	},
 	{
-		"chinese": "我需要你待在这里",
+		"chinese": "Tôi cần bạn ở lại đây",
 		"english": "I need you to stay here",
 		"soundmark": "/aɪ/ /nid/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "而且",
+		"chinese": "và",
 		"english": "and",
 		"soundmark": "/ənd/"
 	},
 	{
-		"chinese": "而且我需要你待在这里",
+		"chinese": "và tôi cần bạn ở lại đây",
 		"english": "and I need you to stay here",
 		"soundmark": "/ənd/ /aɪ/ /nid/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "我不想让你在晚上去外面因为这件事是非常危险的而且我需要你待在这里",
+		"chinese": "Tôi không muốn để bạn đi ra ngoài vào ban đêm bởi vì nó rất nguy hiểm và tôi cần bạn ở lại đây",
 		"english": "I don't want to let you go out at night because it is very dangerous and I need you to stay here",
 		"soundmark": "/aɪ/ /dont/ /wɑnt/ /tə/ /lɛt/ /ju/ /ɡo/ /aʊt/ /ət/ /naɪt/ /bɪ'kɔz/ /ɪt/ /ɪz/ /ˈvɛri/ /'dendʒərəs/ /ənd/ /aɪ/ /nid/ /tə/ /ste/ /hɪr/"
 	},
 	{
-		"chinese": "父亲",
+		"chinese": "cha",
 		"english": "father",
 		"soundmark": "/'fɑðɚ/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "我的父亲",
+		"chinese": "cha của tôi",
 		"english": "my father",
 		"soundmark": "/maɪ/ /'fɑðɚ/"
 	},
 	{
-		"chinese": "打电话给",
+		"chinese": "gọi điện cho",
 		"english": "to call",
 		"soundmark": "/tə/ /kɔl/"
 	},
 	{
-		"chinese": "打电话给我的父亲",
+		"chinese": "gọi điện cho cha tôi",
 		"english": "to call my father",
 		"soundmark": "/tə/ /kɔl/ /maɪ/ /'fɑðɚ/"
 	},
 	{
-		"chinese": "让我",
+		"chinese": "để tôi",
 		"english": "to let me",
 		"soundmark": "/tə/ /lɛt/ /mi/"
 	},
 	{
-		"chinese": "让我打电话给我的父亲",
+		"chinese": "để tôi gọi điện cho cha tôi",
 		"english": "to let me call my father",
 		"soundmark": "/tə/ /lɛt/ /mi/ /kɔl/ /maɪ/ /'fɑðɚ/"
 	},
 	{
-		"chinese": "记得",
+		"chinese": "nhớ",
 		"english": "to remember",
 		"soundmark": "/tə/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "你必须记得",
+		"chinese": "bạn phải nhớ",
 		"english": "you have to remember",
 		"soundmark": "/ju/ /hæv/ /tə/ /rɪ'mɛmbɚ/"
 	},
 	{
-		"chinese": "你必须记得让我打电话给我的父亲",
+		"chinese": "bạn phải nhớ để tôi gọi điện cho cha tôi",
 		"english": "you have to remember to let me call my father",
 		"soundmark": "/ju/ /hæv/ /tə/ /rɪ'mɛmbɚ/ /tə/ /lɛt/ /mi/ /kɔl/ /maɪ/ /'fɑðɚ/"
 	},
 	{
-		"chinese": "到达",
+		"chinese": "đến",
 		"english": "to get",
 		"soundmark": "/tə/ /ɡɛt/"
 	},
 	{
-		"chinese": "那里",
+		"chinese": "ở đó",
 		"english": "there",
 		"soundmark": "/ðɛr/"
 	},
 	{
-		"chinese": "到达那里",
+		"chinese": "đến đó",
 		"english": "to get there",
 		"soundmark": "/tə/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "我们到达那里",
+		"chinese": "chúng ta đến đó",
 		"english": "we get there",
 		"soundmark": "/wi/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "当......时候",
+		"chinese": "khi",
 		"english": "when",
 		"soundmark": "/wɛn/"
 	},
 	{
-		"chinese": "当我们到达那里的时候",
+		"chinese": "khi chúng ta đến đó",
 		"english": "when we get there",
 		"soundmark": "/wɛn/ /wi/ /ɡɛt/ /ðɛr/"
 	},
 	{
-		"chinese": "你必须记得当我们到达那里的时候让我打电话给我的父亲",
+		"chinese": "bạn phải nhớ để tôi gọi điện cho cha tôi khi chúng ta đến đó",
 		"english": "you have to remember to let me call my father when we get there",
 		"soundmark": "/ju/ /hæv/ /tə/ /rɪ'mɛmbɚ/ /tə/ /lɛt/ /mi/ /kɔl/ /maɪ/ /'fɑðɚ/ /wɛn/ /wi/ /ɡɛt/ /ðɛr/"
 	}

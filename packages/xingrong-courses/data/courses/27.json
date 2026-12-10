@@ -1,646 +1,646 @@
 [
 	{
-		"chinese": "手",
+		"chinese": "bàn tay",
 		"english": "hand",
 		"soundmark": "/hænd/"
 	},
 	{
-		"chinese": "把手",
+		"chinese": "tay cầm",
 		"english": "handle",
 		"soundmark": "/'hændl/"
 	},
 	{
-		"chinese": "门",
+		"chinese": "cửa",
 		"english": "door",
 		"soundmark": "/dɔr/"
 	},
 	{
-		"chinese": "门把手",
+		"chinese": "tay nắm cửa",
 		"english": "door handle",
 		"soundmark": "/dɔr/ /'hændl/"
 	},
 	{
-		"chinese": "刀",
+		"chinese": "con dao",
 		"english": "knife",
 		"soundmark": "/naɪf/"
 	},
 	{
-		"chinese": "把手",
+		"chinese": "tay cầm",
 		"english": "handle",
 		"soundmark": "/'hændl/"
 	},
 	{
-		"chinese": "刀柄",
+		"chinese": "cán dao",
 		"english": "knife handle",
 		"soundmark": "/naɪf/ /'hændl/"
 	},
 	{
-		"chinese": "把手",
+		"chinese": "tay cầm",
 		"english": "handle",
 		"soundmark": "/'hændl/"
 	},
 	{
-		"chinese": "操作",
+		"chinese": "vận hành",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "机器",
+		"chinese": "máy",
 		"english": "machine",
 		"soundmark": "/mə'ʃin/"
 	},
 	{
-		"chinese": "这个",
+		"chinese": "này",
 		"english": "this",
 		"soundmark": "/ðɪs/"
 	},
 	{
-		"chinese": "这台机器",
+		"chinese": "cái máy này",
 		"english": "this machine",
 		"soundmark": "/ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "操作",
+		"chinese": "vận hành",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "操作这台机器",
+		"chinese": "vận hành cái máy này",
 		"english": "to handle this machine",
 		"soundmark": "/tə/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我知道",
+		"chinese": "Tôi biết",
 		"english": "I know",
 		"soundmark": "/aɪ/ /no/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "我知道如何操作这台机器",
+		"chinese": "tôi biết cách vận hành cái máy này",
 		"english": "I know how to handle this machine",
 		"soundmark": "/aɪ/ /no/ /haʊ/ /tə/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "不",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "我不知道",
+		"chinese": "tôi không biết",
 		"english": "I don't know",
 		"soundmark": "/aɪ/ /dont/ /no/"
 	},
 	{
-		"chinese": "我不知道如何操作这台机器",
+		"chinese": "tôi không biết cách vận hành cái máy này",
 		"english": "I don't know how to handle this machine",
 		"soundmark": "/aɪ/ /dont/ /no/ /haʊ/ /tə/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "操作这台机器",
+		"chinese": "vận hành cái máy này",
 		"english": "to handle this machine",
 		"soundmark": "/tə/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "可以",
+		"chinese": "có thể",
 		"english": "can",
 		"soundmark": "/kæn/"
 	},
 	{
-		"chinese": "我可以操作这台机器",
+		"chinese": "tôi có thể vận hành cái máy này",
 		"english": "I can handle this machine",
 		"soundmark": "/aɪ/ /kæn/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "不可以",
+		"chinese": "không thể",
 		"english": "can't",
 		"soundmark": "/kænt/"
 	},
 	{
-		"chinese": "我不可以",
+		"chinese": "tôi không thể",
 		"english": "I can't",
 		"soundmark": "/aɪ/ /kænt/"
 	},
 	{
-		"chinese": "操作这台机器",
+		"chinese": "vận hành cái máy này",
 		"english": "to handle this machine",
 		"soundmark": "/tə/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "我不可以操作这台机器",
+		"chinese": "tôi không thể vận hành cái máy này",
 		"english": "I can't handle this machine",
 		"soundmark": "/aɪ/ /kænt/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "单独",
+		"chinese": "một mình",
 		"english": "alone",
 		"soundmark": "/ə'lon/"
 	},
 	{
-		"chinese": "我不可以单独操作这台机器",
+		"chinese": "tôi không thể vận hành cái máy này một mình",
 		"english": "I can't handle this machine alone",
 		"soundmark": "/aɪ/ /kænt/ /'hændl/ /ðɪs/ /mə'ʃin/ /ə'lon/"
 	},
 	{
-		"chinese": "我的",
+		"chinese": "của tôi",
 		"english": "my",
 		"soundmark": "/maɪ/"
 	},
 	{
-		"chinese": "自己",
+		"chinese": "bản thân",
 		"english": "self",
 		"soundmark": "/sɛlf/"
 	},
 	{
-		"chinese": "我自己一个人",
+		"chinese": "chính tôi",
 		"english": "myself",
 		"soundmark": "/maɪ'sɛlf/"
 	},
 	{
-		"chinese": "通过......的方式",
+		"chinese": "bằng cách",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过我自己一个人的方式",
+		"chinese": "một mình tôi",
 		"english": "by myself",
 		"soundmark": "/baɪ/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我不可以操作这台机器",
+		"chinese": "tôi không thể vận hành cái máy này",
 		"english": "I can't handle this machine",
 		"soundmark": "/aɪ/ /kænt/ /'hændl/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "我不可以一个人操作这台机器",
+		"chinese": "tôi không thể tự mình vận hành cái máy này",
 		"english": "I can't handle this machine by myself",
 		"soundmark": "/aɪ/ /kænt/ /'hændl/ /ðɪs/ /mə'ʃin/ /baɪ/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "你的",
+		"chinese": "của bạn",
 		"english": "your",
 		"soundmark": "/jʊr/"
 	},
 	{
-		"chinese": "自己",
+		"chinese": "bản thân",
 		"english": "self",
 		"soundmark": "/sɛlf/"
 	},
 	{
-		"chinese": "你自己一个人",
+		"chinese": "chính bạn",
 		"english": "yourself",
 		"soundmark": "/jɔr'sɛlf/"
 	},
 	{
-		"chinese": "通过......的方式",
+		"chinese": "bằng cách",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过你自己一个人的方式",
+		"chinese": "một mình bạn",
 		"english": "by yourself",
 		"soundmark": "/baɪ/ /jɔr'sɛlf/"
 	},
 	{
-		"chinese": "你",
+		"chinese": "bạn",
 		"english": "you",
 		"soundmark": "/ju/"
 	},
 	{
-		"chinese": "你不可以一个人操作这台机器",
+		"chinese": "bạn không thể tự mình vận hành cái máy này",
 		"english": "you can't handle this machine by yourself",
 		"soundmark": "/ju/ /kænt/ /'hændl/ /ðɪs/ /mə'ʃin/ /baɪ/ /jɔr'sɛlf/"
 	},
 	{
-		"chinese": "她自己一个人",
+		"chinese": "chính cô ấy",
 		"english": "herself",
 		"soundmark": "/hɝ'sɛlf/"
 	},
 	{
-		"chinese": "她",
+		"chinese": "cô ấy",
 		"english": "she",
 		"soundmark": "/ʃi/"
 	},
 	{
-		"chinese": "她不可以一个人操作这台机器",
+		"chinese": "cô ấy không thể tự mình vận hành cái máy này",
 		"english": "she can't handle this machine by herself",
 		"soundmark": "/ʃi/ /kænt/ /'hændl/ /ðɪs/ /mə'ʃin/ /baɪ/ /hɝ'sɛlf/"
 	},
 	{
-		"chinese": "操作",
+		"chinese": "vận hành",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "操作(ing形式)",
+		"chinese": "đang vận hành",
 		"english": "handling",
 		"soundmark": "/'hændlɪŋ/"
 	},
 	{
-		"chinese": "是；赋值(原型)",
+		"chinese": "thì, là (nguyên mẫu)",
 		"english": "be",
 		"soundmark": "/bi/"
 	},
 	{
-		"chinese": "正在操作",
+		"chinese": "đang vận hành",
 		"english": "be handling",
 		"soundmark": "/bi/ /'hændlɪŋ/"
 	},
 	{
-		"chinese": "我",
+		"chinese": "tôi",
 		"english": "I",
 		"soundmark": "/aɪ/"
 	},
 	{
-		"chinese": "我(现在)正在操作",
+		"chinese": "tôi đang vận hành",
 		"english": "I am handling",
 		"soundmark": "/aɪ/ /æm/ /'hændlɪŋ/"
 	},
 	{
-		"chinese": "这台机器",
+		"chinese": "cái máy này",
 		"english": "this machine",
 		"soundmark": "/ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "我(现在)正在操作这台机器",
+		"chinese": "tôi đang vận hành cái máy này",
 		"english": "I am handling this machine",
 		"soundmark": "/aɪ/ /æm/ /'hændlɪŋ/ /ðɪs/ /mə'ʃin/"
 	},
 	{
-		"chinese": "问题",
+		"chinese": "vấn đề",
 		"english": "problem",
 		"soundmark": "/'prɑbləm/"
 	},
 	{
-		"chinese": "这个问题",
+		"chinese": "vấn đề này",
 		"english": "this problem",
 		"soundmark": "/ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "操作；处理",
+		"chinese": "xử lý",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "处理这个问题",
+		"chinese": "xử lý vấn đề này",
 		"english": "to handle this problem",
 		"soundmark": "/tə/ /'hændl/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我知道",
+		"chinese": "Tôi biết",
 		"english": "I know",
 		"soundmark": "/aɪ/ /no/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "我知道如何处理这个问题",
+		"chinese": "tôi biết cách xử lý vấn đề này",
 		"english": "I know how to handle this problem",
 		"soundmark": "/aɪ/ /no/ /haʊ/ /tə/ /'hændl/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "不",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "我不知道",
+		"chinese": "tôi không biết",
 		"english": "I don't know",
 		"soundmark": "/aɪ/ /dont/ /no/"
 	},
 	{
-		"chinese": "我不知道如何处理这个问题",
+		"chinese": "tôi không biết cách xử lý vấn đề này",
 		"english": "I don't know how to handle this problem",
 		"soundmark": "/aɪ/ /dont/ /no/ /haʊ/ /tə/ /'hændl/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "自己",
+		"chinese": "bản thân",
 		"english": "self",
 		"soundmark": "/sɛlf/"
 	},
 	{
-		"chinese": "我自己一个人",
+		"chinese": "chính tôi",
 		"english": "myself",
 		"soundmark": "/maɪ'sɛlf/"
 	},
 	{
-		"chinese": "通过......的方式",
+		"chinese": "bằng cách",
 		"english": "by",
 		"soundmark": "/baɪ/"
 	},
 	{
-		"chinese": "通过我自己一个人的方式",
+		"chinese": "một mình tôi",
 		"english": "by myself",
 		"soundmark": "/baɪ/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我不知道如何处理这个问题",
+		"chinese": "tôi không biết cách xử lý vấn đề này",
 		"english": "I don't know how to handle this problem",
 		"soundmark": "/aɪ/ /dont/ /no/ /haʊ/ /tə/ /'hændl/ /ðɪs/ /'prɑbləm/"
 	},
 	{
-		"chinese": "我不知道如何一个人处理这个问题",
+		"chinese": "tôi không biết cách tự mình xử lý vấn đề này",
 		"english": "I don't know how to handle this problem by myself",
 		"soundmark": "/aɪ/ /dont/ /no/ /haʊ/ /tə/ /'hændl/ /ðɪs/ /'prɑbləm/ /baɪ/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "操作；处理",
+		"chinese": "xử lý",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "处理(ing形式)",
+		"chinese": "đang xử lý",
 		"english": "handling",
 		"soundmark": "/'hændlɪŋ/"
 	},
 	{
-		"chinese": "是；赋值(原型)",
+		"chinese": "thì, là (nguyên mẫu)",
 		"english": "be",
 		"soundmark": "/bi/"
 	},
 	{
-		"chinese": "正在处理",
+		"chinese": "đang xử lý",
 		"english": "be handling",
 		"soundmark": "/bi/ /'hændlɪŋ/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "他们(现在)正在处理",
+		"chinese": "họ đang xử lý",
 		"english": "they are handling",
 		"soundmark": "/ðe/ /ɚ/ /'hændlɪŋ/"
 	},
 	{
-		"chinese": "那个问题",
+		"chinese": "vấn đề đó",
 		"english": "the problem",
 		"soundmark": "/ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "他们(现在)正在处理那个问题",
+		"chinese": "họ đang xử lý vấn đề đó",
 		"english": "they are handling the problem",
 		"soundmark": "/ðe/ /ɚ/ /'hændlɪŋ/ /ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "警察",
+		"chinese": "cảnh sát",
 		"english": "the police",
 		"soundmark": "/ðə/ /pə'lis/"
 	},
 	{
-		"chinese": "警察(现在)正在处理那个问题",
+		"chinese": "cảnh sát đang xử lý vấn đề đó",
 		"english": "the police are handling the problem",
 		"soundmark": "/ðə/ /pə'lis/ /ɚ/ /'hændlɪŋ/ /ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "脸",
+		"chinese": "khuôn mặt",
 		"english": "face",
 		"soundmark": "/fes/"
 	},
 	{
-		"chinese": "面对",
+		"chinese": "đối mặt",
 		"english": "to face",
 		"soundmark": "/tə/ /fes/"
 	},
 	{
-		"chinese": "面对(ing形式)",
+		"chinese": "đang đối mặt",
 		"english": "facing",
 		"soundmark": "/'fesɪŋ/"
 	},
 	{
-		"chinese": "是；赋值(原型)",
+		"chinese": "thì, là (nguyên mẫu)",
 		"english": "be",
 		"soundmark": "/bi/"
 	},
 	{
-		"chinese": "正在面对",
+		"chinese": "đang đối mặt",
 		"english": "be facing",
 		"soundmark": "/bi/ /'fesɪŋ/"
 	},
 	{
-		"chinese": "他们",
+		"chinese": "họ",
 		"english": "they",
 		"soundmark": "/ðe/"
 	},
 	{
-		"chinese": "他们(现在)正在面对",
+		"chinese": "họ đang đối mặt",
 		"english": "they are facing",
 		"soundmark": "/ðe/ /ɚ/ /'fesɪŋ/"
 	},
 	{
-		"chinese": "那个问题",
+		"chinese": "vấn đề đó",
 		"english": "the problem",
 		"soundmark": "/ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "他们(现在)正在面对的那个问题",
+		"chinese": "vấn đề mà họ đang đối mặt",
 		"english": "the problem they are facing",
 		"soundmark": "/ðə/ /'prɑbləm/ /ðe/ /ɚ/ /'fesɪŋ/"
 	},
 	{
-		"chinese": "警察(现在)正在处理那个问题",
+		"chinese": "cảnh sát đang xử lý vấn đề đó",
 		"english": "the police are handling the problem",
 		"soundmark": "/ðə/ /pə'lis/ /ɚ/ /'hændlɪŋ/ /ðə/ /'prɑbləm/"
 	},
 	{
-		"chinese": "警察(现在)正在处理他们(现在)正在面对的那个问题",
+		"chinese": "cảnh sát đang xử lý vấn đề mà họ đang đối mặt",
 		"english": "the police are handling the problem they are facing",
 		"soundmark": "/ðə/ /pə'lis/ /ɚ/ /'hændlɪŋ/ /ðə/ /'prɑbləm/ /ðe/ /ɚ/ /'fesɪŋ/"
 	},
 	{
-		"chinese": "挑战",
+		"chinese": "thử thách",
 		"english": "challenge",
 		"soundmark": "/'tʃælɪndʒ/"
 	},
 	{
-		"chinese": "挑战(复数)",
+		"chinese": "những thử thách",
 		"english": "challenges",
 		"soundmark": "/ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "操作；处理；应对",
+		"chinese": "đối phó",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "应对挑战",
+		"chinese": "đối phó với thử thách",
 		"english": "to handle challenges",
 		"soundmark": "/tə/ /'hændl/ /ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "生活",
+		"chinese": "cuộc sống",
 		"english": "life",
 		"soundmark": "/laɪf/"
 	},
 	{
-		"chinese": "生活的",
+		"chinese": "của cuộc sống",
 		"english": "life's",
 		"soundmark": "/laɪfs/"
 	},
 	{
-		"chinese": "生活的挑战",
+		"chinese": "những thử thách của cuộc sống",
 		"english": "life's challenges",
 		"soundmark": "/laɪfs/ /ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "操作；处理；应对",
+		"chinese": "đối phó",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "应对生活的挑战",
+		"chinese": "đối phó với những thử thách của cuộc sống",
 		"english": "to handle life's challenges",
 		"soundmark": "/tə/ /'hændl/ /laɪfs/ /ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "知道",
+		"chinese": "biết",
 		"english": "to know",
 		"soundmark": "/tə/ /no/"
 	},
 	{
-		"chinese": "我知道",
+		"chinese": "Tôi biết",
 		"english": "I know",
 		"soundmark": "/aɪ/ /no/"
 	},
 	{
-		"chinese": "我不知道",
+		"chinese": "tôi không biết",
 		"english": "I don't know",
 		"soundmark": "/aɪ/ /dont/ /no/"
 	},
 	{
-		"chinese": "如何",
+		"chinese": "cách",
 		"english": "how",
 		"soundmark": "/haʊ/"
 	},
 	{
-		"chinese": "我不知道如何应对生活的挑战",
+		"chinese": "tôi không biết cách đối phó với những thử thách của cuộc sống",
 		"english": "I don't know how to handle life's challenges",
 		"soundmark": "/aɪ/ /dont/ /no/ /haʊ/ /tə/ /'hændl/ /laɪfs/ /ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "我自己一个人",
+		"chinese": "một mình tôi",
 		"english": "by myself",
 		"soundmark": "/baɪ/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "我不知道如何一个人应对生活的挑战",
+		"chinese": "tôi không biết cách tự mình đối phó với những thử thách của cuộc sống",
 		"english": "I don't know how to handle life's challenges by myself",
 		"soundmark": "/aɪ/ /dont/ /no/ /haʊ/ /tə/ /'hændl/ /laɪfs/ /ˈtʃælɪndʒɪz/ /baɪ/ /maɪ'sɛlf/"
 	},
 	{
-		"chinese": "力量",
+		"chinese": "sức mạnh",
 		"english": "force",
 		"soundmark": "/fɔrs/"
 	},
 	{
-		"chinese": "强迫",
+		"chinese": "ép buộc",
 		"english": "to force",
 		"soundmark": "/tə/ /fɔrs/"
 	},
 	{
-		"chinese": "你的",
+		"chinese": "của bạn",
 		"english": "your",
 		"soundmark": "/jʊr/"
 	},
 	{
-		"chinese": "自己",
+		"chinese": "bản thân",
 		"english": "self",
 		"soundmark": "/sɛlf/"
 	},
 	{
-		"chinese": "你自己",
+		"chinese": "bản thân bạn",
 		"english": "yourself",
 		"soundmark": "/jɔr'sɛlf/"
 	},
 	{
-		"chinese": "强迫你自己",
+		"chinese": "ép buộc bản thân",
 		"english": "to force yourself",
 		"soundmark": "/tə/ /fɔrs/ /jɔr'sɛlf/"
 	},
 	{
-		"chinese": "需要",
+		"chinese": "cần",
 		"english": "need",
 		"soundmark": "/nid/"
 	},
 	{
-		"chinese": "你需要",
+		"chinese": "bạn cần",
 		"english": "you need",
 		"soundmark": "/ju/ /nid/"
 	},
 	{
-		"chinese": "不",
+		"chinese": "không",
 		"english": "don't",
 		"soundmark": "/dont/"
 	},
 	{
-		"chinese": "你不需要",
+		"chinese": "bạn không cần",
 		"english": "you don't need",
 		"soundmark": "/ju/ /dont/ /nid/"
 	},
 	{
-		"chinese": "你不需要强迫你自己",
+		"chinese": "bạn không cần ép buộc bản thân",
 		"english": "you don't need to force yourself",
 		"soundmark": "/ju/ /dont/ /nid/ /tə/ /fɔrs/ /jɔr'sɛlf/"
 	},
 	{
-		"chinese": "生活",
+		"chinese": "cuộc sống",
 		"english": "life",
 		"soundmark": "/laɪf/"
 	},
 	{
-		"chinese": "挑战(复数)",
+		"chinese": "những thử thách",
 		"english": "challenges",
 		"soundmark": "/ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "生活的挑战",
+		"chinese": "những thử thách của cuộc sống",
 		"english": "life's challenges",
 		"soundmark": "/laɪfs/ /ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "操作；处理；应对",
+		"chinese": "đối phó",
 		"english": "to handle",
 		"soundmark": "/tə/ /'hændl/"
 	},
 	{
-		"chinese": "应对生活的挑战",
+		"chinese": "đối phó với những thử thách của cuộc sống",
 		"english": "to handle life's challenges",
 		"soundmark": "/tə/ /'hændl/ /laɪfs/ /ˈtʃælɪndʒɪz/"
 	},
 	{
-		"chinese": "独自",
+		"chinese": "một mình",
 		"english": "alone",
 		"soundmark": "/ə'lon/"
 	},
 	{
-		"chinese": "独自应对生活的挑战",
+		"chinese": "một mình đối phó với những thử thách của cuộc sống",
 		"english": "to handle life's challenges alone",
 		"soundmark": "/tə/ /'hændl/ /laɪfs/ /ˈtʃælɪndʒɪz/ /ə'lon/"
 	},
 	{
-		"chinese": "你不需要强迫你自己",
+		"chinese": "bạn không cần ép buộc bản thân",
 		"english": "you don't need to force yourself",
 		"soundmark": "/ju/ /dont/ /nid/ /tə/ /fɔrs/ /jɔr'sɛlf/"
 	},
 	{
-		"chinese": "你不需要强迫你自己独自应对生活的挑战",
+		"chinese": "bạn không cần ép buộc bản thân một mình đối phó với những thử thách của cuộc sống",
 		"english": "you don't need to force yourself to handle life's challenges alone",
 		"soundmark": "/ju/ /dont/ /nid/ /tə/ /fɔrs/ /jɔr'sɛlf/ /tə/ /'hændl/ /laɪfs/ /ˈtʃælɪndʒɪz/ /ə'lon/"
 	}
