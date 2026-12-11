@@ -131,6 +131,7 @@ def setup():
 
     spa_id = env["LOGTO_APP_ID"]
     lt.patch(f"/api/applications/{spa_id}", {
+        "name": "Earthworm",
         "oidcClientMetadata": {"redirectUris": [f"{app_url}/callback"],
                                "postLogoutRedirectUris": [f"{app_url}/"]},
         "customClientMetadata": {"corsAllowedOrigins": [app_url]},
@@ -147,8 +148,10 @@ def setup():
         "signIn": {"methods": [{"identifier": "username", "password": True,
                                 "verificationCode": False, "isPasswordPrimary": True}]},
         "socialSignInConnectorTargets": [],
+        "branding": {"logoUrl": f"{app_url}/logo.png", "darkLogoUrl": f"{app_url}/logo.png"},
+        "color": {"primaryColor": "#9333EA", "isDarkModeEnabled": False, "darkPrimaryColor": "#A855F7"},
     })
-    print("sign-in: username + password only, self sign-up disabled")
+    print("sign-in: username + password only, self sign-up disabled, Earthworm branding")
 
     users = lt.get("/api/users?page_size=100")
     print(f"existing users: {len(users)}" + (f" ({', '.join(u.get('username') or u['id'] for u in users)})" if users else ""))
