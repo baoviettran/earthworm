@@ -21,7 +21,7 @@ const courses = fs.readdirSync(path.resolve(__dirname, "../data/courses"));
     .insert(coursePack)
     .values({
       order: 1,
-      title: "Tiếng Anh cho người mới bắt đầu (Xingrong)",
+      title: "Tiếng Anh cho người mới bắt đầu",
       description: "Khóa học phù hợp nhất cho người mới bắt đầu từ con số 0",
       creatorId: "1",
       shareLevel: "public",
