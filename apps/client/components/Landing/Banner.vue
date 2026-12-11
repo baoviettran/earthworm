@@ -44,7 +44,7 @@
         </div>
       </button>
       <a
-        href="https://github.com/cuixueshe/earthworm"
+        href="https://github.com/baoviettran/earthworm"
         rel="noreferrer noopener"
         target="_blank"
         class="group relative inline-flex h-12 cursor-pointer items-center justify-center overflow-hidden rounded-full px-6 duration-500"
@@ -56,13 +56,13 @@
             class="absolute flex translate-x-0 items-center justify-center text-purple-600 opacity-100 transition group-hover:-translate-x-6 group-hover:opacity-0"
           >
             <UIcon
-              name="i-ph-star-fill"
+              name="i-ph-github-logo-fill"
               class="h-5 w-5"
             ></UIcon>
           </div>
           <span
             class="bg-gradient-to-r from-purple-600 to-gray-300 bg-clip-text pl-6 font-medium text-transparent"
-            >Star us on GitHub</span
+            >Mã nguồn trên GitHub</span
           >
           <div
             class="absolute right-0 flex translate-x-12 items-center justify-center text-purple-400 opacity-0 transition group-hover:translate-x-6 group-hover:opacity-100"

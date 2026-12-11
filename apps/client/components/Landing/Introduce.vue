@@ -53,12 +53,6 @@
           <h3 class="py-2 text-base font-semibold">Mẹo làm bài</h3>
           <p class="py-1 leading-7">
             Các nút trên bảng gợi ý ở phía dưới
-            <a
-              class="ml-1 text-[#3498db] hover:text-theme-dark"
-              href="https://www.bilibili.com/video/BV1py421q7Mp/"
-            >
-              👉 Bấm vào đây để tìm hiểu nhanh trong một phút</a
-            >
           </p>
           <p class="p-1">
             <button class="instruction-btn">⌃ Ctrl+'</button>
