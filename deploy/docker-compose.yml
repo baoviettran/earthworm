@@ -46,8 +46,10 @@ services:
       retries: 5
 
   logto:
-    # Pinned to the version that produced logto_db_init_data.zip.
-    image: svhd/logto:1.18.0
+    # logto_db_init_data.zip holds a 1.18.0 database. Logto refuses to start until the
+    # alterations of its version are deployed: after unzipping it, and on every upgrade, run
+    # `docker compose run --rm --no-deps --entrypoint sh logto -c "CI=true npm run alteration deploy <version>"`.
+    image: svhd/logto:1.47.0
     restart: unless-stopped
     depends_on:
       logto-db:
